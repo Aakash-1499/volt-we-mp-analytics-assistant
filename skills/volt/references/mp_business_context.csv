@@ -34,7 +34,6 @@ FO Journey (FTL),"Lands on App >> Open Loads Section >> Browse Loads through fil
 Demand Journey (FTL),Consigner confirm VT > Consigner confirms Search Mode > Consigner provides loading and unloading address >
 ,
 ,
-,
 OpSearch (FTL),"This service identify all FOs within 120km who are eligible to place the respective demand. We have demand_id, operator_code, opsearch_score, and distance between operator and demand origin."
 Matching (FTL),"After Consigner gives DR, system target operators via notification with pre determined supply_fare. Operator give confirmation on DRs for placement."
 Bidding (FTL),"After Consigner gives DR, demand is open for all operator for bidding. Operator put thier price and submit. Minimum bid on DR wins."
