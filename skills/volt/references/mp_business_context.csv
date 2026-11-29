@@ -16,7 +16,6 @@ Consigner Attributes (FTL),Potential: This defines the #shipment requirements of
 Consigner Journey (FTL),Lands on App > Signs up > Triggers Demand Flow > Inputs Origin district > Inputs Destination District > Browses through list of relevant truck types and their price range  (This step is known as VT Browsing) > Select one VT (Vehicle Type) > Provides loading location >
 Consigner Rating (FTL),"Trip Ended >> Lands on my trip screen >> Pop-up shown for rating >> consigner selects the rating from 1-5, 5 being the best >> then select reasons what he like or dislike >> submit reason"
 Consigner Support (FTL),"There are multiple entry points in app to ""Need Help"" button >> User selects a issue type >> Chat Screen >> Predifine FAQs"
-,
 FO (Fleet Operator) App Platform (FTL),"FO App also known as 'GPS' app which as mandatory signup
 1. Android (>80% traffic)
 2. iOS
@@ -32,16 +31,10 @@ Base Cluster: We have attributed a state to each FO based on the logic of the hi
 FO Journey (FTL),"Lands on App >> Open Loads Section >> Browse Loads through filters/others (Active Demands) >> View Loads (LDP) >> Pays token >> Selects Vehicle >> Placement >> Reaches Loading Point(AT_LOADING)
  >> Pickups Material (IN_TRANSIT)>> Gets Advance Payment >> Delivery (Trip End) >> Uploads POD >> Gets Balance Payment"
 Demand Journey (FTL),Consigner confirm VT > Consigner confirms Search Mode > Consigner provides loading and unloading address >
-,
-,
 OpSearch (FTL),"This service identify all FOs within 120km who are eligible to place the respective demand. We have demand_id, operator_code, opsearch_score, and distance between operator and demand origin."
 Matching (FTL),"After Consigner gives DR, system target operators via notification with pre determined supply_fare. Operator give confirmation on DRs for placement."
 Bidding (FTL),"After Consigner gives DR, demand is open for all operator for bidding. Operator put thier price and submit. Minimum bid on DR wins."
-Operator Support (FTL),Mohit Kumar
 Pricing (FTL),The price at which we found the vehicle is known as Supply Fare (supply_fare in table). We deduct FO commission (fo_commission in table) from this amount and so we get the net payable to FO. We add a markup over Supply Fare (also known as middle share) and show it to the consigner. This price is known as Base Price (base_price in table). This price is might be anywhere in or outside the range shown to the consigner before we search for the vehcile ; range shown is from base_rate1 to base_rate3. We then add a service charge to the Base Price and get Consigner Freight Fare (consigner_freight_fare in table). We now deduct discounts (if appicable) to the Consigner Freight Fare to get the Final Price that is payable by the consigner to us.\
-FO Backout (FTL),Mohit Kumar
-,
-,
 Line of Business (PTL),Trucking Logistics - Part Truck Load (PTL)
 Our Offering (PTL),"A PTL aggregator on the WheelsEye marketplace: the consigner enters a lane (pickup + drop pincode), weight and box size, and compares rates, TAT and on-time performance from 100+ PTL transporters in one place, then books, pays and tracks the shipment.
 PTL is built on top of the FTL (MP) consigner base. It is wallet-share expansion for existing FTL consigners, not a new-logo business: ~35-40% of FTL consigners also have PTL needs.
