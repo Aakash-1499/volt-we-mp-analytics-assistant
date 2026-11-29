@@ -314,19 +314,3 @@ Funnel flags (placement, pickup, trip, delivered) have no recency window: exclud
 | "ODIN" | ops tool for manual demands |
 | "B/…" / "D/…" ids | would-be demand / manual-demand row in fact_ptl_requirements |
 | "price search" vs "price check" | requirement (deduped) vs raw rate-API row |
-
-## PTL timeline (dates to remember)
-
-If a stakeholder asks about a period before the relevant date, a zero is by construction — not a real zero. Always call this out.
-
-| **Event** | **Date** | **Notes** |
-| --- | --- | --- |
-| fact_demands (FTL) start | 2025-10-01 | earlier FTL history in lead_source (Jan 2024) / dim_consigners |
-| fact_ptl_requirements start | 2026-01-01 | first price check in the table |
-| NCR retention test exposure | 2026-05-01 | SHOW vs DISABLE on the NCR FTL-retention base |
-| New booking flow | ~2026-05-22 | booking-flow events exist only from here |
-| Consigner web PTL events | 2026-06 | event_platform web / mweb |
-| Booking widget on PTL home | 2026-08-01 | lane input moved to ptl_home_page |
-| Tutorial banner | 2026-09-15 | v1_ptl_tutorial_view |
-| Bulk upload channel | 2026-10-15 | channel = 'BULK_UPLOAD' |
-| Web portal new-flow cutover | 2026-10-16 15:48 IST | portal demand created at Create Pickup Request |
