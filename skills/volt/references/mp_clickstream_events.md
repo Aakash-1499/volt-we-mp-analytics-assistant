@@ -1696,21 +1696,6 @@ The rest of the fields are present in the 'mp_analytics_core.fact_cx_events_l3m'
 | 25 | Notifications & Widgets | App Shortcut | 3 | Clicks 'App Shortcut' on 'Open Help Trip List Screen' | False |  | v1_app_shortcut | click | open_help_trip_list_screen | app_shortcut | False | True | New users only | 31% new-segment users, 69% with no demand yet, 0% repeat (last 30d) |  | user_code |  |  |  |
 | 25 | Notifications & Widgets | App Shortcut | 3 | Clicks 'App Shortcut' on 'Payment Home' | False |  | v1_app_shortcut | click | payment_home | app_shortcut | False | True | All users |  |  | user_code |  |  |  |
 
-## Sheet3
-
-| Step # | Funnel Stage | Event Name | Event Action | Screen Name(s) |
-| --- | --- | --- | --- | --- |
-| 1 | Landing | v1_app_login | view | app_login |
-| 2 | Login (OTP Success) | v1_otp_sucess | click | otp_screen |
-| 3 | Signup Start | v1_co_reg_detail | view | co_reg_detail |
-| 4 | Signup Complete | v1_success_bottomsheet | view | sign_up_expected_trip_count |
-| 5 | Home Page Landing | v1_home_page | view | home_page |
-| 6 | VT Browsing | v1_tonnage | view | tonnage_req_v1 |
-| 7 | Demand Creation (VT Confirmed) | v1_cnf_veh | click | tonnage_req |
-| 8 | DR Start | v1_dr_stage | view | add_loading_unloading |
-| 9 | DR Confirmed (Vehicle Found) | v1_confirm_details | click | scheduled_preview |
-| 10 | GTL (Placement Accepted) | v1_accept | click | scheduled, home_page, notification |
-
 ## Operator
 
 | Flow Sequence | Flow/ Feature Name | Describe Screen | Screen Sequence in Flow | Describe Action | Critical Step | Critical Step Details | Event Name | Event Action | Event Category | Screen Name | Demand ID | user_code | Audience | Audience Details | Entity id | Miscellaneous | android_version | ios_version | web_version |
@@ -3976,3 +3961,18 @@ The rest of the fields are present in the 'mp_analytics_core.fact_cx_events_l3m'
 | 23 | Settings, Language & Learn | Diesel Vehicle Listing - Select Language Card [shared widget] | 24 | Clicks 'Radio' button | False |  | v1_radio_btn | click | select_language_card | diesel_vehicle_listing | False | True | First-time / language not set | Language prompt card |  | language |  |  |  |
 | 23 | Settings, Language & Learn | Diesel Vehicle Listing - Lang Card Top [shared widget] | 24 | Clicks 'Cross' button | False |  | v1_cross_btn | click | lang_card_top | diesel_vehicle_listing | False | True | First-time / language not set | Language prompt card |  | language |  |  |  |
 | 23 | Settings, Language & Learn | Notifications - Select Language Card [shared widget] | 25 | Clicks 'Cross' button | False |  | v1_cross_btn | click | select_language_card | notification | False | True | First-time / language not set | Language prompt card |  |  |  |  |  |
+
+## Sheet3
+
+| Step # | Funnel Stage | Event Name | Event Action | Screen Name(s) |
+| --- | --- | --- | --- | --- |
+| 1 | Landing | v1_app_login | view | app_login |
+| 2 | Login (OTP Success) | v1_otp_sucess | click | otp_screen |
+| 3 | Signup Start | v1_co_reg_detail | view | co_reg_detail |
+| 4 | Signup Complete | v1_success_bottomsheet | view | sign_up_expected_trip_count |
+| 5 | Home Page Landing | v1_home_page | view | home_page |
+| 6 | VT Browsing | v1_tonnage | view | tonnage_req_v1 |
+| 7 | Demand Creation (VT Confirmed) | v1_cnf_veh | click | tonnage_req |
+| 8 | DR Start | v1_dr_stage | view | add_loading_unloading |
+| 9 | DR Confirmed (Vehicle Found) | v1_confirm_details | click | scheduled_preview |
+| 10 | GTL (Placement Accepted) | v1_accept | click | scheduled, home_page, notification |
