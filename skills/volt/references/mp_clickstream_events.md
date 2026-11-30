@@ -3961,18 +3961,3 @@ The rest of the fields are present in the 'mp_analytics_core.fact_cx_events_l3m'
 | 23 | Settings, Language & Learn | Diesel Vehicle Listing - Select Language Card [shared widget] | 24 | Clicks 'Radio' button | False |  | v1_radio_btn | click | select_language_card | diesel_vehicle_listing | False | True | First-time / language not set | Language prompt card |  | language |  |  |  |
 | 23 | Settings, Language & Learn | Diesel Vehicle Listing - Lang Card Top [shared widget] | 24 | Clicks 'Cross' button | False |  | v1_cross_btn | click | lang_card_top | diesel_vehicle_listing | False | True | First-time / language not set | Language prompt card |  | language |  |  |  |
 | 23 | Settings, Language & Learn | Notifications - Select Language Card [shared widget] | 25 | Clicks 'Cross' button | False |  | v1_cross_btn | click | select_language_card | notification | False | True | First-time / language not set | Language prompt card |  |  |  |  |  |
-
-## Sheet3
-
-| Step # | Funnel Stage | Event Name | Event Action | Screen Name(s) |
-| --- | --- | --- | --- | --- |
-| 1 | Landing | v1_app_login | view | app_login |
-| 2 | Login (OTP Success) | v1_otp_sucess | click | otp_screen |
-| 3 | Signup Start | v1_co_reg_detail | view | co_reg_detail |
-| 4 | Signup Complete | v1_success_bottomsheet | view | sign_up_expected_trip_count |
-| 5 | Home Page Landing | v1_home_page | view | home_page |
-| 6 | VT Browsing | v1_tonnage | view | tonnage_req_v1 |
-| 7 | Demand Creation (VT Confirmed) | v1_cnf_veh | click | tonnage_req |
-| 8 | DR Start | v1_dr_stage | view | add_loading_unloading |
-| 9 | DR Confirmed (Vehicle Found) | v1_confirm_details | click | scheduled_preview |
-| 10 | GTL (Placement Accepted) | v1_accept | click | scheduled, home_page, notification |
