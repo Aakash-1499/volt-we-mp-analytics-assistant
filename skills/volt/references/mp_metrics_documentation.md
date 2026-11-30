@@ -1146,7 +1146,7 @@ Wheelseye MP — Metrics Definitions
 | 3 | consigner_region |
 | 3 | consigner_state |
 | 3 | cx_potential |
-| 3 | assigned_sales_team |
+| 3 | demand_sales_team |
 | 4 | demand_region |
 | 4 | cx_segment |
 | 4 | tyre |
@@ -1157,14 +1157,14 @@ Wheelseye MP — Metrics Definitions
 | 4 | original_lead_source_detailed |
 | 4 | consigner_region |
 | 4 | consigner_state |
-| 4 | assigned_sales_team |
+| 4 | demand_sales_team |
 | 5 | tyre |
 | 5 | lane_type |
 | 5 | demand_state |
 | 5 | demand_cluster |
 | 5 | demand_city |
 | 5 | original_lead_source_detailed |
-| 5 | assigned_sales_team |
+| 5 | demand_sales_team |
 
 ## Sheet3
 
