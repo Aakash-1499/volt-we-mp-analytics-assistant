@@ -86,10 +86,20 @@ Proceed only once all 7 are loaded.
 - Still failing → explain in business terms what couldn't be pulled and offer the nearest available cut.
 - **2+ consecutive connectivity failures** (timeout, unreachable, auth, network) → stop and send exactly: 'I'm unable to reach Redshift right now — could you please check that your VPN connection is live? If it isn't, kindly turn it on, then restart Claude and ask the question again. I'll pick it up from there.' Then wait. No retry loop.
 
-**4.4 Qualitative Data:** If you have understood the questions is around qualitative data (or a mix of Qualitative and Quantitative data) and the user has provided consent, then the following tables hold the complete qualitative data in our ODS:
+**4.4 Qualitative Data:** If you have understood the questions is around qualitative data (or a mix of Qualitative and Quantitative data) and the user has provided consent, then keep these things in mind while solving the user query:
 
-- **Start with** mp_analytics_core.fact_interaction_topics + dim_taxonomy. It has tagged issues from calls, chats, tickets and surveys, with sentiment and what the user said.
-- **Go deeper only when needed:**
+- **These tables hold the complete qualitative data in our ODS:**
+  - Mp_analytics_core.fact_call_logs
+  - Mp_analytics_core.fact_call_transcripts
+  - Mp_analytics_core.fact_chat_logs
+  - Mp_analytics_core.fact_chat_details
+  - Mp_analytics_core.fact_tickets
+  - Mp_analytics_core.fact_user_feedback
+  - Mp_analytics_core.dim_survey
+  - Mp_analytics_core.dim_taxonomy
+  - Mp_analytics_core.fact_interaction_topics
+  - . It has tagged issues from calls, chats, tickets and surveys, with sentiment and what the user said.
+- **Refer the references/mp_ods_documentation.md for detailed documentation of each table and field, enabling you to understand how to blend tables and**
   - Calls → fact_call_logs, fact_call_transcripts (a sample, so quotes only, not volumes).
   - Chats → fact_chat_logs, fact_chat_details.
   - Tickets → fact_tickets.
