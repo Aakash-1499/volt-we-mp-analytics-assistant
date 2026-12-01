@@ -53,9 +53,9 @@ Proceed only once all 7 are loaded.
 
 **3.5 VOC / Qualitative:** Before running anything, check whether the question needs user feedback (VOC) or qualitative related answers and not just numbers.
 
-**It is a Qualitative (reasoning , survey , feedback, rating , conversation) if the user:**
+**It is a Qualitative ( survey, feedback, rating , conversation) if the user:**
 
-- Asks **why** something happened: "why are customers cancelling", "why is PLC to trip ” " , "what's driving the drop".
+- Asks **why** something happened: "why are customers cancelling", "negative funnel for plc to trip drop”, “top n user issues”
 - Asks what users **say, feel, complain about or ask for**: "top complaints", "customer pain points", "FO feedback", "what are users saying about pricing".
 - Mentions a **feedback source**: VOC, calls, chats, tickets, surveys, transcripts, ratings, NPS, sentiment.
 - Asks for **reasons, issues, problems or root cause (RCA)** behind a metric or a funnel drop.
