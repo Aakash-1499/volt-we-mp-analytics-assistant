@@ -36,6 +36,8 @@ If the stakeholder uses a term not in this list, ask them to clarify — don't g
 | Retained, 2nd trip, 3+ trips | trips_till_date > 1 (2nd trip) or > 3 / trip_bucket = '3+' (retained) | # Acquired FOs - 2nd Trip / Retained cohort |
 | Churned, lapsed, stopped tripping | Trip FO with last trip > 1 month before today | Churned FOs |
 
+### Negative Funnel
+
 ### FO segment (fo_segment)
 
 Stakeholders segment FOs by lifetime trip count using fo_segment (derived from trips_till_date). Per the ODS glossary the values are:
