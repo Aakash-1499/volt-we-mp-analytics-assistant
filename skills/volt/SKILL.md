@@ -51,7 +51,7 @@ Proceed only once all 7 are loaded.
 
 **3.3 User Journeys:** Once you have identified that the question is around user journeys then you must refer to references/mp_clickstream_events.md to proceed further.
 
-**3.5 VOC / Qualitative:** Before running anything, check whether the question needs user feedback (VOC) or qualitative related answers and not just numbers.
+**3.4 VOC / Qualitative:** Before running anything, check whether the question needs user feedback (VOC) or qualitative related answers and not just numbers.
 
 **It is a Qualitative ( survey, feedback, rating , conversation) if the user:**
 
