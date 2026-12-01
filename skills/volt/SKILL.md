@@ -98,14 +98,9 @@ Proceed only once all 7 are loaded.
   - Mp_analytics_core.dim_survey
   - Mp_analytics_core.dim_taxonomy
   - Mp_analytics_core.fact_interaction_topics
-  - . It has tagged issues from calls, chats, tickets and surveys, with sentiment and what the user said.
-- **Refer the references/mp_ods_documentation.md for detailed documentation of each table and field, enabling you to understand how to blend tables and**
-  - Calls → fact_call_logs, fact_call_transcripts (a sample, so quotes only, not volumes).
-  - Chats → fact_chat_logs, fact_chat_details.
-  - Tickets → fact_tickets.
-  - Surveys and ratings → fact_user_feedback + dim_survey.
-- **Linking to a metric or funnel:** first get the affected users or demands (e.g. placed but no trip), then join their feedback by user code. Default window: 1 day before to 2 days after the event.
-- **Filter by voice:** user_role = CX for customer questions, FO for operator questions.
+- **Refer the references/mp_ods_documentation.md** for detailed documentation of each table and field, enabling you to understand how to blend these tables and blend with quantitative data tables as well.
+- **User cohort:** In case a specific user cohort is mentioned, then it might require looking into quantitative data and blending it with qualitative data
+- **Funnel Step:** In case a specific funnel step is mentioned, then it might require looking into quantitative data and blending it with qualitative data
 - **Use the topic hierarchy** (symptom → cause → root cause) to roll reasons up or drill down.
 - **Count distinct users or demands** per reason. One user can raise several topics.
 - **Track coverage:** how many affected users or demands have any feedback at all.
@@ -153,9 +148,9 @@ Proceed only once all 7 are loaded.
 - Keep each answer scoped to what was asked. Run fresh queries as needed.
 - Stay in the loop until the user is done.
 
-**5.4 VOC / Qualitative:** Follow the 5.3 format, with these additions:
+**5.4 Qualitative Data:** Follow the 5.3 format, with these additions:
 
-- **For a hybrid question,** show the numbers first (funnel or metric), then the VOC.
+- **For a hybrid question,** show the numbers first (funnel or metric), then the Qualitative.
 - **Add a "Why it's happening" block** before Insights:
   - A reasons table: reason, % of affected users or demands, top channel.
   - Feedback coverage in one line, e.g. "73% of cancellations have feedback".
