@@ -520,17 +520,23 @@ This table contains all possible districts where demand can be created.
 
 Columns (Description pulled from Glossary via VLOOKUP)
 
-| # | Column | Description (from Glossary) | Sample value | ⚠ Standardization | use_flag |
-| --- | --- | --- | --- | --- | --- |
-| 1 | id | Unique identifier of district's. <br>This columns will be joined on origin_id, destination_id, district_id, ect. | 1 | — | USE |
-| 2 | key | Natural join key in STATE_weye_DISTRICT format (literal _weye_ separator). Exists in mp_analytics_core.dim_mp_districts | BIHAR_weye_JAMUI | — | USE |
-| 3 | name | Name of district. | PATNA_BIHAR | — | USE |
-| 4 | state | Name of district's state. | BIHAR | — | USE |
-| 5 | cluster_id | Unique identifier of district's cluster. <br>This columns will be joined on origin_cluster_id, destination_cluster_id, ect. | 2 | — | USE |
-| 6 | cluster | Name of the cluster. It is group of districts. | PURNIA_BIHAR | — | USE |
-| 7 | ncr_flag | NCR if the demand origin is in the NCR region; Non_NCR otherwise. | Non_NCR | — | USE |
-| 8 | region | Name of region. Defined by grouping the districts on the basis of maturity of the Wheelseye Marketplace business. | OTHERS | — | USE |
-| 9 | tier | City tier: Tier4 , Tier3 , Tier2 , Tier1. | Tier3 | — | USE |
+| # | Column | Description (from Glossary) | Sample value | ⚠ Standardization | use_flag | col_7 | col_8 | col_9 | col_10 | col_11 | col_12 | col_13 | col_14 | col_15 | col_16 | col_17 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | district_id | Unique identifier of district's. <br>This columns will be joined on origin_id, destination_id, district_id, ect. | 1 | — | USE |  |  |  | mp_analytics_core.dim_mp_districts has 10 columns: |  |  |  |  |  |  |  |
+| 2 | key | Natural join key in STATE_weye_DISTRICT format (literal _weye_ separator). Exists in mp_analytics_core.dim_mp_districts | BIHAR_weye_JAMUI | — | USE |  |  |  |  |  |  |  |  |  |  |  |
+| 3 | district | Name of district. | PATNA_BIHAR | — | USE |  |  |  | # | Column | Data Type |  |  |  | id | Unique identifier of district's. <br>This columns will be joined on origin_id, destination_id, district_id, ect. |
+| 4 | state | Name of district's state. | BIHAR | — | USE |  |  |  | 1 | district_id | bigint |  |  |  | key | Natural join key in STATE_weye_DISTRICT format (literal _weye_ separator). Exists in mp_analytics_core.dim_mp_districts |
+| 5 | cluster_id | Unique identifier of district's cluster. <br>This columns will be joined on origin_cluster_id, destination_cluster_id, ect. | 2 | — | USE |  |  |  | 2 | key | varchar |  |  |  | name | Name of district. |
+| 6 | cluster | Name of the cluster. It is group of districts. | PURNIA_BIHAR | — | USE |  |  |  | 3 | district | varchar |  |  |  | state | Name of district's state. |
+| 7 | region | NCR if the demand origin is in the NCR region; Non_NCR otherwise. | Non_NCR | — | USE |  |  |  | 4 | state | varchar |  |  |  | cluster_id | Unique identifier of district's cluster. <br>This columns will be joined on origin_cluster_id, destination_cluster_id, ect. |
+| 8 | sub_cluster | <missing in Glossary> | OTHERS | — | USE |  |  |  | 5 | cluster_id | bigint |  |  |  | cluster | Name of the cluster. It is group of districts. |
+| 9 | zone | <missing in Glossary> | Tier3 | — | USE |  |  |  | 6 | cluster | varchar |  |  |  | ncr_flag | NCR if the demand origin is in the NCR region; Non_NCR otherwise. |
+| 9 | tier |  |  |  |  |  |  |  | 7 | region | varchar |  |  |  | region | Name of region. Defined by grouping the districts on the basis of maturity of the Wheelseye Marketplace business. |
+|  |  |  |  |  |  |  |  |  | 8 | sub_cluster | varchar |  |  |  | tier | City tier: Tier4 , Tier3 , Tier2 , Tier1. |
+|  |  |  |  |  |  |  |  |  | 9 | zone | varchar |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | 10 | tier | varchar |  |  |  |  |  |
+
+
 
 ## 14_dim_pricing_vt
 
