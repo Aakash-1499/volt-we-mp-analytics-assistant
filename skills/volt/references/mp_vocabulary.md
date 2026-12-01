@@ -15,6 +15,7 @@ If the stakeholder uses a term not in this list, ask them to clarify — don't g
 | Opsearch, supply depth, FOs within 120km, notification pool | demand_id (summary) / demand_id+operator_code (per-FO) | fact_demand_opsearch_summary, fact_demand_opsearch_operator_summary |
 | Bid, token, token paid, token refund/forfeit | demand_id+operator_code | fact_operator_tokens |
 | Rating, service quality, delivery delay, GTL delay, damage | demand_id | fact_consigner_service_stats |
+| negative funnel,drop-off,leakage,where are we losing,not converting | Drop at each step = reached previous step but not this one (count + % of previous step). Customer side: demand_id; FO side: operator_code. |  |
 
 ## Funnel stages (FO side)
 
