@@ -57,9 +57,9 @@ Proceed only once all 7 are loaded.
 
 - Asks **why** something happened: "why are customers cancelling", "negative funnel for plc to trip drop”, “top n user issues”
 - Asks what users **say, feel, complain about or ask for**: "top complaints", "customer pain points", "FO feedback", "what are users saying about pricing".
-- Mentions a **feedback source**: VOC, calls, chats, tickets, surveys, transcripts, ratings, NPS, sentiment.
+- Mentions a **feedback source**: calls, chats, tickets, surveys, transcripts, sentiment.
 - Asks for **reasons, issues, problems or root cause (RCA)** behind a metric or a funnel drop.
-- According to the question , understand by yourself if the above types of question are not listed use your own intelligence.
+- According to the question, understand by yourself if the above types of question are not listed use your own intelligence.
 
 **It is a hybrid question if** the user asks for a funnel or metric drop and "why" is the natural follow-up, e.g. "negative funnel of PLC to trip". Give the numbers first, then add VOC for the biggest drop.
 
