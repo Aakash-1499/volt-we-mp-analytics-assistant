@@ -1515,7 +1515,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 
 **call_log_id:** Short description
 
-Master call table across MCUBE, EXOTEL and SPARKTG dialers - answered or not, recorded or not - with who called whom (user codes + roles), the agent, direction, outcome and duration.
+Stores call logs between marketplace users (CX/FO/Internal users) - answered or not, recorded or not
 
 Columns
 
@@ -1540,7 +1540,7 @@ Columns
 
 **call_log_id - one row per SAMPLED call:** Short description
 
-A random SAMPLE of call transcripts (speech-to-text) with user codes and roles.
+Call transcripts (speech-to-text) with user codes and roles.
 
 Columns
 
