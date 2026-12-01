@@ -51,7 +51,7 @@ Proceed only once all 7 are loaded.
 
 **3.3 User Journeys:** Once you have identified that the question is around user journeys then you must refer to references/mp_clickstream_events.md to proceed further.
 
-**3.5 VOC / Qualitative:** Before running anything, check whether the question needs user feedback (VOC) and not just numbers.
+**3.5 VOC / Qualitative:** Before running anything, check whether the question needs user feedback (VOC) or qualitative related answers and not just numbers.
 
 **It is a VOC question if the user:**
 
@@ -59,6 +59,7 @@ Proceed only once all 7 are loaded.
 - Asks what users **say, feel, complain about or ask for**: "top complaints", "customer pain points", "FO feedback", "what are users saying about pricing".
 - Mentions a **feedback source**: VOC, calls, chats, tickets, surveys, transcripts, ratings, NPS, sentiment.
 - Asks for **reasons, issues, problems or root cause (RCA)** behind a metric or a funnel drop.
+- According to the question , understand by yourself if the above types of question are not listed use your own intelligence.
 
 **It is a hybrid question if** the user asks for a funnel or metric drop and "why" is the natural follow-up, e.g. "negative funnel of PLC to trip". Give the numbers first, then add VOC for the biggest drop.
 
