@@ -345,12 +345,9 @@ Wheelseye MP — Metrics Definitions
 | 5 | original_lead_source_detailed |
 | 5 | demand_sales_team |
 | 6 | cx_segments_ptl |
-| 6 | trip_rank |
 | 6 | consigner_region |
 | 6 | source |
 | 6 | transporter_name |
-| 6 | topay_flag |
 | 6 | advance_eligible |
 | 6 | chargeable_weight |
-| 6 | requested_weight |
 | 6 | demand_region |
