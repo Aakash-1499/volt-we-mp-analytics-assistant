@@ -1616,7 +1616,7 @@ Columns
 
 **ticket_code:** Short description
 
-Every support ticket raised for consigners and operators in last 12months with ticket owner, issue description, assigned agent, resolution, etc.
+Every support ticket raised for consigners and operators in last 12 months with ticket owner, issue description, assigned agent, resolution, etc.
 
 Columns
 
@@ -1643,7 +1643,7 @@ Columns
 
 **question_id+usercode+asked_at+answer_id:** Short description
 
-Every structured answer a user gave: NPS (score, reasons, comment), trip rating, pickup feedback, ticket/chat CSAT, placement/DR cancel reasons.
+This table contains consigner or operator responses to NPS (score, reasons, comment), trip rating, pickup feedback, ticket/chat CSAT, placement/DR cancel reasons
 
 Columns
 
@@ -1667,9 +1667,9 @@ Columns
 
 **Ekta:** Grain
 
-question_id + answer_id - one row per question and answer option (the survey template)
+**question_id + answer_id:** Short description
 
-**Short description:** The survey template:a question, its type and text, and available answer options. Note: An option never chosen is not listed.
+The survey template:a question, its type and text, and available answer options. Note: An option never chosen is not listed.
 
 Columns
 
@@ -1704,7 +1704,7 @@ Columns
 
 **topic_id:** Short description
 
-List of issues and their hierarchy.
+List of known issues that we want to lookup in the qualitative data points (calls/chats/surveys)
 
 Columns
 
@@ -1726,13 +1726,13 @@ mp_analytics_core.fact_interaction_topics
 
 **Grain:** interaction_type + interaction_id + topic_id
 
-**Short description:** Topics raised in calls, chats, tickets and surveys.
+**Short description:** known issues that we have looked up in the qualitative data points (calls/chats/surveys) through an NLP algorithm and found successful hits.
 
 Columns
 
 **#:** 1
 
-| 2 | interaction_id | ID in the source table. | MCUBE-2be2f174-c210… | col_5 | USE |
+| 2 | interaction_id | ID in the source table, sources being calls/chats/surveys/calls | col_4 | col_5 | USE |
 | --- | --- | --- | --- | --- | --- |
 | 3 | topic_id | Unique topic code. Never changes. | cx_otp_stuck |  | USE |
 | 4 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9556589 |  | USE |
