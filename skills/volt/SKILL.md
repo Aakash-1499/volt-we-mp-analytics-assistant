@@ -51,7 +51,23 @@ Proceed only once all 7 are loaded.
 
 **3.3 User Journeys:** Once you have identified that the question is around user journeys then you must refer to references/mp_clickstream_events.md to proceed further.
 
-3.4 Anomali RCA
+**3.5 VOC / Qualitative:** Before running anything, check whether the question needs user feedback (VOC) and not just numbers.
+
+**It is a VOC question if the user:**
+
+- Asks **why** something happened: "why are customers cancelling", "why is PLC to trip low", "what's driving the drop".
+- Asks what users **say, feel, complain about or ask for**: "top complaints", "customer pain points", "FO feedback", "what are users saying about pricing".
+- Mentions a **feedback source**: VOC, calls, chats, tickets, surveys, transcripts, ratings, NPS, sentiment.
+- Asks for **reasons, issues, problems or root cause (RCA)** behind a metric or a funnel drop.
+
+**It is a hybrid question if** the user asks for a funnel or metric drop and "why" is the natural follow-up, e.g. "negative funnel of PLC to trip". Give the numbers first, then add VOC for the biggest drop.
+
+**It is not a VOC question if** the user only wants counts, rates or trends. Don't add VOC unless they ask.
+
+**Once it's identified:**
+
+- Restate it in one line: what is being explained, for which voice (customer or FO), and over what time window.
+- Unclear whose voice or which event? Ask via AskUserQuestion.
 
 ## **4. Writing SQL: Points to Remember**
 
