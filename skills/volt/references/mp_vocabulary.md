@@ -15,8 +15,8 @@ If the stakeholder uses a term not in this list, ask them to clarify — don't g
 | Opsearch, supply depth, FOs within 120km, notification pool | demand_id (summary) / demand_id+operator_code (per-FO) | fact_demand_opsearch_summary, fact_demand_opsearch_operator_summary |
 | Bid, token, token paid, token refund/forfeit | demand_id+operator_code | fact_operator_tokens |
 | Rating, service quality, delivery delay, GTL delay, damage | demand_id | fact_consigner_service_stats |
-| negative funnel,drop-off,leakage,where are we losing,not converting | Drop at each step = reached previous step but not this one (count + % of previous step). Customer side: demand_id; FO side: operator_code. | fact_consigner_demands_lead_source (customer), fact_operators_mp_events (FO) |
-| Qualitative data ,VOC, feedback, complaints, pain points, issues, why, reasons, RCA, what users say, sentiment, calls, chats, tickets, surveys, ratings, transcripts | topic_id (by user_code) | fact_interaction_topics + dim_taxonomy (start here); fact_call_logs, fact_call_transcripts, fact_chat_logs, fact_chat_details, fact_tickets, fact_user_feedback + dim_survey |
+|  |  |  |
+|  |  |  |
 
 ## Funnel stages (FO side)
 
@@ -38,7 +38,11 @@ If the stakeholder uses a term not in this list, ask them to clarify — don't g
 | Retained, 2nd trip, 3+ trips | trips_till_date > 1 (2nd trip) or > 3 / trip_bucket = '3+' (retained) | # Acquired FOs - 2nd Trip / Retained cohort |
 | Churned, lapsed, stopped tripping | Trip FO with last trip > 1 month before today | Churned FOs |
 
-### Negative Funnel
+### Negative Funnel :
+
+| negative funnel,drop-off,leakage,where are we losing,not converting | Drop at each step = reached previous step but not this one (count + % of previous step). Customer side: demand_id; FO side: operator_code. |
+| --- | --- |
+| Qualitative data ,VOC, feedback, complaints, pain points, issues, why, reasons, RCA, what users say, sentiment, calls, chats, tickets, surveys, ratings, transcripts | topic_id (by user_code) |
 
 ### FO segment (fo_segment)
 
@@ -177,6 +181,7 @@ Stakeholders segment FOs by lifetime trip count using fo_segment (derived from t
 
 | **You'll see…** | **Read as** |
 | --- | --- |
+| Negative funnel | Generally, it means the user wants to understand the reasons behind the user drop in a given funnel step based on the qualitative data. The user cohort reached the step A but didnot reach step B eg. Negative funnel of %Plc to Trip Consigners means consignors who<br>Drop at each step = reached previous step but not this one (count + % of previous step). Customer side: demand_id; FO side: operator_code. |
 | "plc" | placement |
 | "Cx" | consigner / customer |
 | "FO" | fleet operator (supply side) |
