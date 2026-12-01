@@ -531,7 +531,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 7 | region | NCR if the demand origin is in the NCR region; Non_NCR otherwise. | Non_NCR | — | USE |  |  |  | 4 | state | varchar |  |  |  | cluster_id | Unique identifier of district's cluster. <br>This columns will be joined on origin_cluster_id, destination_cluster_id, ect. |
 | 8 | sub_cluster | <missing in Glossary> | OTHERS | — | USE |  |  |  | 5 | cluster_id | bigint |  |  |  | cluster | Name of the cluster. It is group of districts. |
 | 9 | zone | <missing in Glossary> | Tier3 | — | USE |  |  |  | 6 | cluster | varchar |  |  |  | ncr_flag | NCR if the demand origin is in the NCR region; Non_NCR otherwise. |
-| 9 | tier |  |  |  |  |  |  |  | 7 | region | varchar |  |  |  | region | Name of region. Defined by grouping the districts on the basis of maturity of the Wheelseye Marketplace business. |
+| 10 | tier |  |  |  |  |  |  |  | 7 | region | varchar |  |  |  | region | Name of region. Defined by grouping the districts on the basis of maturity of the Wheelseye Marketplace business. |
 |  |  |  |  |  |  |  |  |  | 8 | sub_cluster | varchar |  |  |  | tier | City tier: Tier4 , Tier3 , Tier2 , Tier1. |
 |  |  |  |  |  |  |  |  |  | 9 | zone | varchar |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  | 10 | tier | varchar |  |  |  |  |  |
