@@ -181,7 +181,7 @@ Stakeholders segment FOs by lifetime trip count using fo_segment (derived from t
 
 | **You'll see…** | **Read as** |
 | --- | --- |
-| Negative funnel | Generally, it means the user wants to understand the reasons behind the user drop in a given funnel step based on the qualitative data. The user cohort reached the step A but didnot reach step B eg. Negative funnel of %Plc to Trip Consigners means consignors who<br>Drop at each step = reached previous step but not this one (count + % of previous step). Customer side: demand_id; FO side: operator_code. |
+| Negative funnel | Generally, it means the user wants to understand the reasons behind the user drop in a given funnel step based on the qualitative data. The user cohort reached the step A but didnot reach step B eg. Negative funnel of %Plc to Trip Consigners means understanding reasons for consignors not reaching Trip stage after reaching Plc stage. |
 | "plc" | placement |
 | "Cx" | consigner / customer |
 | "FO" | fleet operator (supply side) |
