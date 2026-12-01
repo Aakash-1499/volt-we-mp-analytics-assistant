@@ -54,7 +54,7 @@ Proceed only once all 7 are loaded.
 
 **3.3 User Journeys:** Once you have identified that the question is around user journeys then you must refer to references/mp_clickstream_events.md to proceed further.
 
-**3.4 Qualitative Data:** If the user query is around negative funnels/ user feedback/ surveys(CSAT,NPS,Ratings/ calls/ chats/ transcripts, then you might be required (based on user’s consent) to refer to qualitative data tables and blend with quantitative data, in case required.
+**3.4 Qualitative Data:** If the user query is around negative funnels/ user feedback/ surveys(CSAT,NPS,Ratings)/ calls/ chats/ transcripts, then you might be required (based on user’s consent) to refer to qualitative data tables and blend with quantitative data, in case required.
 
 ## **4. Writing SQL: Points to Remember**
 
@@ -99,12 +99,8 @@ Proceed only once all 7 are loaded.
   - Mp_analytics_core.dim_taxonomy
   - Mp_analytics_core.fact_interaction_topics
 - **Refer the references/mp_ods_documentation.md** for detailed documentation of each table and field, enabling you to understand how to blend these tables and blend with quantitative data tables as well.
-- **User cohort:** In case a specific user cohort is mentioned, then it might require looking into quantitative data and blending it with qualitative data
-- **Funnel Step:** In case a specific funnel step is mentioned, then it might require looking into quantitative data and blending it with qualitative data
-- **Use the topic hierarchy** (symptom → cause → root cause) to roll reasons up or drill down.
-- **Count distinct users or demands** per reason. One user can raise several topics.
-- **Track coverage:** how many affected users or demands have any feedback at all.
-- **Split by channel** (survey / chat / call / ticket) when one channel dominates. Survey options can skew which reasons come out on top.
+- **User cohort or Funnel Step :** In case a specific user cohort or funnel step is mentioned, then it might require looking into quantitative data and blending it with qualitative data
+- **Blending conditions:** Always make sure to use timestamps effectively while blending qualitative data and quantitative data. Eg. User asks ‘Share the negative funnel of LDP to Valid Bid for  Non-activated FOs’ then it means we have to fetch User Cohort (Non-activated FOs who have done at least 1 LDP and 0 Valid Bid), Timestamps (First Valid Bid timestamp of the user) from the quantitative data and find out their qualitative data (calls/chats/surveys(CSAT,NPS,Ratings)/ from first valid bid timestamp till today
 
 ## **5. Sharing Output: Points to Remember**
 
