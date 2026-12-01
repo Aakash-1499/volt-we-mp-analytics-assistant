@@ -54,7 +54,7 @@ Proceed only once all 7 are loaded.
 
 **3.3 User Journeys:** Once you have identified that the question is around user journeys then you must refer to references/mp_clickstream_events.md to proceed further.
 
-**3.4 Qualitative:** If the user query is around negative funnels/ user feedback/ surveys/ NPS/ calls/ chats/ transcripts, then you might be required (based on
+**3.4 Qualitative:** If the user query is around negative funnels/ user feedback/ surveys/ NPS/ calls/ chats/ transcripts, then you might be required (based on user’s consent) to look into qualitative data tables
 
 **It is a Qualitative ( survey, feedback, rating , conversation) if the user:**
 
