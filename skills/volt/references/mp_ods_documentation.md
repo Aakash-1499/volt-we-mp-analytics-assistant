@@ -1515,7 +1515,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 
 **call_log_id:** Short description
 
-Master call table across MCUBE, EXOTEL and SPARKTG dialers - answered or not, recorded or not - with who called whom (user codes + roles), the agent, direction, outcome and duration.
+This tables contains all the call logs that happened between Consigner and Operator or Consigner and Internal User or Operator and Internal User
 
 Columns
 
@@ -1540,7 +1540,7 @@ Columns
 
 **call_log_id - one row per SAMPLED call:** Short description
 
-A random SAMPLE of call transcripts (speech-to-text) with user codes and roles.
+Call transcripts (speech-to-text) with user codes and roles.
 
 Columns
 
@@ -1565,7 +1565,7 @@ Columns
 
 **chat_session_id:** Short description
 
-Every chat session in the consigner app and operator app: who chatted, when, what it was about, how it ended, whether it became a ticket or a call
+This table contains all the unique chat sessions that happened on the consigner and operator apps and whether it resulted in a ticket creation or a call
 
 Columns
 
@@ -1591,9 +1591,9 @@ Columns
 
 **Ekta:** Grain
 
-chat_message_id - one row per chat message
+**chat_message_id:** Short description
 
-**Short description:** Every message of every help-chat session. Used for quoting customers and issue tagging.
+This table contains all the unique chat messages that happened on the consigner and operator apps and whether it resulted in a ticket creation or a call
 
 Columns
 
@@ -1614,9 +1614,9 @@ Columns
 
 **Ekta:** Grain
 
-**ticket_code- one row per support ticket:** Short description
+**ticket_code:** Short description
 
-Every support ticket raised for consigners and operators in last 12months : tkt owner, issue description, assigned agent, resolution, etc.
+Every support ticket raised for consigners and operators in last 12months with ticket owner, issue description, assigned agent, resolution, etc.
 
 Columns
 
@@ -1669,7 +1669,7 @@ Columns
 
 question_id + answer_id - one row per question and answer option (the survey template)
 
-**Short description:** The survey template: every question, its type and text, and every answer option seen. Note: An option never chosen is not listed.
+**Short description:** The survey template:a question, its type and text, and available answer options. Note: An option never chosen is not listed.
 
 Columns
 
@@ -1704,7 +1704,7 @@ Columns
 
 **topic_id:** Short description
 
-List of issues and their hierarchy. Managed by Product in Google Sheet.
+List of issues and their hierarchy.
 
 Columns
 
