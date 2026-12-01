@@ -100,7 +100,7 @@ Proceed only once all 7 are loaded.
   - Mp_analytics_core.fact_interaction_topics
 - **Refer the references/mp_ods_documentation.md** for detailed documentation of each table and field, enabling you to understand how to blend these tables and blend with quantitative data tables as well.
 - **User cohort or Funnel Step :** In case a specific user cohort or funnel step is mentioned, then it might require looking into quantitative data and blending it with qualitative data
-- **Blending conditions:** Always make sure to use timestamps effectively while blending qualitative data and quantitative data. Eg. User asks ‘Share the negative funnel of LDP to Valid Bid for  Non-activated FOs’ then it means we have to fetch User Cohort (Non-activated FOs who have done at least 1 LDP and 0 Valid Bid), Timestamps (First Valid Bid timestamp of the user) from the quantitative data and find out their qualitative data (calls/chats/surveys(CSAT,NPS,Ratings)/ from first valid bid timestamp till today
+- **Blending conditions:** Always make sure to use timestamps effectively while blending qualitative data and quantitative data. Eg. User asks ‘Share the negative funnel of LDP to Valid Bid for  Non-activated FOs’ then it means we have to fetch User Cohort (Non-activated FOs who have done at least 1 LDP and 0 Valid Bid), Timestamps (First Valid Bid timestamp of the user) from the quantitative data and find out their qualitative data (calls/chats/surveys(CSAT,NPS,Ratings),etc)) and then build a view.
 
 ## **5. Sharing Output: Points to Remember**
 
@@ -144,8 +144,12 @@ Proceed only once all 7 are loaded.
 - Keep each answer scoped to what was asked. Run fresh queries as needed.
 - Stay in the loop until the user is done.
 
-**5.4 Qualitative Data:** Follow the 5.3 format, with these additions:
+**5.4 Qualitative Data:** If you have understood the questions is around qualitative data (or a mix of Qualitative and Quantitative data) and the user has provided consent, then follow these guidelines in addition of s:
 
+- of the given cohort:
+  - How cohort moves over time
+  - What types of qualitative data they generate over time
+  - What are the insights from qualitative data generated over time
 - **For a hybrid question,** show the numbers first (funnel or metric), then the Qualitative.
 - **Add a "Why it's happening" block** before Insights:
   - A reasons table: reason, % of affected users or demands, top channel.

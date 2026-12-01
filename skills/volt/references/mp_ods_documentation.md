@@ -1614,7 +1614,7 @@ Columns
 
 **Ekta:** Grain
 
-**ticket_id - one row per support ticket:** Short description
+**ticket_code- one row per support ticket:** Short description
 
 Every support ticket raised for consigners and operators in last 12months : tkt owner, issue description, assigned agent, resolution, etc.
 
