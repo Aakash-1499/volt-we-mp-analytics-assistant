@@ -1697,6 +1697,10 @@ Columns
 | 19 | chat_feedback_at | Time feedback was given. | 46346.104108796295 |  | USE |
 | 20 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
 
+**:** 
+
+
+
 ## 41_dim_taxonomy
 
 **mp_analytics_core.dim_taxonomy:** Owner
