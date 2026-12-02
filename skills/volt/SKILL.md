@@ -137,6 +137,7 @@ Proceed only once all 7 are loaded.
 
 **5.3 Questions is not to simply provide ‘Results of AB experiments’ but a normal deep dive into quantitative or qualitative data:** Follow these guidelines
 
+- If the concern is regarding a user cohort, then show the overall user base and desired user cohort share. Plot numbers over time
 - Start with the output — the cut asked for, as charts, KPIs, or whatever reads clearest.
 - Follow with 'Insights' — very few and crisp bullet points
 - Close with 'Data Details' — date window, filters, tables used, anything defaulted.
