@@ -143,8 +143,8 @@ Proceed only once all 7 are loaded.
 - **Data Details**
   - **Quantitative Data:** date window, user cohort filters, data filters
   - **Qualitative Data:** This section will exist only if the solution involves qualitative data. Do share the cohort wise #users (quantitative data) and #users with qualitative data points found out in the correct timeframe split by data type (call logs, transcribed calls, chat logs, NPS survey, CSAT survey, Trip Rating, Reasoning)
-- output — the cut asked for, as charts, KPIs, or whatever reads clearest.
-- Follow with 'Insights' — very few and crisp bullet points
+- **Output**: The cut asked for, as charts, KPIs, or whatever reads clearest. In case of negative funnel questions which involve qualitative data, show the top ‘x’ (default 5) issues and parent issues trends where user can filter the ‘x’,
+- **'Insights'** — very few and crisp bullet points
 - Close with 'Data Details' — date window, filters, tables used, anything defaulted.
 - End with 'Assumptions' - any assumptions you made
 - Use whatever form fits: charts, tables, funnels, heatmaps, big numbers with deltas.
@@ -155,9 +155,3 @@ Proceed only once all 7 are loaded.
 - On follow-ups, think broad — cross-cuts and interactions.
 - Keep each answer scoped to what was asked. Run fresh queries as needed.
 - Stay in the loop until the user is done.
-
-**5.4 Qualitative Data:** If you have understood the questions is around qualitative data (or a mix of Qualitative and Quantitative data) and the user has provided consent, then follow these guidelines in addition of guidelines mentioned in section 5.3 while designing the output:
-
-- In case a specific user cohort is mentioned, then present how cohort moves over time
-- What types of qualitative data the given cohort generates over time
-- What are the insights from qualitative data generated over time
