@@ -142,7 +142,7 @@ Proceed only once all 7 are loaded.
   - In case the above point is not valid then mention the mention problem statement in a couple of lines based on your interpretation.
 - **Data Details**
   - **Quantitative Data:** date window, user cohort filters, data filters
-  - **Qualitative Data:** date window, datIf the solution  is regarding a negative funnel or qualitative data in general and the user has provided consent on using qualitative data, do share the metric value over time, #users appearing in these steps from the quantitative data, % users with qualitative data points found out in the correct timeframe split by data type (call logs, transcribed calls, chat logs, NPS survey, CSAT survey, Trip Rating, Reasoning)
+  - **Qualitative Data:** This section will exist only if the solution involves qualitative data. Do share the cohort wise #users (quantitative data) and their qualitative data, do share the metric value over time, #users appearing in these steps from the quantitative data, % users with qualitative data points found out in the correct timeframe split by data type (call logs, transcribed calls, chat logs, NPS survey, CSAT survey, Trip Rating, Reasoning)
 - Start with the output — the cut asked for, as charts, KPIs, or whatever reads clearest.
 - Follow with 'Insights' — very few and crisp bullet points
 - Close with 'Data Details' — date window, filters, tables used, anything defaulted.
