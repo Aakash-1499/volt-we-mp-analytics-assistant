@@ -317,8 +317,6 @@ Wheelseye MP — Metrics Definitions
 | 3 | demand_cluster |
 | 3 | demand_city |
 | 3 | original_lead_source_detailed |
-| 3 | consigner_region |
-| 3 | consigner_state |
 | 3 | body_type |
 | 3 | sales_team |
 
@@ -341,7 +339,6 @@ Wheelseye MP — Metrics Definitions
 | 5 | original_lead_source_detailed |
 | 5 | sales_team |
 | 6 | cx_segments_ptl |
-| 6 | consigner_region |
 | 6 | source |
 | 6 | transporter_name |
 | 6 | advance_eligible |

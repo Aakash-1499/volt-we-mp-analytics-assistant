@@ -1705,7 +1705,7 @@ Columns
 
 **topic_id:** Short description
 
-List of known issues that we want to lookup in the qualitative data points (calls/chats/surveys)
+List of known issues that we want to lookup in the qualitative data points (calls/chats/surveys/tickets)
 
 Columns
 
