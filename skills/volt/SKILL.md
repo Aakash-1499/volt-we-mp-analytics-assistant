@@ -138,13 +138,11 @@ Proceed only once all 7 are loaded.
 **5.3 Questions is not to simply provide ‘Results of AB experiments’ but a normal deep dive into quantitative or qualitative data:** Follow these guidelines
 
 - **Problem Statement:** This section should clearly depict the problem statement that you have understood
-  - If the query is regarding a user cohort and its metric, then show the metric for overall users and the given cohort to establish the problem size
-  - If the concern is regarding a negative funnel or qualitative data in general and the user has provided consent on using qualitative data, do share the metric value over time, #users appearing in these steps from the quantitative data, % users with qualitative data points found out in the correct timeframe split by data type (call logs, transcribed calls, chat logs, NPS survey, CSAT survey, Trip Rating, Reasoning)
-  - If none of the above 2 points are valid, then depict the problem statement in the best possible way.
-- For the negative funnel which
+  - If the query is regarding a user cohort and its metric, then show the metric trend for overall users and the given cohort to establish the problem size
+  - In case the above point is not valid then mention the mention problem statement in a couple of lines based on your interpretation.
 - **Data Details**
   - **Quantitative Data:** date window, user cohort filters, data filters
-  - **Qualitative Data:** date window, data filters
+  - **Qualitative Data:** date window, datIf the solution  is regarding a negative funnel or qualitative data in general and the user has provided consent on using qualitative data, do share the metric value over time, #users appearing in these steps from the quantitative data, % users with qualitative data points found out in the correct timeframe split by data type (call logs, transcribed calls, chat logs, NPS survey, CSAT survey, Trip Rating, Reasoning)
 - Start with the output — the cut asked for, as charts, KPIs, or whatever reads clearest.
 - Follow with 'Insights' — very few and crisp bullet points
 - Close with 'Data Details' — date window, filters, tables used, anything defaulted.
