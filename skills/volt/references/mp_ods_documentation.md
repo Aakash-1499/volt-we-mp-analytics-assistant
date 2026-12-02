@@ -1655,7 +1655,7 @@ Columns
 | 3 | question_version | v0,v1,v2 |  |  | USE |
 | 4 | question_id | Identifier for an asked question | NPS_REASON | — | USE |
 | 5 | answer_id | Answer option chosen | 2662148750c3af4b | — | USE |
-| 6 | answer_text | Exactly what the user gave: the option, or free text (comments, remarks). | सही भाड़ा नहीं मिलता है |  | USE |
+| 6 | answer_text | Free text (comments, remarks) that the user mentioned in feedback | सही भाड़ा नहीं मिलता है |  | USE |
 | 7 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE1491473 | — | USE |
 | 8 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
 | 9 | asked_at | When the question was answered / shown. | 46346.07460648148 | UTC | USE |
