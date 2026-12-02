@@ -133,10 +133,10 @@ Proceed only once all 7 are loaded.
   - **Assumptions/Filters:** Provide bullet points on assumptions and filters used while metric calculations
   - **Conclusion:** Provide a crisp conclusion in bullet points
 
-**5.3 Questions are regarding a deep dive into quantitative or qualitative data:** Follow the below output format which comprises of 5 headers and validate this checklist before sending the reply
+**5.3 Questions are regarding a deep dive into quantitative or qualitative data:** Follow the below output format which comprises of 5 headers:
 
-- **Problem Statement:** This section should clearly depict the problem statement that you have understood
-  - If the query is regarding a user cohort and its metric, then show the metric trend for overall users and the given cohort to establish the problem size
+- **Problem Statement:** This is the first section which should clearly depict the problem statement that you have understood
+  - If the query mentions user cohort(s) and metric(s), then show the metric(s) trend for overall users and the given cohort(s) to establish the problem size
   - In case the above point is not valid then mention the problem statement in a couple of lines based on your interpretation.
 - **Data Details**
   - **Quantitative Data:** date window, user cohort filters, data filters
