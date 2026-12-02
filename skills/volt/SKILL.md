@@ -91,7 +91,7 @@ Proceed only once all 7 are loaded.
 - **Qualitative data in our marketplace has the following types and subtypes:**
   - Calls ( Consignor and Wheelseye/ Operator and Wheelseye/ Consignor and Operator)
   - Chats (Consigner App/ Operator App)
-  - Surveys (NPS/CSAT/ Trip Rating
+  - Surveys (NPS/CSAT/ Trip Rating by Consigner
 - **These tables hold the complete qualitative data in our ODS:**
   - Mp_analytics_core.fact_call_logs
   - Mp_analytics_core.fact_call_transcripts
