@@ -1666,8 +1666,7 @@ Columns
 | --- | --- | --- | --- | --- | --- |
 |  | feedback_subtype | NPS_score, NPS_reason, Trip_rating, Pickup_rating, Ticket_csat, Placement_cancel_reason, DR_cancel_reason |  |  |  |
 |  | feedback_version | v0,v1,v2 |  |  |  |
-
-
+|  | feedback_id | Unique identifier for a question asked |  |  |  |
 
 ## 40_dim_survey
 
@@ -1705,8 +1704,6 @@ Columns
 | 20 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
 
 **:** 
-
-
 
 
 
