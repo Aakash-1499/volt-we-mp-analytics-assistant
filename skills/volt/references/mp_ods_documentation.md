@@ -1642,7 +1642,7 @@ Columns
 
 **Ekta:** Grain
 
-**question_id+usercode+asked_at+answer_id:** Short description
+**feedback_id+usercode+asked_at+answer_id:** Short description
 
 This table contains consigner or operator responses to NPS (score, reasons, comment), trip rating, pickup feedback, ticket/chat CSAT, placement/DR cancel reasons
 
@@ -1650,23 +1650,26 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | question_id | Question answered (e.g. NPS_SCORE, NPS_REASON, TRIP_RATING, PICKUP_RATING, TICKET_CSAT, PLACEMENT_CANCEL_REASON). | NPS_REASON | — | USE |
-| 2 | answer_id | Answer option chosen | 2662148750c3af4b | — | USE |
-| 3 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE1491473 | — | USE |
-| 4 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
-| 5 | asked_at | When the question was answered / shown. | 46346.07460648148 | UTC | USE |
-| 7 | answer_text | Exactly what the user gave: the option, or free text (comments, remarks). | driver late, call XXXXXXXXXX | Comments only; masked | USE |
-| 8 | demand_id | Unique identifier of a demand created by a consigner. | 5303844 | DR cancel | USE |
-| 9 | consignment_code | Unique code assigned to the consignment. | WE35392-1 | Trip, pickup, cancel | USE |
-| 10 | ticket_code | Unique code for the support ticket | T2251213 | Ticket CSAT | USE |
-| 11 | chat_session_id | Unique identifier for a chat session | e30f9dbf-5335-… | Chat CSAT | USE |
-| 12 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 | — | DNU |
+| 1 | feedback_type |  |  |  |  |
+| 2 | feedback_subtype |  |  |  |  |
+| 3 | feedback_version |  |  |  |  |
+| 4 | feedback_id | <missing in Glossary> | NPS_REASON | — | USE |
+| 5 | answer_id | Answer option chosen | 2662148750c3af4b | — | USE |
+| 7 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE1491473 | — | USE |
+| 8 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
+| 9 | asked_at | When the question was answered / shown. | 46346.07460648148 | UTC | USE |
+| 10 | answer_text | Exactly what the user gave: the option, or free text (comments, remarks). | driver late, call XXXXXXXXXX | Comments only; masked | USE |
+| 11 | demand_id | Unique identifier of a demand created by a consigner. | 5303844 | DR cancel | USE |
+| 12 | consignment_code | Unique code assigned to the consignment. | WE35392-1 | Trip, pickup, cancel | USE |
+| 13 | ticket_code | Unique code for the support ticket | T2251213 | Ticket CSAT | USE |
+| 14 | chat_session_id | Unique identifier for a chat session | e30f9dbf-5335-… | Chat CSAT | USE |
+| 15 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 | — | DNU |
 
-| col_1 | feedback_type | NPS, Rating, CSAT, Cancel_reasons | col_4 | col_5 | col_6 |
-| --- | --- | --- | --- | --- | --- |
-|  | feedback_subtype | NPS_score, NPS_reason, Trip_rating, Pickup_rating, Ticket_csat, Placement_cancel_reason, DR_cancel_reason |  |  |  |
-|  | feedback_version | v0,v1,v2 |  |  |  |
-|  | feedback_id | Unique identifier for a question asked |  |  |  |
+**:** 
+
+**:** 
+
+
 
 ## 40_dim_survey
 
