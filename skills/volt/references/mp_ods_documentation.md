@@ -1642,18 +1642,18 @@ Columns
 
 **Ekta:** Grain
 
-**feedback_id+usercode+asked_at+answer_id:** Short description
+**question_id+user_code+asked_at+answer_id:** Short description
 
-This table contains consigner or operator responses to NPS (score, reasons, comment), trip rating, pickup feedback, ticket/chat CSAT, placement/DR cancel reasons
+This table contains consigner or operator responses to NPS (score, reasons, comment), ratings, feedback, ticket/chat CSAT, placement/DR cancel reasons
 
 Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | feedback_type | NPS, Rating, CSAT, Cancel_reasons |  |  |  |
-| 2 | feedback_subtype | NPS_score, NPS_reason, Trip_rating, Pickup_rating, Appstore rating, Ticket_csat, Placement_cancel_reason, DR_cancel_reason |  |  |  |
-| 3 | feedback_version | v0,v1,v2 |  |  |  |
-| 4 | feedback_id | Unique identifier for a question asked | NPS_REASON | — | USE |
+| 1 | question_type | NPS, Rating, CSAT, Cancel_reasons |  |  | USE |
+| 2 | question_subtype | NPS_score, NPS_reason, Trip_rating, Pickup_rating, Appstore rating, Ticket_csat, Placement_cancel_reason, DR_cancel_reason |  |  | USE |
+| 3 | question_version | v0,v1,v2 |  |  | USE |
+| 4 | question_id | Identifier for an asked question | NPS_REASON | — | USE |
 | 5 | answer_id | Answer option chosen | 2662148750c3af4b | — | USE |
 | 7 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE1491473 | — | USE |
 | 8 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
@@ -1678,9 +1678,9 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | question_id | Question answered (e.g. NPS_SCORE, NPS_REASON, TRIP_RATING, PICKUP_RATING, TICKET_CSAT, PLACEMENT_CANCEL_REASON). | NPS_REASON | — | USE |
+| 1 | question_id | Identifier for an asked question | NPS_REASON | — | USE |
 | 2 | answer_id | Answer option chosen | 5ca179e49fc593fa |  | USE |
-| 4 | question_type | rating, single_select, multi_select or freetext. | multi_select |  | USE |
+| 4 | question_type | NPS, Rating, CSAT, Cancel_reasons | multi_select |  | USE |
 | 5 | question_text | Question in plain English. | Reasons for the score |  | USE |
 | 6 | scale_max | Top of the scale for rating questions (5, or 1 for yes / no). | 5 |  | USE |
 | 7 | answer_text | Exactly what the user gave: the option, or free text (comments, remarks). | सही भाड़ा नहीं मिलता है |  | USE |
