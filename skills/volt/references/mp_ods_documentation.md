@@ -1671,7 +1671,7 @@ Columns
 
 **Ekta:** Grain
 
-**question_id:** Short description
+**question_id+answer_id:** Short description
 
 The survey template:a question, its type and text, and available answer options. Note: An option never chosen is not listed.
 
@@ -1682,7 +1682,8 @@ Columns
 | 1 | question_id | Identifier for an asked question | NPS_REASON | — | USE |
 | 2 | selection_type | single_select/ multi_select/free_text | multi_select |  | USE |
 | 3 | question_text | Question in plain English. |  |  |  |
-| 4 | scale_max | Top of the scale for rating questions (5, or 1 for yes / no). | 5 |  | USE |
+| 4 | answer_id | Answer option chosen |  |  |  |
+| 5 | scale_max | Top of the scale for rating questions (5, or 1 for yes / no). | 5 |  | USE |
 | 6 | answer_score | Numeric value of the answer: 1-5 for NPS / trip rating, 1 / 0 for YES-NO and SATISFIED-NOT_SATISFIED. | 1 |  | USE |
 | 7 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
 | 10 | last_message_at | Time of the last message | 46346.11383101852 |  | USE |
