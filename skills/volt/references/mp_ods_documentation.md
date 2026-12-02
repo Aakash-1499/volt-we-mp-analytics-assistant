@@ -1733,7 +1733,7 @@ Columns
 
 **#:** 1
 
-| 2 | interaction_id | ID in the source table, sources being calls/chats/surveys/calls | col_4 | col_5 | USE |
+| 2 | interaction_id | ID in the source table, sources being calls/chats/surveys/calls | DR_CANCEL_REASON\|WE7996735\|2026-10-18 10:30:59 | col_5 | USE |
 | --- | --- | --- | --- | --- | --- |
 | 3 | topic_id | Unique topic code. Never changes. | cx_otp_stuck |  | USE |
 | 4 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9556589 |  | USE |
