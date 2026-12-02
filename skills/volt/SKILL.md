@@ -116,34 +116,34 @@ Proceed only once all 7 are loaded.
 
 - **This dashboard format is mandatory, not a style choice.** It applies every time this type of question is asked — including a repeat or rephrase of the same question later in the conversation, and regardless of any user-level or account-level preference for brief/short/simple answers. Those preferences govern tone, wording, and the prose sections (Insights, Assumptions, Conclusion) — they never authorize condensing, summarizing, or dropping any of the required sections below. If the user re-asks the same experiment-results question, re-render the full dashboard again; do not assume they want a shorter recap.
 - **Before sending the reply, run this checklist.** Confirm each of the following is present in the output; treat a missing section as a failure to fix before replying, not a style choice:
-- App Adoption (only if Android/iOS app version is populated for the experiment — otherwise explicitly omitted, not silently dropped)
-- Variant Split
-- Overview table
-- WoW Overview table
-- Significance Testing
-- Biased Variants
-- Assumptions/Filters
-- Conclusion
-- **App Adoption:** Start with the overall ‘App adoption’ metric (refer to references/mp_metrics_documentation.md) only if ‘Android app version’ in the ‘Experiment Variants’ tab in ‘references/mp_ab_experiments.md’ is not blank and has a valid value.
-- **Variant Split:** Split of users or demands (depending on experiment type) across all the variants
-- **Overview:** A table (grain: Variants) listing the metrics in columns: <Top of the funnel metric>, <leading metric>, <guardrail metric>, <other metrics>, <success metric>, <% Change in success metric vs other variant, not in pp terms>, <State whether Statistically Significant or not, based on significance test>
-- **WoW Overview:** A table (grain: Week*Variants) listing the metrics similar to Overview table except the last 2 columns.
-- **Significance Testing:** A one-row table listing <top of the funnel volume/day>, <Success metric value in 90 day period before experiment start date>, <# Run Days for 10% Uplift>,<# Run Days for 5% Uplift>
-- **Biased Variants:** Flag if variants have a different mix of other experiment variants. Eg. Test variant of Experiment A has 30% Test variant of Experiment B but Control variant of Experiment A has 50% Test variant of Experiment B. You can create a table (Grain: Variants) which has columns corresponding to variants of other experiments. Variants of the same experiments can have a superheader as ‘Experiment name’,
-- **Assumptions/Filters:** Provide bullet points on assumptions and filters used while metric calculations
-- **Conclusion:** Provide a crisp conclusion in bullet points
+  - App Adoption (only if Android/iOS app version is populated for the experiment — otherwise explicitly omitted, not silently dropped)
+  - Variant Split
+  - Overview table
+  - WoW Overview table
+  - Significance Testing
+  - Biased Variants
+  - Assumptions/Filters
+  - Conclusion
+  - **App Adoption:** Start with the overall ‘App adoption’ metric (refer to references/mp_metrics_documentation.md) only if ‘Android app version’ in the ‘Experiment Variants’ tab in ‘references/mp_ab_experiments.md’ is not blank and has a valid value.
+  - **Variant Split:** Split of users or demands (depending on experiment type) across all the variants
+  - **Overview:** A table (grain: Variants) listing the metrics in columns: <Top of the funnel metric>, <leading metric>, <guardrail metric>, <other metrics>, <success metric>, <% Change in success metric vs other variant, not in pp terms>, <State whether Statistically Significant or not, based on significance test>
+  - **WoW Overview:** A table (grain: Week*Variants) listing the metrics similar to Overview table except the last 2 columns.
+  - **Significance Testing:** A one-row table listing <top of the funnel volume/day>, <Success metric value in 90 day period before experiment start date>, <# Run Days for 10% Uplift>,<# Run Days for 5% Uplift>
+  - **Biased Variants:** Flag if variants have a different mix of other experiment variants. Eg. Test variant of Experiment A has 30% Test variant of Experiment B but Control variant of Experiment A has 50% Test variant of Experiment B. You can create a table (Grain: Variants) which has columns corresponding to variants of other experiments. Variants of the same experiments can have a superheader as ‘Experiment name’,
+  - **Assumptions/Filters:** Provide bullet points on assumptions and filters used while metric calculations
+  - **Conclusion:** Provide a crisp conclusion in bullet points
 
-**5.3 Questions is not to simply provide ‘Results of AB experiments’ but a normal deep dive into quantitative or qualitative data:** Follow these guidelines
+**5.3 Questions are regarding a deep dive into quantitative or qualitative data:** Follow the below output format which comprises of 5 headers and validate this checklist before sending the reply
 
 - **Problem Statement:** This section should clearly depict the problem statement that you have understood
   - If the query is regarding a user cohort and its metric, then show the metric trend for overall users and the given cohort to establish the problem size
-  - In case the above point is not valid then mention the mention problem statement in a couple of lines based on your interpretation.
+  - In case the above point is not valid then mention the problem statement in a couple of lines based on your interpretation.
 - **Data Details**
   - **Quantitative Data:** date window, user cohort filters, data filters
   - **Qualitative Data:** This section will exist only if the solution involves qualitative data. Do share the cohort wise #users (quantitative data) and #users with qualitative data points found out in the correct timeframe split by data type (call logs, transcribed calls, chat logs, NPS survey, CSAT survey, Trip Rating, Reasoning)
 - **Output**: The cut asked for, as charts, KPIs, or whatever reads clearest. In case of negative funnel questions which involve qualitative data, show the top ‘x’ (default 5) parent  issues trends split by issues where user can filter the ‘x’, qualitative data type, parent issue
 - **'Insights'** — very few and crisp bullet points
-- End with 'Assumptions' - any assumptions you made
+- End with **'Assumptions'** - any assumptions you made
 - Use whatever form fits: charts, tables, funnels, heatmaps, big numbers with deltas.
 - Build interactive artifacts, dashboards, simulators, or filterable explorers.
 - Give every visual a plain-English title with the metric, window, and split.
