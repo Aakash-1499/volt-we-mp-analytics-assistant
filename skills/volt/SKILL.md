@@ -94,7 +94,7 @@ Proceed only once all 7 are loaded.
   - Chat Logs (Consigner App/ Operator App)
   - Chat Messages Logs (Consigner App/ Operator App)
   - Surveys (NPS/CSAT/ Trip Rating/ Reasoning (DR_CANCEL_REASON/ PICKUP_REASONS/ PICKUP_RATING/ PICKUP_REMARKS/ TRIP_REASONS/ TRIP_DAMAGE_TYPE/ PLACEMENT_CANCEL_REASON)
-  - Issues (
+  - Issues (Parent Topic of the Issue, Topic of the Issue)
 - **These tables hold the complete qualitative data in our ODS:**
   - Mp_analytics_core.fact_call_logs
   - Mp_analytics_core.fact_call_transcripts
