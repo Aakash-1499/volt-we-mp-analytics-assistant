@@ -1642,7 +1642,7 @@ Columns
 
 **Ekta:** Grain
 
-**question_id+user_code+asked_at+answer_id:** Short description
+**question_id+user_code+asked_at:** Short description
 
 This table contains consigner or operator responses to NPS (score, reasons, comment), ratings, feedback, ticket/chat CSAT, placement/DR cancel reasons
 
@@ -1670,7 +1670,7 @@ Columns
 
 **Ekta:** Grain
 
-**question_id + answer_id:** Short description
+**question_id:** Short description
 
 The survey template:a question, its type and text, and available answer options. Note: An option never chosen is not listed.
 
@@ -1679,13 +1679,13 @@ Columns
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
 | 1 | question_id | Identifier for an asked question | NPS_REASON | — | USE |
-| 2 | answer_id | Answer option chosen | 5ca179e49fc593fa |  | USE |
-| 4 | question_type | NPS, Rating, CSAT, Cancel_reasons | multi_select |  | USE |
-| 5 | question_text | Question in plain English. | Reasons for the score |  | USE |
-| 6 | scale_max | Top of the scale for rating questions (5, or 1 for yes / no). | 5 |  | USE |
-| 7 | answer_text | Exactly what the user gave: the option, or free text (comments, remarks). | सही भाड़ा नहीं मिलता है |  | USE |
-| 8 | answer_score | Numeric value of the answer: 1-5 for NPS / trip rating, 1 / 0 for YES-NO and SATISFIED-NOT_SATISFIED. | 1 |  | USE |
-| 9 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
+| 2 | selection_type | single_select/ multi_select/free_text | multi_select |  | USE |
+| 3 | question_text | Question in plain English. |  |  |  |
+| 4 | scale_max | Top of the scale for rating questions (5, or 1 for yes / no). | 5 |  | USE |
+| 5 | answer_id | Answer option chosen | 5ca179e49fc593fa |  | USE |
+| 6 | answer_text | Exactly what the user gave: the option, or free text (comments, remarks). | सही भाड़ा नहीं मिलता है |  | USE |
+| 7 | answer_score | Numeric value of the answer: 1-5 for NPS / trip rating, 1 / 0 for YES-NO and SATISFIED-NOT_SATISFIED. | 1 |  | USE |
+| 8 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
 | 10 | last_message_at | Time of the last message | 46346.11383101852 |  | USE |
 | 11 | demand_id | Unique identifier of a demand created by a consigner. | 5328450 |  | USE |
 | 12 | consignment_code | Unique code assigned to the consignment. | WE35392-2837691 |  | USE |
@@ -1697,11 +1697,6 @@ Columns
 | 18 | chat_feedback_comment | Free-text comment with the feedback. | loading party still not received my call |  | USE |
 | 19 | chat_feedback_at | Time feedback was given. | 46346.104108796295 |  | USE |
 | 20 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
-
-| col_1 | question_id | Unique identifier of a question/feedback | col_4 | col_5 | col_6 |
-| --- | --- | --- | --- | --- | --- |
-|  | question_text | Question description |  |  |  |
-|  | question_type | single_select/ multi_select/free_text |  |  |  |
 
 ## 41_dim_taxonomy
 
