@@ -88,6 +88,8 @@ Proceed only once all 7 are loaded.
 
 **4.4 Qualitative Data:** If you have understood the questions is around qualitative data (or a mix of Qualitative and Quantitative data) and the user has provided consent, then keep these things in mind while solving the user query:
 
+- **Qualitative data in our marketplace has the following types and subtypes:**
+  - Calls ( Consignor and Wheelseye/ Operator and Wheelseye/ Consignor and Operator)
 - **These tables hold the complete qualitative data in our ODS:**
   - Mp_analytics_core.fact_call_logs
   - Mp_analytics_core.fact_call_transcripts
