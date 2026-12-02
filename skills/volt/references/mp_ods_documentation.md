@@ -1703,9 +1703,10 @@ Columns
 | 19 | chat_feedback_at | Time feedback was given. | 46346.104108796295 |  | USE |
 | 20 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
 
-**:** 
-
-
+| col_1 | question_id | Unique identifier of a question/feedback | col_4 | col_5 | col_6 |
+| --- | --- | --- | --- | --- | --- |
+|  | question_text | Question description |  |  |  |
+|  | question_type | single_select/ multi_select/free_text |  |  |  |
 
 ## 41_dim_taxonomy
 
