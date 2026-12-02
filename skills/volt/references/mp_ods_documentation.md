@@ -1662,6 +1662,10 @@ Columns
 | 11 | chat_session_id | Unique identifier for a chat session | e30f9dbf-5335-… | Chat CSAT | USE |
 | 12 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 | — | DNU |
 
+| col_1 | feedback_type | NPS, Rating, CSAT, Cancel_reasons | col_4 | col_5 | col_6 |
+| --- | --- | --- | --- | --- | --- |
+|  | feedback_subtype | NPS_score, NPS_reason, Trip_rating, Pickup_rating, Ticket_csat, Placement_cancel_reason, DR_cancel_reason |  |  |  |
+
 ## 40_dim_survey
 
 **mp_analytics_core.dim_survey:** Owner
