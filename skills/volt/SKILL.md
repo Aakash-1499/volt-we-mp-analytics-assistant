@@ -135,7 +135,7 @@ Proceed only once all 7 are loaded.
 - **Assumptions/Filters:** Provide bullet points on assumptions and filters used while metric calculations
 - **Conclusion:** Provide a crisp conclusion in bullet points
 
-**5.3 Question not around AB experiments or Questions is not to simply provide ‘Results of AB experiments’ but a Deeper dive into something particular in an AB experiment:** Follow these guidelines
+**5.3 Questions is not to simply provide ‘Results of AB experiments’ but a normal deep dive into quantitative or qualitative data:** Follow these guidelines
 
 - Start with the output — the cut asked for, as charts, KPIs, or whatever reads clearest.
 - Follow with 'Insights' — very few and crisp bullet points
