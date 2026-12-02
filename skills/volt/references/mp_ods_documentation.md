@@ -1650,7 +1650,7 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | survey_type | Type of survey : NPS, Rating, CSAT, Cancel_reasons |  |  | USE |
+| 1 | survey_type | Type of survey : NPS, Rating, CSAT, Exit_reasons |  |  | USE |
 | 2 | survey_subtype | Specific type of survey : NPS_score, NPS_reason, Trip_rating, Pickup_rating, Appstore rating, Ticket_csat, Placement_cancel_reason, DR_cancel_reason |  |  | USE |
 | 3 | question_version | v0,v1,v2 |  |  | USE |
 | 4 | question_id | Identifier for a survey/feedback/NPS question | NPS_REASON | — | USE |
