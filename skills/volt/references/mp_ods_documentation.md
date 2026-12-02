@@ -1581,7 +1581,7 @@ Columns
 | 7 | ticket_code | Unique code for the support ticket | T2250156 | — | USE |
 | 8 | followup_call_log_id | First inbound call by the same user within 60 min after the chat | MCUBE-0a1b… | — | USE |
 | 9 | consignment_code | Unique code assigned to the consignment. | WE35392-2837691 | — | USE |
-| 10 | related_trip_consigner_user_code |  | WE9562223 | Operator chats only | USE |
+| 10 | related_trip_consigner_user_code | consigner mapped to the trip in question | WE9562223 | Operator chats only | USE |
 | 11 | issue_selected | Issue the user picked in the chat menu (operator chat). | NO_RESPONSE_GTL | Moves to fact_interaction_topics | USE |
 | 12 | trip_stage | Trip stage the issue belongs to: MP_GTL, MP_LOADING, MP_TRANSIT, MP_UNLOADING, MP_TRIP_END, MP_KYC ... | MP_GTL | — | USE |
 | 13 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 | — | DNU |
@@ -1650,26 +1650,19 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | feedback_type |  |  |  |  |
-| 2 | feedback_subtype |  |  |  |  |
-| 3 | feedback_version |  |  |  |  |
-| 4 | feedback_id | <missing in Glossary> | NPS_REASON | — | USE |
+| 1 | feedback_type | NPS, Rating, CSAT, Cancel_reasons |  |  |  |
+| 2 | feedback_subtype | NPS_score, NPS_reason, Trip_rating, Pickup_rating, Appstore rating, Ticket_csat, Placement_cancel_reason, DR_cancel_reason |  |  |  |
+| 3 | feedback_version | v0,v1,v2 |  |  |  |
+| 4 | feedback_id | Unique identifier for a question asked | NPS_REASON | — | USE |
 | 5 | answer_id | Answer option chosen | 2662148750c3af4b | — | USE |
 | 7 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE1491473 | — | USE |
 | 8 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
 | 9 | asked_at | When the question was answered / shown. | 46346.07460648148 | UTC | USE |
-| 10 | answer_text | Exactly what the user gave: the option, or free text (comments, remarks). | driver late, call XXXXXXXXXX | Comments only; masked | USE |
-| 11 | demand_id | Unique identifier of a demand created by a consigner. | 5303844 | DR cancel | USE |
-| 12 | consignment_code | Unique code assigned to the consignment. | WE35392-1 | Trip, pickup, cancel | USE |
-| 13 | ticket_code | Unique code for the support ticket | T2251213 | Ticket CSAT | USE |
-| 14 | chat_session_id | Unique identifier for a chat session | e30f9dbf-5335-… | Chat CSAT | USE |
-| 15 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 | — | DNU |
-
-**:** 
-
-**:** 
-
-
+| 10 | demand_id | Unique identifier of a demand created by a consigner. | 5303844 | DR cancel | USE |
+| 11 | consignment_code | Unique code assigned to the consignment. | WE35392-1 | Trip, pickup, cancel | USE |
+| 12 | ticket_code | Unique code for the support ticket | T2251213 | Ticket CSAT | USE |
+| 13 | chat_session_id | Unique identifier for a chat session | e30f9dbf-5335-… | Chat CSAT | USE |
+| 14 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 | — | DNU |
 
 ## 40_dim_survey
 
@@ -1687,7 +1680,6 @@ Columns
 | --- | --- | --- | --- | --- | --- |
 | 1 | question_id | Question answered (e.g. NPS_SCORE, NPS_REASON, TRIP_RATING, PICKUP_RATING, TICKET_CSAT, PLACEMENT_CANCEL_REASON). | NPS_REASON | — | USE |
 | 2 | answer_id | Answer option chosen | 5ca179e49fc593fa |  | USE |
-| 3 | survey_type | Survey the question belongs to: NPS, TRIP_RATING, PICKUP_FEEDBACK, TICKET_CSAT, CHAT_CSAT, CANCEL_REASON, DR_CANCEL_REASON. Use to pull a whole survey (score + reasons + comment). | NPS |  | USE |
 | 4 | question_type | rating, single_select, multi_select or freetext. | multi_select |  | USE |
 | 5 | question_text | Question in plain English. | Reasons for the score |  | USE |
 | 6 | scale_max | Top of the scale for rating questions (5, or 1 for yes / no). | 5 |  | USE |
