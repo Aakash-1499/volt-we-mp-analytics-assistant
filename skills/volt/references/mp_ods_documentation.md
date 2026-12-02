@@ -1650,8 +1650,8 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | question_type | NPS, Rating, CSAT, Cancel_reasons |  |  | USE |
-| 2 | question_subtype | NPS_score, NPS_reason, Trip_rating, Pickup_rating, Appstore rating, Ticket_csat, Placement_cancel_reason, DR_cancel_reason |  |  | USE |
+| 1 | survey_type | Type of survey : NPS, Rating, CSAT, Cancel_reasons |  |  | USE |
+| 2 | survey_subtype | Specific type of survey : NPS_score, NPS_reason, Trip_rating, Pickup_rating, Appstore rating, Ticket_csat, Placement_cancel_reason, DR_cancel_reason |  |  | USE |
 | 3 | question_version | v0,v1,v2 |  |  | USE |
 | 4 | question_id | Identifier for a survey/feedback/NPS question | NPS_REASON | — | USE |
 | 5 | answer_id | Chosen answer option | 2662148750c3af4b | — | USE |
@@ -1682,7 +1682,7 @@ Columns
 | --- | --- | --- | --- | --- | --- |
 | 1 | question_id | Identifier for a survey/feedback/NPS question | NPS_REASON | — | USE |
 | 2 | selection_type | single_select/ multi_select/free_text | multi_select |  | USE |
-| 3 | question_text | Question in plain English. |  |  | USE |
+| 3 | question_text | Question description |  |  | USE |
 | 4 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
 | 10 | last_message_at | Time of the last message | 46346.11383101852 |  | USE |
 | 11 | demand_id | Unique identifier of a demand created by a consigner. | 5328450 |  | USE |
