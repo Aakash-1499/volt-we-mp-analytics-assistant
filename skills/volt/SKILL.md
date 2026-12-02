@@ -141,8 +141,8 @@ Proceed only once all 7 are loaded.
 - **Data Details**
   - **Quantitative Data:** date window, user cohort filters, data filters
   - **Qualitative Data:** This section will exist only if the solution involves qualitative data. Do share the cohort wise #users (quantitative data) and #users with qualitative data points found out in the correct timeframe split by data type (call logs, transcribed calls, chat logs, NPS survey, CSAT survey, Trip Rating, Reasoning)
-- **Output**: The cut asked for, as charts, KPIs, or whatever reads clearest. In case of negative funnel questions which involve qualitative data, show the top ‘x’ (default 5) parent  issues trends split by issues where user can filter the ‘x’, qualitative data type, parent issue
-- **'Insights'** — very few and crisp bullet points
+- **Output**: The cut asked for, as charts, KPIs, or whatever reads clearest. In case of negative funnel questions which involve qualitative data, show the top ‘x’ (default 5) parent issues (overall time period and monthly trend) and top ‘x’ specific issues (overall time period and monthly trend) where the user can filter the ‘x’, qualitative data type. Users can click on the parent issue and the specific issue chart should filter based on that.
+- **'Insights'** — very few(2-3 in most cases) and crisp bullet points
 - End with **'Assumptions'** - any assumptions you made
 - Use whatever form fits: charts, tables, funnels, heatmaps, big numbers with deltas.
 - Build interactive artifacts, dashboards, simulators, or filterable explorers.
