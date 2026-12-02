@@ -114,10 +114,8 @@ Proceed only once all 7 are loaded.
 
 **5.2 A/B Experiments:** If the user simply asks for a particular A/B experiment's results till date, present the following metrics in a neat dashboard in chat window itself:
 
-**This dashboard format is mandatory, not a style choice.** It applies every time this type of question is asked — including a repeat or rephrase of the same question later in the conversation, and regardless of any user-level or account-level preference for brief/short/simple answers. Those preferences govern tone, wording, and the prose sections (Insights, Assumptions, Conclusion) — they never authorize condensing, summarizing, or dropping any of the required sections below. If the user re-asks the same experiment-results question, re-render the full dashboard again; do not assume they want a shorter recap.
-
-**Before sending the reply, run this checklist.** Confirm each of the following is present in the output; treat a missing section as a failure to fix before replying, not a style choice:
-
+- **This dashboard format is mandatory, not a style choice.** It applies every time this type of question is asked — including a repeat or rephrase of the same question later in the conversation, and regardless of any user-level or account-level preference for brief/short/simple answers. Those preferences govern tone, wording, and the prose sections (Insights, Assumptions, Conclusion) — they never authorize condensing, summarizing, or dropping any of the required sections below. If the user re-asks the same experiment-results question, re-render the full dashboard again; do not assume they want a shorter recap.
+- **Before sending the reply, run this checklist.** Confirm each of the following is present in the output; treat a missing section as a failure to fix before replying, not a style choice:
 - App Adoption (only if Android/iOS app version is populated for the experiment — otherwise explicitly omitted, not silently dropped)
 - Variant Split
 - Overview table
