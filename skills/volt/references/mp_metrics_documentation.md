@@ -320,7 +320,11 @@ Wheelseye MP — Metrics Definitions
 | 3 | body_type |
 | 3 | sales_team |
 
-**4:** 4
+4
+
+| 4 | cx_segment |
+| --- | --- |
+| 4 | demand_payment_plan |
 
 **4:** 4
 
@@ -328,7 +332,7 @@ Wheelseye MP — Metrics Definitions
 
 **4:** 4
 
-**4:** 4
+4
 
 | 5 | tyre |
 | --- | --- |
