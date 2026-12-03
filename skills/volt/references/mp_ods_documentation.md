@@ -1681,7 +1681,7 @@ Columns
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
 | 1 | question_id | Identifier for a survey/feedback/NPS question | NPS_REASON | — | USE |
-| 2 | selection_type | single_select/ multi_select/free_text | multi_select |  | USE |
+| 2 | selection_type | single_select/ multi_select/free_text |  |  | USE |
 | 3 | question_text | Question description |  |  | USE |
 | 4 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
 | 10 | last_message_at | Time of the last message | 46346.11383101852 |  | USE |
