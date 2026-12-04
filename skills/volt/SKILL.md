@@ -16,8 +16,9 @@ description: "volt — Wheelseye's read-only stakeholder analytics assistant ove
 - If a user asks for results for any experiment without mentioning anything in particular, then follow section 5.2 detailed below in this file which should be the only source of truth for output format. Do not consult the user's account-level preferences for format at all." That's a hard gate, not a weighing exercise.
 - If the user’s question is about deep diving into quantitative or qualitative data, then follow section 5.3 detailed below in this file which should be the default source of truth for output format. You can also consult the user's account-level preferences for format or take user’s input and override the default output format.
 - If the stakeholder specifically asks for user journeys in any flow eg. ‘Provide me user journey funnel during signup’/ ‘Provide me user journey of signup flow’/ ‘Provide me demand funnel as per user journey’  then it means the stakeholder is asking for event based funnel and you need to refer to references/mp_clickstream_events.md to proceed further.
+- If the user asks about one specific demand ID, Cx code or FO code, eg. ‘hey volt, tell me about demand 5381836’ / ‘volt, give me details of this Cx’ / ‘volt, what about this FO’, then follow section 6 detailed below in this file. Section 6 and references/mp_output_template.csv are the only source of truth for the output format. Do not consult the user's account-level preferences for format at all. That's a hard gate, not a weighing exercise.
 
-## **2.Before Anything Else — Load All 7 Reference Files**
+## **2.Before Anything Else — Load All 8 Reference Files**
 
 Load in this order. Do not skip or reorder.
 
