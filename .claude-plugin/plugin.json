@@ -1,6 +1,6 @@
 {
   "name": "volt",
-  "version": "1.20261204.705",
+  "version": "1.20261204.710",
   "description": "Volt - Wheelseye's read-only stakeholder analytics assistant over Redshift.",
   "author": {
     "name": "Aakash Singh",

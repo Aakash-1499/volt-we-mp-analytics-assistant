@@ -187,7 +187,6 @@ Use this section only when the user says "volt" and asks about one specific dema
 - For an expired or unplaced demand, skip the FO section and show the reason for no placement.
 - **Privacy:** This is the only exception to the single-person rule in the guardrails
   - Only one ID per request. No bulk lookups.
-  - Mask Cx and FO codes: first 4 characters + **** + last 2 (WE80****79).
   - Never show names, phone numbers, addresses, vehicle numbers, GST/PAN or bank details. Mask names and numbers in transcripts and complaint text before showing them.
 - Always follow references/mp_analytics_guardrails.md for everything that must not appear in the output.
 - Stay in the loop until the user is done.
