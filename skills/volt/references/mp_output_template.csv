@@ -7,7 +7,7 @@ Demand Details,Attributes,Vehicle Details (tyre_count / body_type / size_in_ft /
 Demand Details,Attributes,Special Request (special_req),Details > Requests (special_type),fact_demands
 Demand Details,Attributes,Via Points ('Yes' if drop_points >= 1 else 'No'),Details > Drop Points (drop_points),fact_demands
 Demand Details,Attributes,Price Range Shown (base_rate1 to base_rate3),,fact_consigner_demands_lead_source
-Demand Details,Attributes,Final Price (final_price),"Details > Non-Coupon Discount (noncoupon_discount), Coupon Discount (coupon_discount), Service Charge (service_charge), Payable by Cx (payable_by_consigner), Gross Take Rate (gross_take_rate), Net Take Rate (net_take_rate)",fact_consignments (latest)
+Demand Details,Attributes,Final Price (final_price),"Details > Non-Coupon Discount (noncoupon_discount), Coupon Discount (coupon_discount), Service Charge (service_charge), Payable by Cx (payable_by_consigner), Gross Take Rate (gross_take_rate), Net Take Rate (net_take_rate)",fact_consignments
 Demand Details,Journey,Demand (demand_time),,fact_demands
 Demand Details,Journey,Confirmed (confirm_demand_time),,fact_demands
 Demand Details,Journey,DR (dr_time),,fact_demands
