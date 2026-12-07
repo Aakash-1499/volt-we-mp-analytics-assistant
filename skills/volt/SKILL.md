@@ -166,11 +166,11 @@ Proceed only once all 7 are loaded.
 
 - **Response shape (hard rule):**
   - Write only one line first: 'Pulling details for <demand/Cx/FO> <ID>’
-  - Then show the title(Size:2.5x the normal text): <Demand/Cx/FO> <ID>
+  - Then show the title(Size:2.5x the normal text, Bold, : ): <Demand/Cx/FO> <ID>
   - Then show the widget which is detailed in the next point.
   - Write nothing after the widget: no summary, no insights, no conclusion.
 - **Widget Output Format**
-  - **Headers** (2x the normal text)**:** The selected mandatory sections (based on section 3.5
+  - **Headers** (2x the normal text)**:** The selected mandatory sections (based on Section 3.5 above)
 - **Source of truth:**
   - Show every attribute in this file, and only those. Don't add anything from memory.
   - Don't add any tile, button or section that isn't in this file.
