@@ -1,4 +1,4 @@
-Section,Category,Format,Attribute,Options & Details,Source Table
+Section,Category,Format,Primary Attribute,Secondary Attribute,Source Table
 Demand Details,Attributes,List,ID (demand_id),,fact_demands
 Demand Details,Attributes,List,Origin (origin_district),"Details > Region (origin_region), State (origin_state), Cluster (origin_cluster)",fact_demands + dim_mp_districts
 Demand Details,Attributes,List,Destination (destination_district),"Details > Region (destination_region), State (destination_state), Cluster (destination_cluster)",fact_demands + dim_mp_districts
