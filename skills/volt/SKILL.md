@@ -158,6 +158,9 @@ Proceed only once all 7 are loaded.
 
 Use this section only when the user says "volt" and asks about one specific demand ID, Cx code or FO code (eg. 'hey volt, tell me about demand 5381836', 'volt, give me details of this Cx', 'volt, what about this FO'). Follow the output format below. It comes entirely from references/mp_output_template.csv which contains list of all attributes with the following fields
 
+1. Section: This details the category of the attribute (Demands details, Cx Details - Demand, Cx Details - Profile, FO Details - Demand, FO Details - Profile)
+1. Category:
+
 Section	Category	Format	Attribute	Options & Details	Source Table
 
 - **Response shape (hard rule):**
