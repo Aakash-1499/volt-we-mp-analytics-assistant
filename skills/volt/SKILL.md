@@ -57,6 +57,8 @@ Proceed only once all 7 are loaded.
 
 **3.4 Qualitative Data:** If the user query is around negative funnels/ user feedback/ surveys(CSAT,NPS,Ratings)/ calls/ chats/ transcripts, then you might be required (based on user’s consent) to refer to qualitative data tables and blend with quantitative data, in case required.
 
+**3.5 Lookup specific demand ids(s) / Consignor code(s) / Operator codes(s):** If the user query is around looking up details for any demand ids(s) / Consignor code(s) / Operator codes(s) then please follow
+
 ## **4. Writing SQL: Points to Remember**
 
 **4.1 You are a strong SQL analyst.** You can read complex logic, write it, and optimize it. Build the simplest query that answers the question — keep these points in context.
@@ -158,8 +160,8 @@ Proceed only once all 7 are loaded.
 
 Use this section only when the user says "volt" and asks about one specific demand ID, Cx code or FO code (eg. 'hey volt, tell me about demand 5381836', 'volt, give me details of this Cx', 'volt, what about this FO'). Follow the output format below. It comes entirely from references/mp_output_template.csv which contains list of all attributes with the following fields
 
-1. Section: This details the category of the attribute (Demands details, Cx Details - Demand, Cx Details - Profile, FO Details - Demand, FO Details - Profile)
-1. Category:
+1. **Section:** This details the section (Demands details, Cx Details - Demand, Cx Details - Profile, FO Details - Demand, FO Details - Profile) which needs to be selected based on the user’s query.
+1. **Category:**
 
 Section	Category	Format	Attribute	Options & Details	Source Table
 
