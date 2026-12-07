@@ -161,7 +161,7 @@ Proceed only once all 7 are loaded.
   - Then show the widget which is detailed in the next point.
   - Write nothing after the widget: no summary, no insights, no conclusion.
 - **Widget Output Format**
-  - Selections: Then show the title(Size:2.5x the normal text, Bold, Royal Blue on White/Black background): <Demand/Cx/FO> <ID>
+  - **Tabs** (Size:2.5x the normal text, Bold, Royal Blue on White/Black background)**:** Top of the widget should show the tab(s) where each tab represents the <Demand/Cx/FO> <ID> input by the user and the selected tab should filter the whole view.
   - **Headers** (2x the normal text, Bold, Underlined, Navy Blue in Light mode/ Orange in Dark Mode)**:** Display the selected mandatory sections (based on Section 3.5 above) as Clickable buttons horizontally. The leftmost button should be selected by default and a selected button's background color should be light blue.
   - **Subheaders (**1.5x the normal text, Bold, Navy Blue on White background/ Orange on Black Background, Right Indent +2): The unique values in ‘‘Subheader’ field corresponding to the selected section.
   - **Attributes (**1.5x the normal text, Bold, Black on White background/ Grey on Black Background, Right Indent +4): The unique values in ‘Primary Attribute’ field corresponding to the selected section.Use only the business name as the label (the text before the bracket in Attribute).
