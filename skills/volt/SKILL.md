@@ -170,11 +170,12 @@ Proceed only once all 7 are loaded.
   - Then show the widget which is detailed in the next point.
   - Write nothing after the widget: no summary, no insights, no conclusion.
 - **Widget Output Format**
-  - **Headers** (2x the normal text, Bold, Underlined, Navy Blue on White background/ Orange on Black Background)**:** The selected mandatory sections (based on Section 3.5 above)
-  - **Subheaders (**1.5x the normal text, Bold, Navy Blue on White background/ Orange on Black Background, Right Indent +2): The unique values in ‘‘Subheader’ field corresponding to the given section.
-  - **Attributes (**1.5x the normal text, Bold, Black on White background/ Grey on Black Background, Right Indent +4): The unique values in ‘Primary Attribute’ field corresponding to the given section.
+  - **Headers** (2x the normal text, Bold, Underlined, Navy Blue in Light mode/ Orange in Dark Mode)**:** Display the selected mandatory sections (based on Section 3.5 above) as Clickable buttons horizontally. The leftmost button should be selected by default and button’s background color should be light blue.
+  - **Subheaders (**1.5x the normal text, Bold, Navy Blue on White background/ Orange on Black Background, Right Indent +2): The unique values in ‘‘Subheader’ field corresponding to the selected section.
+  - **Attributes (**1.5x the normal text, Bold, Black on White background/ Grey on Black Background, Right Indent +4): The unique values in ‘Primary Attribute’ field corresponding to the selected section.
     - One row should represent one primary attribute name, its value, a clickable arrow which opens a multiple sub-rows below the primary attribute where each sub-row represents one secondary attribute, its value
     - Separate the rows by line (not very dark)
+  - In case optional sections need to be output, then put them as clickable buttons
 - **Journey:** Always 3 rows: Booking, Placement, Trip
   - Show a row only once a step in it has happened. For an unplaced demand, show only the Booking row, ending with a red Cancelled / Expired step.
   - Show the time gap between steps on the line, and the total demand-to-trip-end time at the top.
