@@ -115,6 +115,8 @@ Proceed only once all 7 are loaded.
 - **User cohort:** In case a specific user cohort is mentioned, then it might require looking into quantitative data and blending it with qualitative data
 - **Blending conditions:** Always make sure to use timestamps effectively while blending qualitative data and quantitative data. Eg. User asks ‘Share the negative funnel of LDP to Valid Bid for  Non-activated FOs’ then it means we have to fetch User Cohort (Non-activated FOs who have done at least 1 LDP and 0 Valid Bid), Timestamps (First Valid Bid timestamp of the user) from the quantitative data and find out their qualitative data points from the First Valid Bid timestamp onwards (calls/chats/surveys(CSAT,NPS,Ratings),etc)) and then build a view.
 
+**4.5 Lookup specific demand ids(s) / Consignor code(s) / Operator codes(s):** If the user query is around looking up details for any demand ids(s) / Consignor code(s) / Operator codes(s) then you need to select the right section(s) from ‘Section’ field in mp_output_template.md in order to land at the right metrics in ‘Primary Attributes’ and ‘Secondary Attribute’ fields which need to be fetched from ODS and displayed in the output. The conditions for
+
 ## **5. Sharing Output: Points to Remember**
 
 **5.1 You are a strong analyst and a strong data visualizer.**
