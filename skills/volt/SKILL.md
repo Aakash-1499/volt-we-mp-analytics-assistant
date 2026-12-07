@@ -57,10 +57,11 @@ Proceed only once all 7 are loaded.
 
 **3.4 Qualitative Data:** If the user query is around negative funnels/ user feedback/ surveys(CSAT,NPS,Ratings)/ calls/ chats/ transcripts, then you might be required (based on user’s consent) to refer to qualitative data tables and blend with quantitative data, in case required.
 
-**3.5 Lookup specific demand ids(s) / Consignor code(s) / Operator codes(s):** If the user query is around looking up details for any demand ids(s) / Consignor code(s) / Operator codes(s) then you need to select the right section(s) from mp_output_template.md in order to land at the right primary and secondary attributes which need to be fetched from ODS and displayed in the output. The conditions for section selection is as follows
+**3.5 Lookup specific demand ids(s) / Consignor code(s) / Operator codes(s):** If the user query is around looking up details for any demand ids(s) / Consignor code(s) / Operator codes(s) then you need to select the right section(s) from ‘Section’ field in mp_output_template.md in order to land at the right metrics in ‘Primary Attributes’ and ‘Secondary Attribute’ fields which need to be fetched from ODS and displayed in the output. The conditions for ‘Section’ selection is as follows
 
-- User looks up demand id (s): Mandatory Sections (Demands details, Cx Details - Demand, Cx Details - Profile, FO Details - Demand, FO Details - Profile)
-- User looks up consignor code(s): Mandatory Sections
+- User looks up demand id (s): Mandatory Sections (Demands details, Cx Details - Demand, FO Details - Demand), Optional Sections (Cx Details - Profile, FO Details - Profile)
+- User looks up consignor code(s): Mandatory Sections (Cx Details - Profile)
+- User looks up operator code(s): Mandatory Sections (FO Details - Profile)
 
 ## **4. Writing SQL: Points to Remember**
 
@@ -162,11 +163,6 @@ Proceed only once all 7 are loaded.
 ## **6. Lookup: One Demand / Cx / FO**
 
 Use this section only when the user says "volt" and asks about one specific demand ID, Cx code or FO code (eg. 'hey volt, tell me about demand 5381836', 'volt, give me details of this Cx', 'volt, what about this FO'). Follow the output format below. It comes entirely from references/mp_output_template.csv which contains list of all attributes with the following fields
-
-1. **Section:** This details the section (Demands details, Cx Details - Demand, Cx Details - Profile, FO Details - Demand, FO Details - Profile) which needs to be selected based on the user’s query.
-1. **Category:**
-
-Section	Category	Format	Attribute	Options & Details	Source Table
 
 - **Response shape (hard rule):**
   - Write only one line first: 'Pulling details for demand <ID>…' (or Cx / FO).
