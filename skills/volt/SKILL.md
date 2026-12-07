@@ -172,7 +172,9 @@ Proceed only once all 7 are loaded.
 - **Widget Output Format**
   - **Headers** (2x the normal text, Bold, Underlined, Navy Blue on White background/ Orange on Black Background)**:** The selected mandatory sections (based on Section 3.5 above)
   - **Subheaders (**1.5x the normal text, Bold, Navy Blue on White background/ Orange on Black Background, Right Indent +2): The unique values in ‘‘Subheader’ field corresponding to the given section.
-  - Attributes **(**1.5x the normal text, , Bold, Royal Blue Colour, Right Indent +2):
+  - **Attributes (**1.5x the normal text, Bold, Black on White background/ Grey on Black Background, Right Indent +4): The unique values in ‘Primary Attribute’ field corresponding to the given section.
+    - One row should represent one primary attribute name, its value, a clickable arrow which opens a multiple sub-rows below the primary attribute where each sub-row represents one secondary attribute, its value
+    - Separate the rows by line (not very dark)
 - **Source of truth:**
   - Show every attribute in this file, and only those. Don't add anything from memory.
   - Don't add any tile, button or section that isn't in this file.
