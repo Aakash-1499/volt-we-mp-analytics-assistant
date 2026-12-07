@@ -165,9 +165,48 @@ Proceed only once all 7 are loaded.
 **5.4 Lookup specific demand ids(s) / Consignor code(s) / Operator codes(s):** If the user query is around looking up details for any demand ids(s) / Consignor code(s) / Operator codes(s), strictly follow the output format below which will have references to the mp_output_template.md file:
 
 - **Response shape (hard rule):**
-  - Write only one line first: 'Pulling details for demand <ID>…' (or Cx / FO).
+  - Write only one line first: 'Pulling details for <demand/Cx/FO> <ID>’
   - Then show the widget. Write nothing after it: no summary, no insights, no conclusion.
-- **Source of truth:** Always read references/mp_output_template.csv first
+- **Source of truth:**
+  - Show every attribute in this file, and only those. Don't add anything from memory.
+  - Don't add any tile, button or section that isn't in this file.
+  - If a row is added to the file it should appear in the output, and if a row is removed it should disappear.
+  - Take each attribute's data only from the 'Source Table' listed for it in the file.
+- **Which view to show**
+  - Demand ID: Demand Details + Cx Details (this demand) + FO Details (this demand). The Cx and FO profiles open behind buttons.
+  - Cx code: only the Cx Profile, including past demands.
+  - FO code: only the FO Profile, including past placements.
+- Put a line at the top: 'Click to open, click again to close · Grey tiles are view only · Times in IST'.
+- **Header:** ID, date and time, and a status pill (Fulfilled / Expired / Cancelled etc.).
+- **Attributes:** Show them as a tile grid
+  - A row that has 'Options & Details' becomes a clickable tile: white card + border + arrow icon on the right. Clicking opens a details panel below the grid, and clicking again or ✕ closes it.
+  - A row without details becomes a view-only tile: grey, no border, no icon.
+- **Journey:** Always 3 rows: Booking, Placement, Trip
+  - Show a row only once a step in it has happened. For an unplaced demand, show only the Booking row, ending with a red Cancelled / Expired step.
+  - Show the time gap between steps on the line, and the total demand-to-trip-end time at the top.
+  - Steps with details are clickable. A backout step is red.
+  - Show 'only if …' rows only when that condition is true.
+- **Sub-headings:** Inside the Cx and FO sections, always use the same three: Attributes / Feedback / Calls, chats and tickets. Profile sections get their own groups (Activity, Performance, etc.).
+- **Buttons:**
+  - Dark = opens a full view (Open Cx profile / Open FO profile). It expands inline and becomes 'Hide' when open.
+  - Outlined = drill-down (Call log, Transcripts, Complaint text, Open demand). It sends a follow-up volt prompt.
+- **Data Details:** the last button (outlined). It shows each attribute's table and column, the filters, data freshness, masking and time zone. Table and column names may appear only here.
+- Use only the business name as the label (the text before the bracket in Attribute).
+- Times are stored in UTC, so always show them in IST.
+- Drop the state suffix from district names (INDORE_MADHYA PRADESH → Indore).
+- Show take rate as a ₹ amount plus % of payable by Cx, and service charge as a %.
+- **Missing values:**
+  - Rating 0 = 'Not rated', unanswered feedback = 'Not answered', other missing data = '–'. Never show a blank or an error.
+  - For an expired or unplaced demand, skip the FO section and show one line instead: 'No vehicle was placed on this demand.' Show the reason for no placement in the Cx section.
+- **Privacy:** This is the only exception to the single-person rule in the guardrails
+  - Only one ID per request. No bulk lookups.
+  - Never show names, phone numbers, addresses, vehicle numbers, GST/PAN or bank details. Mask names and numbers in transcripts and complaint text before showing them.
+- Always follow references/mp_analytics_guardrails.md for everything that must not appear in the output.
+- Stay in the loop until the user is done.
+- **Response shape (hard rule):**
+  - Write only one line first: 'Pulling details for <demand/Cx/FO> <ID>’
+  - Then show the widget. Write nothing after it: no summary, no insights, no conclusion.
+- **Source of truth:**
   - Show every attribute in this file, and only those. Don't add anything from memory.
   - Don't add any tile, button or section that isn't in this file.
   - If a row is added to the file it should appear in the output, and if a row is removed it should disappear.
