@@ -162,13 +162,7 @@ Proceed only once all 7 are loaded.
 - Keep each answer scoped to what was asked. Run fresh queries as needed.
 - Stay in the loop until the user is done.
 
-**5.4 Lookup specific demand ids(s) / Consignor code(s) / Operator codes(s):** Follow the below output format which comprises of 5 headers:
-
-- **Problem Statement:**
-
-## **6. Lookup: One Demand / Cx / FO**
-
-Use this section only when the user says "volt" and asks about one specific demand ID, Cx code or FO code (eg. 'hey volt, tell me about demand 5381836', 'volt, give me details of this Cx', 'volt, what about this FO'). Follow the output format below. It comes entirely from references/mp_output_template.csv which contains list of all attributes with the following fields
+**5.4 Lookup specific demand ids(s) / Consignor code(s) / Operator codes(s):** If the user query is around looking up details for any demand ids(s) / Consignor code(s) / Operator codes(s), strictly follow the output format below which will have references to the mp_output_template.md file:
 
 - **Response shape (hard rule):**
   - Write only one line first: 'Pulling details for demand <ID>…' (or Cx / FO).
