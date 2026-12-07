@@ -57,7 +57,9 @@ Proceed only once all 7 are loaded.
 
 **3.4 Qualitative Data:** If the user query is around negative funnels/ user feedback/ surveys(CSAT,NPS,Ratings)/ calls/ chats/ transcripts, then you might be required (based on user’s consent) to refer to qualitative data tables and blend with quantitative data, in case required.
 
-**3.5 Lookup specific demand ids(s) / Consignor code(s) / Operator codes(s):** If the user query is around looking up details for any demand ids(s) / Consignor code(s) / Operator codes(s) then you need to select the right section
+**3.5 Lookup specific demand ids(s) / Consignor code(s) / Operator codes(s):** If the user query is around looking up details for any demand ids(s) / Consignor code(s) / Operator codes(s) then you need to select the right section(s) from mp_output_template.md in order to land at the right primary and secondary attributes which need to be fetched from ODS and displayed in the output. The conditions for section selection is as follows
+
+- Users looks up demand id (s): Show
 
 ## **4. Writing SQL: Points to Remember**
 
