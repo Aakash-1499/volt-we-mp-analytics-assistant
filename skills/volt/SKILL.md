@@ -166,7 +166,8 @@ Proceed only once all 7 are loaded.
   - **Subheaders (**1.5x the normal text, Bold, Navy Blue on White background/ Orange on Black Background, Right Indent +2): The unique values in ‘‘Subheader’ field corresponding to the selected section.
   - **Attributes (**1.5x the normal text, Bold, Black on White background/ Grey on Black Background, Right Indent +4): The unique values in ‘Primary Attribute’ field corresponding to the selected section. Use only the business name as the label (the text before the bracket in Attribute).
     - One row should represent one ‘primary attribute’, ‘output’, a clickable arrow which opens a multiple sub-rows below the ‘primary attribute’ where each sub-row represents one ‘secondary attribute’, ‘output’
-    - The ‘Output’ field details wheth
+    - The ‘Output’ field details whether to display value or value+green/red bullet against each ‘primary attribute’
+    - Display only the value against each ‘secondary attribute’
     - Separate the rows by line (not very dark)
 - Times are stored in UTC, so always show them in IST.
 - Drop the state suffix from district names (INDORE_MADHYA PRADESH → Indore).

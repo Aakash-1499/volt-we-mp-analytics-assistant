@@ -13,31 +13,31 @@ Cx Profile,Engagement,Value,Top Lanes (top 3 origin → destination by demands),
 Cx Profile,Engagement,Value,Lifetime GMV (sum revenue),,fact_consignments
 Cx Profile,Service,Value,Avg Trip Rating (avg rating),Details > Top Rating Reasons (reasons),fact_consigner_service_stats
 Cx Profile,Service,Value,Tickets L90D (count ticket_code),"Details > Top Issue (right_cat), Open Tickets (status = ACTIVE)",fact_cx_tickets
-Demand Details,Attributes,Value,ID (demand_id),,fact_demands
-Demand Details,Attributes,Value,Origin (origin_district),"Details > Region (origin_region), State (origin_state), Cluster (origin_cluster)",fact_demands + dim_mp_districts
-Demand Details,Attributes,Value,Destination (destination_district),"Details > Region (destination_region), State (destination_state), Cluster (destination_cluster)",fact_demands + dim_mp_districts
-Demand Details,Attributes,Value,Distance (route_distance),,fact_demands
-Demand Details,Attributes,Value,Vehicle Details (tyre_count / body_type / size_in_ft / tonnage),,fact_demands
-Demand Details,Attributes,Value,Special Request (special_req),Details > Requests (special_type),fact_demands
-Demand Details,Attributes,Value,Via Points ('Yes' if drop_points >= 1 else 'No'),Details > Drop Points (drop_points),fact_demands
-Demand Details,Attributes,Value,Price Range Shown (base_rate1 to base_rate3),,fact_consigner_demands_lead_source
-Demand Details,Attributes,Value,Final Price (final_price),"Details > Non-Coupon Discount (noncoupon_discount), Coupon Discount (coupon_discount), Service Charge (service_charge), Payable by Cx (payable_by_consigner), Gross Take Rate (gross_take_rate), Net Take Rate (net_take_rate)",fact_consignments
-Demand Details,Journey,Value + Green/Red Bullet (value is not null/null),Demand (demand_time),,fact_demands
-Demand Details,Journey,Value + Green/Red Bullet (value is not null/null),Confirmed (confirm_demand_time),,fact_demands
-Demand Details,Journey,Value + Green/Red Bullet (value is not null/null),DR (dr_time),,fact_demands
-Demand Details,Journey,Value + Green/Red Bullet (value is not null/null),1st Placement (consignment_time where consignment_rank = 1),"Details > FO (operator_code), Placement Type (placement_type), Supply Fare (supplyfare), Time from DR (consignment_time - dr_time)",fact_consignments
-Demand Details,Journey,Value + Green/Red Bullet (value is not null/null),Cx Acceptance (acceptance_flag),,fact_demands
-Demand Details,Journey,Value + Green/Red Bullet (value is not null/null),Backout (backout_time) — only if backout,"Details > Backout By (operator_induced_backout / consigner_induced_backout), Penalty (token_forfeit), Cx Cancel Reason (PLACEMENT_CANCEL_REASON)","fact_consignments, fact_user_feedback"
-Demand Details,Journey,Value + Green/Red Bullet (value is not null/null),Replacement Placement (replacement_time) — repeat per consignment_rank,"Details > FO (operator_code), Supply Fare (replacement_supplyfare)",fact_consignments
-Demand Details,Journey,Value + Green/Red Bullet (value is not null/null),Going to Loading (gtl_time),,fact_consignments
-Demand Details,Journey,Value + Green/Red Bullet (value is not null/null),At Loading (at_loading_time),,"fact_consignments, fact_consigner_service_stats"
-Demand Details,Journey,Value + Green/Red Bullet (value is not null/null),In Transit (in_transit_time),,fact_consignments
-Demand Details,Journey,Value + Green/Red Bullet (value is not null/null),At Unloading (at_unloading_time),,"fact_consignments, fact_consigner_service_stats"
-Demand Details,Journey,Value + Green/Red Bullet (value is not null/null),Trip End (trip_end_time),,fact_consignments
-Demand Details,Journey,Value + Green/Red Bullet (value is not null/null),POD / Invoice (pod_received_time),,as_trip_payments
-Demand Details,Journey,Value + Green/Red Bullet (value is not null/null),Cancelled (demand_cancel_by_cx_time / demand_cancel_by_sys_time) — only if cancelled,Details > Cancel Reason (PLACEMENT_CANCEL_REASON),"fact_demands, fact_user_feedback"
-Demand Details,Journey,Value + Green/Red Bullet (value is not null/null),Expired / Not Placed (demand_status = 'EXPIRED') — only if not placed,Details > Reason for No Placement (non_plc_reason),fact_demands
-Demand Details,Attributes,Value,Cx Code (consigner_user_code),"Details > Cx Type at Demand (consigner_type), Trip Rank (trip_rank), Cx Segment (cx_segment)","fact_demands, fact_consigner_demands_lead_source"
+Demand Details,Basic Details,Value,ID (demand_id),,fact_demands
+Demand Details,Route,Value,Origin (origin_district),"Details > Region (origin_region), State (origin_state), Cluster (origin_cluster)",fact_demands + dim_mp_districts
+Demand Details,Route,Value,Destination (destination_district),"Details > Region (destination_region), State (destination_state), Cluster (destination_cluster)",fact_demands + dim_mp_districts
+Demand Details,Route,Value,Distance (route_distance),,fact_demands
+Demand Details,Vehicle,Value,Vehicle Details (tyre_count / body_type / size_in_ft / tonnage),,fact_demands
+Demand Details,Vehicle,Value,Special Request (special_req),Details > Requests (special_type),fact_demands
+Demand Details,Route,Value,Via Points ('Yes' if drop_points >= 1 else 'No'),Details > Drop Points (drop_points),fact_demands
+Demand Details,Pricing,Value,Price Range Shown (base_rate1 to base_rate3),,fact_consigner_demands_lead_source
+Demand Details,Pricing,Value,Final Price (final_price),"Details > Non-Coupon Discount (noncoupon_discount), Coupon Discount (coupon_discount), Service Charge (service_charge), Payable by Cx (payable_by_consigner), Gross Take Rate (gross_take_rate), Net Take Rate (net_take_rate)",fact_consignments
+Demand Details,Timeline,Value + Green/Red Bullet (value is not null/null),Demand (demand_time),,fact_demands
+Demand Details,Timeline,Value + Green/Red Bullet (value is not null/null),Confirmed (confirm_demand_time),,fact_demands
+Demand Details,Timeline,Value + Green/Red Bullet (value is not null/null),DR (dr_time),,fact_demands
+Demand Details,Timeline,Value + Green/Red Bullet (value is not null/null),1st Placement (consignment_time where consignment_rank = 1),"Details > FO (operator_code), Placement Type (placement_type), Supply Fare (supplyfare), Time from DR (consignment_time - dr_time)",fact_consignments
+Demand Details,Timeline,Value + Green/Red Bullet (value is not null/null),Cx Acceptance (acceptance_flag),,fact_demands
+Demand Details,Timeline,Value + Green/Red Bullet (value is not null/null),Backout (backout_time) — only if backout,"Details > Backout By (operator_induced_backout / consigner_induced_backout), Penalty (token_forfeit), Cx Cancel Reason (PLACEMENT_CANCEL_REASON)","fact_consignments, fact_user_feedback"
+Demand Details,Timeline,Value + Green/Red Bullet (value is not null/null),Replacement Placement (replacement_time) — repeat per consignment_rank,"Details > FO (operator_code), Supply Fare (replacement_supplyfare)",fact_consignments
+Demand Details,Timeline,Value + Green/Red Bullet (value is not null/null),Going to Loading (gtl_time),,fact_consignments
+Demand Details,Timeline,Value + Green/Red Bullet (value is not null/null),At Loading (at_loading_time),,"fact_consignments, fact_consigner_service_stats"
+Demand Details,Timeline,Value + Green/Red Bullet (value is not null/null),In Transit (in_transit_time),,fact_consignments
+Demand Details,Timeline,Value + Green/Red Bullet (value is not null/null),At Unloading (at_unloading_time),,"fact_consignments, fact_consigner_service_stats"
+Demand Details,Timeline,Value + Green/Red Bullet (value is not null/null),Trip End (trip_end_time),,fact_consignments
+Demand Details,Timeline,Value + Green/Red Bullet (value is not null/null),POD / Invoice (pod_received_time),,as_trip_payments
+Demand Details,Timeline,Value + Green/Red Bullet (value is not null/null),Cancelled (demand_cancel_by_cx_time / demand_cancel_by_sys_time) — only if cancelled,Details > Cancel Reason (PLACEMENT_CANCEL_REASON),"fact_demands, fact_user_feedback"
+Demand Details,Timeline,Value + Green/Red Bullet (value is not null/null),Expired / Not Placed (demand_status = 'EXPIRED') — only if not placed,Details > Reason for No Placement (non_plc_reason),fact_demands
+Demand Details,Consigner Details,Value,Cx Code (consigner_user_code),"Details > Cx Type at Demand (consigner_type), Trip Rank (trip_rank), Cx Segment (cx_segment)","fact_demands, fact_consigner_demands_lead_source"
 Demand Details,Attributes,Value,Payment Status at Demand (consigner_payment_status),"Details > At DR (consigner_payment_status_at_dr), Pending Balance (demand_pending_balance), Days Overdue (days_since_due)","fact_demands, as_trip_payments"
 Demand Details,Attributes,Value,Reason for No Placement (non_plc_reason) — only if not placed,,fact_demands
 Demand Details,Feedback,Value,Trip Rating (rating),,fact_consigner_service_stats
