@@ -59,9 +59,9 @@ Proceed only once all 7 are loaded.
 
 **3.5 Lookup specific demand ids(s) / Consignor code(s) / Operator codes(s):** If the user query is around looking up details for any demand ids(s) / Consignor code(s) / Operator codes(s) then you need to select the right section(s) from ‘Section’ field in mp_output_template.md in order to land at the right metrics in ‘Primary Attributes’ and ‘Secondary Attribute’ fields which need to be fetched from ODS and displayed in the output. The conditions for ‘Section’ selection is as follows
 
-- User looks up demand id (s): Mandatory Sections (Demands details, Cx Details - Demand, FO Details - Demand), Optional Sections (Cx Details - Profile, FO Details - Profile)
-- User looks up consignor code(s): Mandatory Sections (Cx Details - Profile)
-- User looks up operator code(s): Mandatory Sections (FO Details - Profile)
+- User looks up demand id (s): Mandatory Sections (Demands details, Cx Profile, FO Profile)
+- User looks up consignor code(s): Mandatory Sections (Cx Profile)
+- User looks up operator code(s): Mandatory Sections (FO Profile)
 
 ## **4. Writing SQL: Points to Remember**
 
@@ -170,12 +170,11 @@ Proceed only once all 7 are loaded.
   - Then show the widget which is detailed in the next point.
   - Write nothing after the widget: no summary, no insights, no conclusion.
 - **Widget Output Format**
-  - **Headers** (2x the normal text, Bold, Underlined, Navy Blue in Light mode/ Orange in Dark Mode)**:** Display the selected mandatory sections (based on Section 3.5 above) as Clickable buttons horizontally. The leftmost button should be selected by default and button’s background color should be light blue.
+  - **Headers** (2x the normal text, Bold, Underlined, Navy Blue in Light mode/ Orange in Dark Mode)**:** Display the selected mandatory sections (based on Section 3.5 above) as Clickable buttons horizontally. The leftmost button should be selected by default and a selected button's background color should be light blue.
   - **Subheaders (**1.5x the normal text, Bold, Navy Blue on White background/ Orange on Black Background, Right Indent +2): The unique values in ‘‘Subheader’ field corresponding to the selected section.
   - **Attributes (**1.5x the normal text, Bold, Black on White background/ Grey on Black Background, Right Indent +4): The unique values in ‘Primary Attribute’ field corresponding to the selected section.
     - One row should represent one primary attribute name, its value, a clickable arrow which opens a multiple sub-rows below the primary attribute where each sub-row represents one secondary attribute, its value
     - Separate the rows by line (not very dark)
-  - In case optional sections need to be output, then put them as clickable buttons
 - **Journey:** Always 3 rows: Booking, Placement, Trip
   - Show a row only once a step in it has happened. For an unplaced demand, show only the Booking row, ending with a red Cancelled / Expired step.
   - Show the time gap between steps on the line, and the total demand-to-trip-end time at the top.
