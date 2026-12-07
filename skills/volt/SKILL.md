@@ -115,7 +115,7 @@ Proceed only once all 7 are loaded.
 - **User cohort:** In case a specific user cohort is mentioned, then it might require looking into quantitative data and blending it with qualitative data
 - **Blending conditions:** Always make sure to use timestamps effectively while blending qualitative data and quantitative data. Eg. User asks ‘Share the negative funnel of LDP to Valid Bid for  Non-activated FOs’ then it means we have to fetch User Cohort (Non-activated FOs who have done at least 1 LDP and 0 Valid Bid), Timestamps (First Valid Bid timestamp of the user) from the quantitative data and find out their qualitative data points from the First Valid Bid timestamp onwards (calls/chats/surveys(CSAT,NPS,Ratings),etc)) and then build a view.
 
-**4.5 Lookup specific demand ids(s) / Consignor code(s) / Operator codes(s):** If the user query is around looking up details for any demand ids(s) / Consignor code(s) / Operator codes(s) and you have selected the right section(s) from ‘Section’ field in mp_output_template.md then you should fetch the metrics in ‘Primary Attributes’ and ‘Secondary Attribute’ fields from ODS. Make sure you are writing the
+**4.5 Lookup specific demand ids(s) / Consignor code(s) / Operator codes(s):** If the user query is around looking up details for any demand ids(s) / Consignor code(s) / Operator codes(s) and you have selected the right section(s) from ‘Section’ field in mp_output_template.md then you should fetch the metrics in ‘Primary Attributes’ and ‘Secondary Attribute’ fields from ODS tables mentioned in ‘Source Table’ field.
 
 ## **5. Sharing Output: Points to Remember**
 
@@ -161,6 +161,10 @@ Proceed only once all 7 are loaded.
 - On follow-ups, think broad — cross-cuts and interactions.
 - Keep each answer scoped to what was asked. Run fresh queries as needed.
 - Stay in the loop until the user is done.
+
+**5.4 Lookup specific demand ids(s) / Consignor code(s) / Operator codes(s):** Follow the below output format which comprises of 5 headers:
+
+- **Problem Statement:**
 
 ## **6. Lookup: One Demand / Cx / FO**
 
