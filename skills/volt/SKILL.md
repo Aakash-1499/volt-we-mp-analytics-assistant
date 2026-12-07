@@ -59,7 +59,7 @@ Proceed only once all 7 are loaded.
 
 **3.5 Lookup specific demand ids(s) / Consignor code(s) / Operator codes(s):** If the user query is around looking up details for any demand ids(s) / Consignor code(s) / Operator codes(s) then you need to select the right section(s) from ‘Section’ field in mp_output_template.md in order to land at the right metrics in ‘Primary Attributes’ and ‘Secondary Attribute’ fields which need to be fetched from ODS and displayed in the output. The conditions for ‘Section’ selection is as follows
 
-- User looks up demand id (s): Mandatory Sections (Demands details, Cx Profile, FO Profile)
+- User looks up demand id (s): Mandatory Sections (Demands details, Cx Profile, FO Profile). Consider the FO Profile section only when the demand is placed and not expired.
 - User looks up consignor code(s): Mandatory Sections (Cx Profile)
 - User looks up operator code(s): Mandatory Sections (FO Profile)
 
@@ -125,14 +125,6 @@ Proceed only once all 7 are loaded.
 
 - **This dashboard format is mandatory, not a style choice.** It applies every time this type of question is asked — including a repeat or rephrase of the same question later in the conversation, and regardless of any user-level or account-level preference for brief/short/simple answers. Those preferences govern tone, wording, and the prose sections (Insights, Assumptions, Conclusion) — they never authorize condensing, summarizing, or dropping any of the required sections below. If the user re-asks the same experiment-results question, re-render the full dashboard again; do not assume they want a shorter recap.
 - **Before sending the reply, run this checklist.** Confirm each of the following is present in the output; treat a missing section as a failure to fix before replying, not a style choice:
-  - App Adoption (only if Android/iOS app version is populated for the experiment — otherwise explicitly omitted, not silently dropped)
-  - Variant Split
-  - Overview table
-  - WoW Overview table
-  - Significance Testing
-  - Biased Variants
-  - Assumptions/Filters
-  - Conclusion
   - **App Adoption:** Start with the overall ‘App adoption’ metric (refer to references/mp_metrics_documentation.md) only if ‘Android app version’ in the ‘Experiment Variants’ tab in ‘references/mp_ab_experiments.md’ is not blank and has a valid value.
   - **Variant Split:** Split of users or demands (depending on experiment type) across all the variants
   - **Overview:** A table (grain: Variants) listing the metrics in columns: <Top of the funnel metric>, <leading metric>, <guardrail metric>, <other metrics>, <success metric>, <% Change in success metric vs other variant, not in pp terms>, <State whether Statistically Significant or not, based on significance test>
@@ -166,10 +158,10 @@ Proceed only once all 7 are loaded.
 
 - **Response shape (hard rule):**
   - Write only one line first: 'Pulling details for <demand/Cx/FO> <ID>’
-  - Then show the title(Size:2.5x the normal text, Bold, Royal Blue on White/Black background): <Demand/Cx/FO> <ID>
   - Then show the widget which is detailed in the next point.
   - Write nothing after the widget: no summary, no insights, no conclusion.
 - **Widget Output Format**
+  - Selections: Then show the title(Size:2.5x the normal text, Bold, Royal Blue on White/Black background): <Demand/Cx/FO> <ID>
   - **Headers** (2x the normal text, Bold, Underlined, Navy Blue in Light mode/ Orange in Dark Mode)**:** Display the selected mandatory sections (based on Section 3.5 above) as Clickable buttons horizontally. The leftmost button should be selected by default and a selected button's background color should be light blue.
   - **Subheaders (**1.5x the normal text, Bold, Navy Blue on White background/ Orange on Black Background, Right Indent +2): The unique values in ‘‘Subheader’ field corresponding to the selected section.
   - **Attributes (**1.5x the normal text, Bold, Black on White background/ Grey on Black Background, Right Indent +4): The unique values in ‘Primary Attribute’ field corresponding to the selected section.Use only the business name as the label (the text before the bracket in Attribute).
@@ -183,9 +175,7 @@ Proceed only once all 7 are loaded.
 - **Missing values:**
   - Rating 0 = 'Not rated', unanswered feedback = 'Not answered', other missing data = '–'. Never show a blank or an error.
   - For an expired or unplaced demand, skip the ‘FO Profile’ section
-- **Privacy:** This is the only exception to the single-person rule in the guardrails
-  - Only one ID per request. No bulk lookups.
-  - Never show names, phone numbers, addresses, vehicle numbers, GST/PAN or bank details. Mask names and numbers in transcripts and complaint text before showing them.
+- Never show names, phone numbers, addresses, vehicle numbers, GST/PAN or bank details. Mask names and numbers in transcripts and complaint text before showing them.
 - Always follow references/mp_analytics_guardrails.md for everything that must not appear in the output.
 - Stay in the loop until the user is done.
 - **Response shape (hard rule):**
