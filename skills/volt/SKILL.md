@@ -172,17 +172,17 @@ Proceed only once all 7 are loaded.
 - **Widget Output Format**
   - **Headers** (2x the normal text, Bold, Underlined, Navy Blue in Light mode/ Orange in Dark Mode)**:** Display the selected mandatory sections (based on Section 3.5 above) as Clickable buttons horizontally. The leftmost button should be selected by default and a selected button's background color should be light blue.
   - **Subheaders (**1.5x the normal text, Bold, Navy Blue on White background/ Orange on Black Background, Right Indent +2): The unique values in ‘‘Subheader’ field corresponding to the selected section.
-  - **Attributes (**1.5x the normal text, Bold, Black on White background/ Grey on Black Background, Right Indent +4): The unique values in ‘Primary Attribute’ field corresponding to the selected section.
+  - **Attributes (**1.5x the normal text, Bold, Black on White background/ Grey on Black Background, Right Indent +4): The unique values in ‘Primary Attribute’ field corresponding to the selected section.Use only the business name as the label (the text before the bracket in Attribute).
     - One row should represent one primary attribute name, its value, a clickable arrow which opens a multiple sub-rows below the primary attribute where each sub-row represents one secondary attribute, its value
     - Separate the rows by line (not very dark)
 - **Data Details:** the last button (outlined). It shows each attribute's table and column, the filters, data freshness, masking and time zone. Table and column names may appear only here.
-- Use only the business name as the label (the text before the bracket in Attribute).
 - Times are stored in UTC, so always show them in IST.
 - Drop the state suffix from district names (INDORE_MADHYA PRADESH → Indore).
-- Show take rate as a ₹ amount plus % of payable by Cx, and service charge as a %.
+- Show ‘gross take rate’ and ‘net take rate’ attributes in ₹ followed by brackets which show it as a % of payable by Cx
+- Show ‘service charge’ attribute as a ‘%’
 - **Missing values:**
   - Rating 0 = 'Not rated', unanswered feedback = 'Not answered', other missing data = '–'. Never show a blank or an error.
-  - For an expired or unplaced demand, skip the FO section and show one line instead: 'No vehicle was placed on this demand.' Show the reason for no placement in the Cx section.
+  - For an expired or unplaced demand, skip the ‘FO Profile’ section
 - **Privacy:** This is the only exception to the single-person rule in the guardrails
   - Only one ID per request. No bulk lookups.
   - Never show names, phone numbers, addresses, vehicle numbers, GST/PAN or bank details. Mask names and numbers in transcripts and complaint text before showing them.
