@@ -38,31 +38,31 @@ Demand Details,Timeline,Value + Green/Red Bullet (value is not null/null),POD / 
 Demand Details,Timeline,Value + Green/Red Bullet (value is not null/null),Cancelled (demand_cancel_by_cx_time / demand_cancel_by_sys_time) — only if cancelled,Details > Cancel Reason (PLACEMENT_CANCEL_REASON),"fact_demands, fact_user_feedback"
 Demand Details,Timeline,Value + Green/Red Bullet (value is not null/null),Expired / Not Placed (demand_status = 'EXPIRED') — only if not placed,Details > Reason for No Placement (non_plc_reason),fact_demands
 Demand Details,Consigner Details,Value,Cx Code (consigner_user_code),"Details > Cx Type at Demand (consigner_type), Trip Rank (trip_rank), Cx Segment (cx_segment)","fact_demands, fact_consigner_demands_lead_source"
-Demand Details,Attributes,Value,Payment Status at Demand (consigner_payment_status),"Details > At DR (consigner_payment_status_at_dr), Pending Balance (demand_pending_balance), Days Overdue (days_since_due)","fact_demands, as_trip_payments"
-Demand Details,Attributes,Value,Reason for No Placement (non_plc_reason) — only if not placed,,fact_demands
-Demand Details,Feedback,Value,Trip Rating (rating),,fact_consigner_service_stats
-Demand Details,Feedback,Value,NPS (answer_text where question_id = 'NPS_SCORE'),,fact_user_feedback
-Demand Details,Calls,Value,"Calls to Wheelseye (count of call_log_id, Cx ↔ WE, demand window)","Details > Call Log (call_at, direction, call_duration_sec), Transcript (transcript_text)","fact_call_logs, fact_call_transcripts"
-Demand Details,Calls,Value,"Calls to FO (count of call_log_id, Cx ↔ placed FO, demand window)","Details > Call Log (call_at, direction, call_duration_sec), Transcript (transcript_text)","fact_call_logs, fact_call_transcripts"
-Demand Details,Calls,Value,Bot Calls (count of IVR calls for demand),,fact_ivr
-Demand Details,Chats,Value,Chats (count of chat_session_id),"Details > Outcome (chat_outcome), Trip Stage (trip_stage), Ticket (ticket_code)",fact_chat_logs
-Demand Details,Tickets,Value,Tickets (count of ticket_code),"Details > Issue (right_cat > right_subject > sub_issue), Status (status), TAT (tat), Feedback (ticket_feedback), Complaint (description)","fact_cx_tickets, fact_tickets"
-Demand Details,Attributes,Value,FO Code (operator_code),,fact_consignments
-Demand Details,Attributes,Value,Vehicle (vehicle_id),"Details > Body Type (body_type), Size (size_in_ft), Tyres (tyre_count), Matches Demand ('Yes' if vehicle body_type = demand body_type)","fact_vehicle_info, fact_demands"
-Demand Details,Attributes,Value,Bid (bid_amount),,fact_operator_bidding
-Demand Details,Performance,Value,Transit Delay vs FO TAT (fo_trnst),Details > Offline Time (total_offline_time),fact_consigner_service_stats
-Demand Details,Performance,Value,Backout (operator_induced_backout) — only if backout,"Details > Backout Time (backout_time), Triggered via App (operator_triggered_backout), Penalty (token_forfeit), Replaced by (replacement_consignment_id)",fact_consignments
-Demand Details,Calls,Value,"Calls to Wheelseye (count of call_log_id, FO ↔ WE, demand window)","Details > Call Log (call_at, direction, call_duration_sec), Transcript (transcript_text)","fact_call_logs, fact_call_transcripts"
-Demand Details,Calls,Value,"Calls to Cx (count of call_log_id, FO ↔ Cx, demand window)","Details > Call Log (call_at, direction, call_duration_sec), Transcript (transcript_text)","fact_call_logs, fact_call_transcripts"
-Demand Details,Chats,Value,Chats (count of chat_session_id),"Details > Issue (issue_selected), Trip Stage (trip_stage), Outcome (chat_outcome)",fact_chat_logs
-Demand Details,Tickets,Value,Tickets (count of ticket_code),"Details > Issue (issue_identified), Subject (subject), Status (status), Resolution Hrs (resolved_dur), First Response Mins (cmnt_diff), Feedback (ticket_feedback)",fact_operator_tickets
-FO Profile,Attributes,Value,Subscription (has_sub),,"fact_operators_onb, fact_operators_mp_events"
-FO Profile,Attributes,Value,Base (district_id → name),"Details > Cluster (cluster), State (state), Region (region)",dim_operator_base_district + dim_mp_districts
-FO Profile,Attributes,Value,Fleet Size (fleet_size),,"fact_operators_mp_events, fact_vehicle_info"
-FO Profile,Activity,Value,FO Segment (fo_segment),"Details > Lifetime Trips (life_time_trips), Lifetime Placements (life_time_placements), First Trip (first_trip_date)",fact_operators_mp_events
-FO Profile,Activity,Value,Active Days L30D (sum landed_on_mp),"Details > Loads Checked (count_of_loads_checked), Bids Submitted (count_of_loads_bid_submit), Tokens Paid (is_token_paid_loads)",fact_operators_mp_events
-FO Profile,Activity,Value,Trips L30D (sum total_trips_loads),,fact_operators_mp_events
-FO Profile,Performance,Value,Bid Win Rate L30D (placements / bids),"Details > Bids (count bid_id), Placements (count consignment_id)","fact_operator_bidding, fact_consignments"
-FO Profile,Performance,Value,Backout Rate L30D (sum operator_induced_backout / placements),"Details > Backouts (count), Penalty Paid (sum token_forfeit), Platform Avg Backout Rate",fact_consignments
-FO Profile,Performance,Value,Avg Trip Rating from Cx (avg rating),Details > Top Rating Reasons (reasons),fact_consigner_service_stats + fact_consignments
+Demand Details,Consigner Details,Value,Payment Status at Demand (consigner_payment_status),"Details > At DR (consigner_payment_status_at_dr), Pending Balance (demand_pending_balance), Days Overdue (days_since_due)","fact_demands, as_trip_payments"
+Demand Details,Consigner Details,Value,Reason for No Placement (non_plc_reason) — only if not placed,,fact_demands
+Demand Details,Consigner Details,Value,Trip Rating (rating),,fact_consigner_service_stats
+Demand Details,Consigner Details,Value,NPS (answer_text where question_id = 'NPS_SCORE'),,fact_user_feedback
+Demand Details,Consigner Details,Value,"Calls to Wheelseye (count of call_log_id, Cx ↔ WE, demand window)","Details > Call Log (call_at, direction, call_duration_sec), Transcript (transcript_text)","fact_call_logs, fact_call_transcripts"
+Demand Details,Consigner Details,Value,"Calls to FO (count of call_log_id, Cx ↔ placed FO, demand window)","Details > Call Log (call_at, direction, call_duration_sec), Transcript (transcript_text)","fact_call_logs, fact_call_transcripts"
+Demand Details,Consigner Details,Value,Bot Calls (count of IVR calls for demand),,fact_ivr
+Demand Details,Consigner Details,Value,Chats (count of chat_session_id),"Details > Outcome (chat_outcome), Trip Stage (trip_stage), Ticket (ticket_code)",fact_chat_logs
+Demand Details,Consigner Details,Value,Tickets (count of ticket_code),"Details > Issue (right_cat > right_subject > sub_issue), Status (status), TAT (tat), Feedback (ticket_feedback), Complaint (description)","fact_cx_tickets, fact_tickets"
+Demand Details,Consigner Details,Value,FO Code (operator_code),,fact_consignments
+Demand Details,Consigner Details,Value,Vehicle (vehicle_id),"Details > Body Type (body_type), Size (size_in_ft), Tyres (tyre_count), Matches Demand ('Yes' if vehicle body_type = demand body_type)","fact_vehicle_info, fact_demands"
+Demand Details,Consigner Details,Value,Bid (bid_amount),,fact_operator_bidding
+Demand Details,Consigner Details,Value,Transit Delay vs FO TAT (fo_trnst),Details > Offline Time (total_offline_time),fact_consigner_service_stats
+Demand Details,Consigner Details,Value,Backout (operator_induced_backout) — only if backout,"Details > Backout Time (backout_time), Triggered via App (operator_triggered_backout), Penalty (token_forfeit), Replaced by (replacement_consignment_id)",fact_consignments
+Demand Details,Consigner Details,Value,"Calls to Wheelseye (count of call_log_id, FO ↔ WE, demand window)","Details > Call Log (call_at, direction, call_duration_sec), Transcript (transcript_text)","fact_call_logs, fact_call_transcripts"
+Demand Details,Consigner Details,Value,"Calls to Cx (count of call_log_id, FO ↔ Cx, demand window)","Details > Call Log (call_at, direction, call_duration_sec), Transcript (transcript_text)","fact_call_logs, fact_call_transcripts"
+Demand Details,Consigner Details,Value,Chats (count of chat_session_id),"Details > Issue (issue_selected), Trip Stage (trip_stage), Outcome (chat_outcome)",fact_chat_logs
+Demand Details,Consigner Details,Value,Tickets (count of ticket_code),"Details > Issue (issue_identified), Subject (subject), Status (status), Resolution Hrs (resolved_dur), First Response Mins (cmnt_diff), Feedback (ticket_feedback)",fact_operator_tickets
+FO Profile,Basic Details,Value,Subscription (has_sub),,"fact_operators_onb, fact_operators_mp_events"
+FO Profile,Basic Details,Value,Base (district_id → name),"Details > Cluster (cluster), State (state), Region (region)",dim_operator_base_district + dim_mp_districts
+FO Profile,Basic Details,Value,Fleet Size (fleet_size),,"fact_operators_mp_events, fact_vehicle_info"
+FO Profile,Basic Details,Value,FO Segment (fo_segment),"Details > Lifetime Trips (life_time_trips), Lifetime Placements (life_time_placements), First Trip (first_trip_date)",fact_operators_mp_events
+FO Profile,Engagement,Value,Active Days L30D (sum landed_on_mp),"Details > Loads Checked (count_of_loads_checked), Bids Submitted (count_of_loads_bid_submit), Tokens Paid (is_token_paid_loads)",fact_operators_mp_events
+FO Profile,Engagement,Value,Trips L30D (sum total_trips_loads),,fact_operators_mp_events
+FO Profile,Engagement,Value,Bid Win Rate L30D (placements / bids),"Details > Bids (count bid_id), Placements (count consignment_id)","fact_operator_bidding, fact_consignments"
+FO Profile,Engagement,Value,Backout Rate L30D (sum operator_induced_backout / placements),"Details > Backouts (count), Penalty Paid (sum token_forfeit), Platform Avg Backout Rate",fact_consignments
+FO Profile,Service,Value,Avg Trip Rating from Cx (avg rating),Details > Top Rating Reasons (reasons),fact_consigner_service_stats + fact_consignments
 FO Profile,Service,Value,Tickets L90D (count ticket_code),"Details > Top Issue (issue_identified), Open Tickets (status = ACTIVE)",fact_operator_tickets
