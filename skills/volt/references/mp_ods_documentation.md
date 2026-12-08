@@ -1710,7 +1710,7 @@ Columns
 
 **#:** 1
 
-| 2 | topic_name | Topic in plain words. | OTP stuck | col_5 | USE |
+| 2 | topic_name | <missing in Glossary> | OTP stuck | col_5 | USE |
 | --- | --- | --- | --- | --- | --- |
 | 3 | topic_level | 1 = L1(symptom), 2 = L2(cause), 3 = L3(root cause). | 1 |  | USE |
 | 4 | parent_topic_id | Topic one level up | cx_otp_stuck |  | USE |
