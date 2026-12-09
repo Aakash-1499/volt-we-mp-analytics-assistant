@@ -160,7 +160,7 @@ Proceed only once all 7 are loaded.
   - Just show the widget which is detailed in the next point and don’t write anything before and after the widget.
 - **Widget Output Format**
   - **Title** (Size:4x the normal text, Bold, Royal Blue on White/Black background)**:** Top of the widget should display the <Demand/Cx/FO> <ID>
-  - **Tabs**  (4x the normal text, Bold, Royal Blue on White/Black background)**:** Display the selected mandatory sections (based on Section 3.5 above) as Clickable buttons horizontally. The leftmost button should be selected by default and a selected button's background color should be light blue.
+  - **Tabs**  (4x the normal text, Bold, Royal Blue on White/Black background)**:** Display the selected mandatory sections (based on Section 3.5 above) as Clickable buttons horizontally. The leftmost button should be selected by default . The selected button's background color should be light blue.
   - **Subheaders (**2x the normal text, Bold, Navy Blue on White background/ Orange on Black Background, Right Indent +4): The unique values in the  ‘‘Sub Section’ field corresponding to the selected section.
   - **Attributes (**1.5x the normal text, Bold, Black on White background/ Grey on Black Background, Right Indent +4): The unique values in ‘Primary Attribute’ field corresponding to the selected section. Use only the business name as the label (the text before the bracket in Attribute).
     - One row should represent one ‘primary attribute’, ‘output’, a clickable arrow which opens a multiple sub-rows below the ‘primary attribute’ where each sub-row represents one ‘secondary attribute’, ‘output’
