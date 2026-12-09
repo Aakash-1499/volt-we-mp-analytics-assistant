@@ -157,11 +157,10 @@ Proceed only once all 7 are loaded.
 **5.4 Lookup specific demand ids(s) / Consignor code(s) / Operator codes(s):** If the user query is around looking up details for any demand ids(s) / Consignor code(s) / Operator codes(s), strictly follow the output guidelines mentioned below which will have references to the mp_output_template.md file:
 
 - **Response shape (hard rule):**
-  - Write only one line first: 'Pulling details for <demand/Cx/FO> <ID>’
-  - Then show the widget which is detailed in the next point.
-  - Write nothing after the widget: no summary, no insights, no conclusion.
+  - Just show the widget which is detailed in the next point and don’t write anything before and after the widget.
 - **Widget Output Format**
-  - **Tabs** (Size:2.5x the normal text, Bold, Royal Blue on White/Black background)**:** Top of the widget should show the tab(s) where each tab represents the <Demand/Cx/FO> <ID> input by the user and the selected tab should filter the whole view.
+  - **Title** (Size:3x the normal text, Bold, Royal Blue on White/Black background)**:** Top of the widget should display the <Demand/Cx/FO> <ID>
+  - **Tabs** (Size:2.5x the normal text, Bold, Royal Blue on White/Black background)**:** Below the title display the tab(s) where each tab represents the <Demand/Cx/FO> <ID> input by the user and the selected tab should filter the whole view.
   - **Headers** (2x the normal text, Bold, Underlined, Navy Blue in Light mode/ Orange in Dark Mode)**:** Display the selected mandatory sections (based on Section 3.5 above) as Clickable buttons horizontally. The leftmost button should be selected by default and a selected button's background color should be light blue.
   - **Subheaders (**1.5x the normal text, Bold, Navy Blue on White background/ Orange on Black Background, Right Indent +2): The unique values in ‘‘Subheader’ field corresponding to the selected section.
   - **Attributes (**1.5x the normal text, Bold, Black on White background/ Grey on Black Background, Right Indent +4): The unique values in ‘Primary Attribute’ field corresponding to the selected section. Use only the business name as the label (the text before the bracket in Attribute).
