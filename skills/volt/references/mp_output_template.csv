@@ -13,7 +13,6 @@ Cx Profile,Engagement,Value,Top Lanes (top 3 origin → destination by demands),
 Cx Profile,Engagement,Value,Lifetime GMV (sum revenue),,fact_consignments
 Cx Profile,Service,Value,Avg Trip Rating (avg rating),Details > Top Rating Reasons (reasons),fact_consigner_service_stats
 Cx Profile,Service,Value,Tickets L90D (count ticket_code),"Details > Top Issue (right_cat), Open Tickets (status = ACTIVE)",fact_cx_tickets
-Demand Details,Basic Details,Value,ID (demand_id),,fact_demands
 Demand Details,Route,Value,Origin (origin_district),"Details > Region (origin_region), State (origin_state), Cluster (origin_cluster)",fact_demands + dim_mp_districts
 Demand Details,Route,Value,Destination (destination_district),"Details > Region (destination_region), State (destination_state), Cluster (destination_cluster)",fact_demands + dim_mp_districts
 Demand Details,Route,Value,Distance (route_distance),,fact_demands
