@@ -735,6 +735,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 29 | cx_call_connected_flag | 0/1 — a call actually connected | 1 | — | USE |
 | 30 | cx_meeting_flag | 0/1 — meeting logged. Can be 1 without a dial (field sales). | 1 | — | USE |
 | 31 | cx_signup_post_meeting_flag | 0/1 — signed up after a meeting. 5.0% of all leads. | 0 | — | USE |
+|  | ai_heard_via |  |  |  | USE |
 
 ## 20_fact_cx_events_l3m
 
@@ -1527,11 +1528,10 @@ Columns
 | 3 | caller_role | Type of user who called: CX/FO/WE/OTHER/UNKNOWN | CX/FO/WE | — | USE |
 | 4 | receiver_user_code | User code of the party who received the call. | WE2827925 | — | USE |
 | 5 | receiver_role | Type of user who received the call: CX/FO/WE/OTHER/UNKNOWN | CX/FO/WE | — | USE |
-| 6 | agent_employee_code | Employee code of the WheelsEye agent on the call | WE2827925 | — | USE |
-| 7 | direction | inbound / outbound from WheelsEye's point of view | inbound/outbound | — | USE |
-| 10 | call_at | Time of the call. |  | — | USE |
-| 11 | call_duration_sec | Call duration in seconds | 120 | Stored in UTC - add 5:30 for IST: col + INTERVAL '330 minutes' | USE |
-| 12 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46302 | UTC date - calls 00:00-05:30 IST fall on the previous day | DNU |
+| 6 | direction | inbound / outbound from WheelsEye's point of view | inbound/outbound | — | USE |
+| 7 | call_at | Time of the call. |  | — | USE |
+| 8 | call_duration_sec | Call duration in seconds | 120 | Stored in UTC - add 5:30 for IST: col + INTERVAL '330 minutes' | USE |
+| 9 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46302 | UTC date - calls 00:00-05:30 IST fall on the previous day | DNU |
 
 ## 29_fact_call_transcripts
 
@@ -1552,11 +1552,11 @@ Columns
 | 3 | caller_role | Type of user who called: CX/FO/WE/OTHER/UNKNOWN | CX | — | USE |
 | 4 | receiver_user_code | User code of the party who received the call. | WE9278617 | — | USE |
 | 5 | receiver_role | Type of user who received the call: CX/FO/WE/OTHER/UNKNOWN | WE | — | USE |
-| 6 | agent_employee_code | Employee code of the WheelsEye agent on the call | WTL0115 | — | USE |
-| 7 | call_at | Time of the call. | 46345.072222222225 | UTC - add 5:30 for IST: col + INTERVAL '330 minutes' | USE |
-| 8 | recording_duration_sec | Length of the recorded audio in seconds, excluding ring time | 39.08 | — | USE |
-| 9 | transcript_text | Call to text | speaker_0: Hello. \| speaker_1: हां जी, नमस्कार sir. \| ... | — | USE |
-| 10 | transcript_length | Character length of transcript_text. | 816 | — | USE |
+| 6 | call_at | Time of the call. | 46345.072222222225 | UTC - add 5:30 for IST: col + INTERVAL '330 minutes' | USE |
+| 7 | call_duration_sec | Call duration in seconds | 39.08 | — | USE |
+| 8 | transcript_text | Call to text | speaker_0: Hello. \| speaker_1: हां जी, नमस्कार sir. \| ... | — | USE |
+| 9 | transcript_length | Character length of transcript_text. | 816 | — | USE |
+| 10 | table_refreshed_on | Date this table was last rebuilt by its DAG |  |  | DNU |
 
 ## 36_fact_chat_logs
 
@@ -1656,7 +1656,6 @@ Columns
 | 4 | question_id | Identifier for a survey/feedback/NPS question | NPS_REASON | — | USE |
 | 5 | answer_id | Chosen answer option | 2662148750c3af4b | — | USE |
 | 6 | answer_text | Free text (comments, remarks) that the user mentioned in feedback | सही भाड़ा नहीं मिलता है |  | USE |
-| 6 | answer_score | Numeric value of the answer: 1-5 for NPS / trip rating, 1 / 0 for YES-NO and SATISFIED-NOT_SATISFIED. | 1 |  | USE |
 | 7 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE1491473 | — | USE |
 | 8 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
 | 9 | asked_at | When the question was answered / shown. | 46346.07460648148 | UTC | USE |
@@ -1710,13 +1709,14 @@ Columns
 
 **#:** 1
 
-| 2 | topic_name | <missing in Glossary> | OTP stuck | col_5 | USE |
+| 2 | topic_id | The issue name as written in the sheet (e.g. "OTP stuck"). | cx_otp_payment_pending | col_5 | USE |
 | --- | --- | --- | --- | --- | --- |
-| 3 | topic_level | 1 = L1(symptom), 2 = L2(cause), 3 = L3(root cause). | 1 |  | USE |
-| 4 | parent_topic_id | Topic one level up | cx_otp_stuck |  | USE |
-| 5 | valid_from | Date the topic went live. | 46357 |  | USE |
-| 6 | valid_to | Date the topic was retired. |  |  | USE |
-| 7 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 |  | DNU |
+| 3 | topic_level | Level of detailing of the issue | 1 |  | USE |
+| 4 | l1_topic_id | The issue's first level of detailing |  |  | USE |
+| 5 | parent_topic_id | Topic one level up | cx_otp_stuck |  | USE |
+| 6 | valid_from | Date when issue was tagged | 46357 |  | USE |
+| 7 | valid_to | Filled when the issue is retired; retired issues aren't tagged |  |  | USE |
+| 8 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 |  | DNU |
 
 ## 42_fact_interaction_topics
 
@@ -1734,7 +1734,7 @@ Columns
 
 | 2 | interaction_id | ID in the source table, sources being calls/chats/surveys/calls | DR_CANCEL_REASON\|WE7996735\|2026-10-18 10:30:59 | col_5 | USE |
 | --- | --- | --- | --- | --- | --- |
-| 3 | topic_id | Unique topic code. Never changes. | cx_otp_stuck |  | USE |
+| 3 | topic_id | The issue name as written in the sheet (e.g. "OTP stuck"). | cx_otp_stuck |  | USE |
 | 4 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9556589 |  | USE |
 | 5 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | CX |  | USE |
 | 6 | captured_at | When was the interaction captured | 46346.2091087963 |  | USE |
