@@ -323,7 +323,6 @@ Wheelseye MP — Metrics Definitions
 | 3 | demand_city |
 | 3 | original_lead_source_detailed |
 | 3 | body_type |
-| 3 | sales_team |
 | 4 | consigner_user_code |
 | 4 | cx_segment |
 | 4 | demand_payment_plan |
@@ -336,7 +335,6 @@ Wheelseye MP — Metrics Definitions
 | 5 | demand_cluster |
 | 5 | demand_city |
 | 5 | original_lead_source_detailed |
-| 5 | sales_team |
 | 6 | cx_segments_ptl |
 | 6 | source |
 | 6 | transporter_name |
