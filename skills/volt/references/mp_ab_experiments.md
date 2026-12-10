@@ -32,7 +32,7 @@
 | Cx Growth | User Level | Trailer | 46200 | Live |  | 28 | Test | Demands where VT is Trailers | Demands | Demand to Plc | Demand to DR |  |  |  |  |
 | Cx Growth | User Level | Trailer | 46200 | Live |  | 29 | Control | Demands where VT is Trailers | Demands | Demand to Plc | Demand to DR |  |  |  |  |
 | Cx Growth | User Level | Segmented discounting | 46200 | Live |  | 19 | Super Test A |  | Consigner user code | Onboarding | Discount per trip |  |  |  |  |
-| Cx Growth | User Level | Segmented discounting | 46200 | Live |  | 20 | Super Test B |  | Consigner user code | Onboarding | Discount per trip |  |  |  |  |
+| Cx Growth | User Level | Segmented discounting | 46200 | Live |  | 20 | Test |  | Consigner user code | Onboarding | Discount per trip |  |  |  |  |
 | Cx Growth | User Level | Segmented discounting | 46200 | Live |  | 21 | Super Control |  | Consigner user code | Onboarding | Discount per trip |  |  |  |  |
 | Cx Growth | User Level | Segmented discounting | 46200 | Live |  | 22 | One time Test A |  | Consigner user code | Onboarding | Discount per trip |  |  |  |  |
 | Cx Growth | User Level | Segmented discounting | 46200 | Live |  | 23 | One time Test B |  | Consigner user code | Onboarding | Discount per trip |  |  |  |  |
@@ -52,7 +52,7 @@
 | Cx Payments | User Level | Advance Trip Expense Recovery | 46218 | Live |  | 31 | Control | Weight all recovery metrics by tripstart_flag=1. eligible_flag is populated for Test rows ONLY (1 on 2708 demands; 0 on every Control row) - NEVER use it as a cross-arm filter, it breaks the comparison and swings prior-trip recovery from 1.52% to 8.56%. | Demands,Plc,Trip | % Prior Trips Recovery Within Trip Start, % Current Trip Recovery Within Trip Start | % Demand to DR, % DR to Plc, % Plc to Trip |  | % Prior Trips Settled amount |  |  |
 | Pricing | Non-User Level | DS_DISCOUNT | 46308 | Live |  | 29 | NewLane_NewCx_TEST |  | Placement |  |  |  |  |  |  |
 | Pricing | Non-User Level | DS_DISCOUNT | 46308 | Live |  | 30 | NewLane_NewCx_CONTROL |  | Placement |  |  |  |  |  |  |
-| PTL | User Level | SHOW_PTL | 46135 | Live |  | 17 | Test | where load_type is PTL and deleted = 'false' | App active users | % PTL Landed to Price Search |  |  | % Price Search to Demands,% Demand to Plc, % Plc to Trip |  |  |
+| PTL | User Level | SHOW_PTL | 46135 | Live |  | 17 |  | where load_type is PTL and deleted = 'false' | App active users | % PTL Landed to Price Search |  |  | % Price Search to Demands,% Demand to Plc, % Plc to Trip |  |  |
 | PTL | User Level | DISABLE_PTL | 46135 | Live |  | 18 | Control | where load_type is PTL and deleted = 'false' | App active users | % PTL Landed to Price Search |  |  | % Price Search to Demands,% Demand to Plc, % Plc to Trip |  |  |
 | PTL | User Level | Browsing Flow For PTL | 46310 | Live |  | 44 | PTL_BROWSING_FLOW_DEFAULT - control | where load_type is PTL and deleted = 'false' | PTL Price Search / PTL landed consigners | % Price Search to Demands | % Demand to Plc, % Plc to Trip |  |  |  |  |
 | PTL | User Level | Browsing Flow For PTL | 46310 | Live |  | 45 | Test - PTL_BROWSING_FLOW_V2 | where load_type is PTL and deleted = 'false' | PTL Price Search / PTL landed consigners | % Price Search to Demands | % Demand to Plc, % Plc to Trip |  |  |  |  |
