@@ -305,7 +305,6 @@ Wheelseye MP — Metrics Definitions
 | 1 | consigner_user_code |
 | 1 | demand_id |
 | 1 | cx_segment |
-| 1 | lane_type |
 | 2 | fo_region |
 | 2 | fo_tier |
 | 2 | fo_state |
@@ -330,7 +329,6 @@ Wheelseye MP — Metrics Definitions
 | 4 | payment_profile |
 | 4 | kyc_verification_channel |
 | 5 | tyre |
-| 5 | lane_type |
 | 5 | demand_state |
 | 5 | demand_cluster |
 | 5 | demand_city |
