@@ -342,3 +342,4 @@ Wheelseye MP — Metrics Definitions
 | 6 | chargeable_weight |
 | 6 | demand_region |
 | 7 | original_lead_source_detailed |
+| 7 | signup_source |
