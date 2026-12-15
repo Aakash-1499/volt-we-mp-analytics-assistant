@@ -1762,3 +1762,40 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 5 | update_time | When operator_segment was last set or changed. |  |  |  |
 | 6 | last_trip_time | Timestamp of the consigner's most recent completed trip prior to (or as of) this demand |  |  |  |
 | 7 | combined_risk_score | Operator risk score calculated on 45 days revenue and valid bid potential |  |  |  |
+
+## 44_fact_cx_product_subscription_orders
+
+mp_analytics_core.fact_cx_product_subscription_orders
+
+**Owner:** Bharat
+
+**Grain:** order_id
+
+**Short description:** An order-level fact table of consigner (CX) product subscription orders, currently VIP Pass purchases and renewals. Each row is one order request with its type (PURCHASE / RENEW), source (APP / ODIN), status (CREATED / EXECUTED / CANCELLED), cancel reason, billing flags (credit billed, TDS opted), link to the demand that triggered it, and the previous and resulting subscription. Source is vasooli_user_plan_order (Debezium CDC), refreshed in full on every run. Join subscription_id to fact_cx_product_subscriptions for the subscription itself. Money columns and CDC lineage columns are intentionally not carried.
+
+Columns (Description pulled from Glossary via VLOOKUP)
+
+| # | Column | Description (from Glossary) | Sample value | ⚠ Standardization | use_flag |
+| --- | --- | --- | --- | --- | --- |
+| 1 | order_id | <missing in Glossary> | 1231 | Renamed from id | USE |
+| 2 | consigner_user_code | Unique identifier of a consigner (CX / customer). WheelsEye internal code, typically starts with 'WE'.<br>It depicts the Unique code assigned to the consigner | WE7672177 | Renamed from user_code | USE |
+| 3 | product_id | Identifier of the product offering purchased. Joined with product_offering_id in mp_analytics_sandbox.dim_product_offerings. | 7 | Renamed from plan_id | USE |
+| 4 | product_category | Product family of the offering. | VIP_PASS | Renamed from category | USE |
+| 5 | order_type | <missing in Glossary> | RENEW | Renamed from operation | USE |
+| 6 | order_status | <missing in Glossary> | EXECUTED | Renamed from status | USE |
+| 7 | order_source | <missing in Glossary> | APP | Renamed from source | USE |
+| 8 | order_cancel_reason | <missing in Glossary> | (NULL) | Renamed from cancel_reason | USE |
+| 9 | demand_id | Unique identifier of a demand created by a consigner. | 5487939 | — | USE |
+| 10 | previous_subscription_id | <missing in Glossary> | 4889 | — | USE |
+| 11 | subscription_id | Unique identifier of the subscription. | 5780 | Renamed from result_subscription_id | USE |
+| 12 | future_charge_id | <missing in Glossary> | 75060 | — | USE |
+| 13 | is_credit_billed | <missing in Glossary> | True | Renamed from credit_billed; booleans use is_ prefix | USE |
+| 14 | is_tds_opted | <missing in Glossary> | False | Renamed from tds_opted; booleans use is_ prefix | USE |
+| 15 | is_deleted | Soft-delete flag (1 = Yes, 0 = No). Filter is_deleted = false for live rows. | False | Renamed from deleted; booleans use is_ prefix | USE |
+| 16 | created_at | Datetime when row of the table is created | 46371.584027777775 | Renamed from created; timestamps use _at | USE |
+| 17 | updated_at | Last modification — seconds later for auto-approved, over an hour for manual/fraud review. | 46371.59444444445 | Renamed from updated; timestamps use _at | USE |
+| 18 | order_expires_at | <missing in Glossary> | 46378.584027777775 | Renamed from expires_at | USE |
+| 19 | order_executed_at | <missing in Glossary> | 46371.59444444445 | Renamed from executed_at | USE |
+| 20 | created_by | User who created the ticket. | WE7672177 | — | USE |
+| 21 | updated_by | User who last updated the ticket. | system | — | USE |
+| 22 | metadata_json | JSON extras for the offering, e.g. the tier (SILVER / GOLD). Tier labels do not always match the name. | {"gstNumber": "***", "legalName": "***", "tanNumber": "***", ...} | Renamed from metadata; JSON-in-string uses _json | DNU |
