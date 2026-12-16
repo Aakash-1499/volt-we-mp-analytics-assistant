@@ -1712,12 +1712,13 @@ Columns
 
 | 2 | topic_id | The issue name as written in the sheet (e.g. "OTP stuck"). | cx_otp_payment_pending | col_5 | USE |
 | --- | --- | --- | --- | --- | --- |
-| 3 | topic_level | Level of detailing of the issue | 1 |  | USE |
-| 4 | l1_topic_id | The issue's first level of detailing |  |  | USE |
-| 5 | parent_topic_id | Topic one level up | cx_otp_stuck |  | USE |
-| 6 | valid_from | Date when issue was tagged | 46357 |  | USE |
-| 7 | valid_to | Filled when the issue is retired; retired issues aren't tagged |  |  | USE |
-| 8 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 |  | DNU |
+| 3 | user_type | Who raises this issue: CX, FO, or ALL. Similar to user role | 1 |  | USE |
+| 4 | l1_issue | The broad issue area from user qualitative data, e.g. "Payment problem", "OTP stuck". |  |  | USE |
+| 5 | l2_issue | The specific issue within the L1 |  |  |  |
+| 6 | l3_issue | The most detailed reason within the L2 |  |  |  |
+| 7 | valid_from | Date when issue was tagged | 46357 |  | USE |
+| 8 | valid_to | Filled when the issue is retired; retired issues aren't tagged |  |  | USE |
+| 9 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 |  | DNU |
 
 
 
