@@ -1779,7 +1779,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | --- | --- | --- | --- | --- | --- |
 | 1 | order_id | Unique identifier of the subscription order (primary key). | 1231 | Renamed from id | USE |
 | 2 | consigner_user_code | Unique identifier of a consigner (CX / customer). WheelsEye internal code, typically starts with 'WE'.<br>It depicts the Unique code assigned to the consigner | WE7672177 | Renamed from user_code | USE |
-| 3 | product_id | Identifier of the product offering purchased. Joined with product_offering_id in mp_analytics_sandbox.dim_product_offerings. | 7 | Renamed from plan_id | USE |
+| 3 | product_offering_id | Unique identifier of the product offering (primary key). | 7 | Renamed from plan_id | USE |
 | 4 | product_category | Product family of the offering. | VIP_PASS | Renamed from category | USE |
 | 5 | order_type | Kind of order: PURCHASE (new pass) or RENEW (renewal of an earlier subscription). | RENEW | Renamed from operation | USE |
 | 6 | order_status | State of the order: CREATED (placed, not yet executed), EXECUTED (subscription created) or CANCELLED. | EXECUTED | Renamed from status | USE |
