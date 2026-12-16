@@ -1663,7 +1663,8 @@ Columns
 | 11 | consignment_code | Unique code assigned to the consignment. | WE35392-1 | Trip, pickup, cancel | USE |
 | 12 | ticket_code | Unique code for the support ticket | T2251213 | Ticket CSAT | USE |
 | 13 | chat_session_id | Unique identifier for a chat session | e30f9dbf-5335-… | Chat CSAT | USE |
-| 14 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 | — | DNU |
+| 14 | induced_party | Party whose action caused a placement cancellation: Consigner, Operator, etc. |  |  | USE |
+| 15 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 | — | DNU |
 
 ## 40_dim_survey
 
@@ -1717,6 +1718,8 @@ Columns
 | 6 | valid_from | Date when issue was tagged | 46357 |  | USE |
 | 7 | valid_to | Filled when the issue is retired; retired issues aren't tagged |  |  | USE |
 | 8 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 |  | DNU |
+
+
 
 ## 42_fact_interaction_topics
 
