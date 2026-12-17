@@ -1652,7 +1652,7 @@ Columns
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
 | 1 | survey_type | Type of survey : NPS, Rating, CSAT, Exit_reasons |  |  | USE |
-| 2 | survey_subtype | Specific type of survey : NPS_score, NPS_reason, Trip_rating, Pickup_rating, Appstore rating, Ticket_csat, Placement_cancel_reason, DR_cancel_reason |  |  | USE |
+| 2 | survey_subtype | Specific type of survey : NPS, Trip_rating, Pickup_rating, Appstore rating, Ticket_csat, Placement_cancel_reason, DR_cancel_reason |  |  | USE |
 | 3 | question_version | v0,v1,v2 |  |  | USE |
 | 4 | question_id | Identifier for a survey/feedback/NPS question | NPS_REASON | — | USE |
 | 5 | answer_id | Chosen answer option | 2662148750c3af4b | — | USE |
@@ -1684,11 +1684,11 @@ Columns
 | 1 | question_id | Identifier for a survey/feedback/NPS question | NPS_REASON | — | USE |
 | 2 | selection_type | single_select/ multi_select/free_text |  |  | USE |
 | 3 | question_text | Question description |  |  | USE |
+| 5 | survey_type | Type of survey : NPS, Rating, CSAT, Exit_reasons |  |  |  |
+| 6 | survey_subtype | Specific type of survey : NPS, Trip_rating, Pickup_rating, Appstore rating, Ticket_csat, Placement_cancel_reason, DR_cancel_reason |  |  |  |
+| 7 | question_version | v0,v1,v2 |  |  |  |
+| 8 | answer_id | Chosen answer option |  |  |  |
 | 4 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
-
-**:** 
-
-**:** 
 
 ## 41_dim_taxonomy
 
@@ -1708,13 +1708,11 @@ Columns
 | --- | --- | --- | --- | --- | --- |
 | 3 | user_type | Who raises this issue: CX, FO, or ALL. Similar to user role | 1 |  | USE |
 | 4 | l1_issue | The broad issue area from user qualitative data, e.g. "Payment problem", "OTP stuck". |  |  | USE |
-| 5 | l2_issue | The specific issue within the L1 |  |  |  |
-| 6 | l3_issue | The most detailed reason within the L2 |  |  |  |
+| 5 | l2_issue | The specific issue within the L1 |  |  | USE |
+| 6 | l3_issue | The most detailed reason within the L2 |  |  | USE |
 | 7 | valid_from | Date when L1/L2/L3 issue was created | 46357 |  | USE |
 | 8 | valid_to | Filled when the issue is retired; retired issues aren't tagged(Optional) |  |  | USE |
 | 9 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 |  | DNU |
-
-
 
 ## 42_fact_interaction_topics
 
