@@ -440,7 +440,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 4 | kam | Key Account Manager assigned to handle this ticket. | rahul.sharma@wheelseye.com | — | USE |
 | 5 | assigned_to | Agent or team to whom the ticket is assigned. | cx_ops_team | — | USE |
 | 6 | source | Channel through which the ticket was raised (e.g., App, Call, Email). Also in ss_1_mp_system_tickets. | App | — | USE |
-| 7 | subject | Subject/title of the ticket — brief description of the issue. | PAYMENTS & CHARGES ISSUES | — | USE |
+| 7 | subject | Subject/title of the ticket | PAYMENTS & CHARGES ISSUES | — | USE |
 | 8 | description | Free-text complaint body, mostly Hinglish. | "As per driver dusra vehicle jaayega but gaadi maalik number update nahi kar raha hai..." | — | USE |
 | 9 | context | Contextual metadata or notes associated with the ticket. | "Payment. Map" | — | USE |
 | 10 | created_by | User who created the ticket. | neeraj.kumar@wheelseye.com / WE4687764 | — | USE |
@@ -796,7 +796,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 2 | trip_id | Unique identifier of the trip associated with the demand. | WE35392-2410953 | — | USE |
 | 3 | description | Free-text complaint body, mostly Hinglish. | "Message : Do p o d Mili hai" | — | USE |
 | 4 | issue_identified | Agent-assigned root cause — the analytically useful classification. Top: No Response from Customer, Balance Payment, Refund Amount in bank Account, Unloading Detention, Delay in Unloading, Extra Distance. | Balance Payment | — | USE |
-| 5 | subject | Subject/title of the ticket — brief description of the issue. | MP_TRIP_END | — | USE |
+| 5 | subject | Subject/title of the ticket | MP_TRIP_END | — | USE |
 | 6 | status | it shows the status of ticket (like - ACTIVE,HOLD,RESOLVED) | RESOLVED | — | USE |
 | 7 | a_created | Creation timestamp stored as a string — must be cast. | 2026-01-08 09:49:57.713 | — | USE |
 | 8 | hold_time | String timestamp of hold/pending-third-party. Usually NULL. | 2026-05-23 00:44:09.667 | — | USE |
@@ -840,7 +840,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | --- | --- | --- | --- | --- | --- |
 | 1 | ticket_id | <missing in Glossary> | 1962141 | — | USE |
 | 2 | ticket_code | Unique code for the support ticket | T1922445 | — | USE |
-| 3 | subject | Subject/title of the ticket — brief description of the issue. | POD_DAMAGE | — | USE |
+| 3 | subject | Subject/title of the ticket | POD_DAMAGE | — | USE |
 | 4 | context | Contextual metadata or notes associated with the ticket. | "The operator has a outstanding recovery of Rs.-50.01" | — | USE |
 | 5 | description | Free-text complaint body, mostly Hinglish. | "The operator has a outstanding recovery of Rs.-890.51" | — | USE |
 | 6 | status | it shows the status of ticket (like - ACTIVE,HOLD,RESOLVED) | ACTIVE | — | USE |
@@ -1627,7 +1627,7 @@ Columns
 | 2 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9068921 | — | USE |
 | 3 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
 | 4 | ticket_raised_by | Ticket raised by SELF/AGENT | SELF | — | USE |
-| 5 | subject |  |  |  |  |
+| 5 | subject | Subject/title of the ticket |  |  |  |
 | 6 | description | Free-text complaint body, mostly Hinglish. | Unloading OTP nahi mil raha | Numbers masked | USE |
 | 7 | ticket_status | Ticket status: ACTIVE, RESOLVED | RESOLVED | — | USE |
 | 8 | assigned_to_user_code | Agent the ticket is assigned to. | WE8166664 | — | USE |
@@ -1684,11 +1684,10 @@ Columns
 | 1 | question_id | Identifier for a survey/feedback/NPS question | NPS_REASON | — | USE |
 | 2 | selection_type | single_select/ multi_select/free_text |  |  | USE |
 | 3 | question_text | Question description |  |  | USE |
-| 8 | answer_id | Chosen answer option |  |  | USE |
-| 5 | survey_type | Type of survey : NPS, Rating, CSAT, Exit_reasons |  |  | USE |
-| 6 | survey_subtype | Specific type of survey : NPS, Trip_rating, Pickup_rating, Appstore rating, Ticket_csat, Placement_cancel_reason, DR_cancel_reason |  |  | USE |
-| 7 | question_version | v0,v1,v2 |  |  | USE |
-| 4 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
+| 4 | survey_type | Type of survey : NPS, Rating, CSAT, Exit_reasons |  |  | USE |
+| 5 | survey_subtype | Specific type of survey : NPS, Trip_rating, Pickup_rating, Appstore rating, Ticket_csat, Placement_cancel_reason, DR_cancel_reason |  |  | USE |
+| 6 | question_version | v0,v1,v2 |  |  | USE |
+| 7 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
 
 ## 41_dim_taxonomy
 
