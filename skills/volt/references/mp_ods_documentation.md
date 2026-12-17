@@ -1627,6 +1627,7 @@ Columns
 | 2 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9068921 | — | USE |
 | 3 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
 | 4 | ticket_raised_by | Ticket raised by SELF/AGENT | SELF | — | USE |
+| 5 | issue |  |  |  |  |
 | 6 | description | Free-text complaint body, mostly Hinglish. | Unloading OTP nahi mil raha | Numbers masked | USE |
 | 7 | ticket_status | Ticket status: ACTIVE, RESOLVED | RESOLVED | — | USE |
 | 8 | assigned_to_user_code | Agent the ticket is assigned to. | WE8166664 | — | USE |
@@ -1695,6 +1696,10 @@ Columns
 | 18 | chat_feedback_comment | Free-text comment with the feedback. | loading party still not received my call |  | USE |
 | 19 | chat_feedback_at | Time feedback was given. | 46346.104108796295 |  | USE |
 | 20 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
+
+**:** 
+
+**:** 
 
 ## 41_dim_taxonomy
 
