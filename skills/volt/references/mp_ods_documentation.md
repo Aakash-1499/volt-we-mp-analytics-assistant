@@ -1684,10 +1684,10 @@ Columns
 | 1 | question_id | Identifier for a survey/feedback/NPS question | NPS_REASON | — | USE |
 | 2 | selection_type | single_select/ multi_select/free_text |  |  | USE |
 | 3 | question_text | Question description |  |  | USE |
-| 5 | survey_type | Type of survey : NPS, Rating, CSAT, Exit_reasons |  |  |  |
-| 6 | survey_subtype | Specific type of survey : NPS, Trip_rating, Pickup_rating, Appstore rating, Ticket_csat, Placement_cancel_reason, DR_cancel_reason |  |  |  |
-| 7 | question_version | v0,v1,v2 |  |  |  |
-| 8 | answer_id | Chosen answer option |  |  |  |
+| 8 | answer_id | Chosen answer option |  |  | USE |
+| 5 | survey_type | Type of survey : NPS, Rating, CSAT, Exit_reasons |  |  | USE |
+| 6 | survey_subtype | Specific type of survey : NPS, Trip_rating, Pickup_rating, Appstore rating, Ticket_csat, Placement_cancel_reason, DR_cancel_reason |  |  | USE |
+| 7 | question_version | v0,v1,v2 |  |  | USE |
 | 4 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
 
 ## 41_dim_taxonomy
@@ -1711,9 +1711,9 @@ Columns
 | 5 | l2_issue | The specific issue within the L1 |  |  | USE |
 | 6 | l3_issue | The most detailed reason within the L2 |  |  | USE |
 | 7 | issue_category | whether the issue is KNOWN/UNKNOWN |  |  | USE |
-| 8 | valid_from | Date when L1/L2/L3 issue was created | 46357 |  | USE |
-| 9 | valid_to | Filled when the issue is retired; retired issues aren't tagged(Optional) |  |  | USE |
-| 10 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 |  | DNU |
+| 8 | valid_from | Date when L1/L2/L3 issue is created |  |  | USE |
+| 9 | valid_to | Date filled when L1/L2/L3 issue is retired (Optional) |  |  | USE |
+| 10 | table_refreshed_on | Date this table was last rebuilt by its DAG |  |  | DNU |
 
 ## 42_fact_interaction_topics
 
