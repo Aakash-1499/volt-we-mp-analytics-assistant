@@ -1704,7 +1704,7 @@ Columns
 
 **#:** 1
 
-| 2 | topic_id | The issue name as written in the sheet (e.g. "OTP stuck"). | cx_otp_payment_pending | col_5 | USE |
+| 2 | topic_id | The issue name as written in the sheet (e.g. "OTP stuck"). | col_4 | col_5 | USE |
 | --- | --- | --- | --- | --- | --- |
 | 3 | user_type | Who raises this issue: CX, FO, or ALL. Similar to user role | 1 |  | USE |
 | 4 | l1_issue | The broad issue area from user qualitative data, e.g. "Payment problem", "OTP stuck". |  |  | USE |
