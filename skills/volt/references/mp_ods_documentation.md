@@ -1627,7 +1627,7 @@ Columns
 | 2 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9068921 | — | USE |
 | 3 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
 | 4 | ticket_raised_by | Ticket raised by SELF/AGENT | SELF | — | USE |
-| 5 | subject | Subject/title of the ticket |  |  |  |
+| 5 | subject | Subject/title of the ticket |  | — | USE |
 | 6 | description | Free-text complaint body, mostly Hinglish. | Unloading OTP nahi mil raha | Numbers masked | USE |
 | 7 | ticket_status | Ticket status: ACTIVE, RESOLVED | RESOLVED | — | USE |
 | 8 | assigned_to_user_code | Agent the ticket is assigned to. | WE8166664 | — | USE |
@@ -1703,7 +1703,7 @@ Columns
 
 **#:** 1
 
-| 2 | topic_id | Custom generated identifier for known/unknown set of issues | col_4 | col_5 | USE |
+| 2 | topic_id | Custom generated identifier for known/unknown set of issues | K1,U1,K2 | col_5 | USE |
 | --- | --- | --- | --- | --- | --- |
 | 3 | user_type | Who raises this issue: CX, FO, or ALL. Similar to user role |  |  | USE |
 | 4 | l1_issue | The broad issue area from user qualitative data, e.g. "Payment problem", "OTP stuck". |  |  | USE |
