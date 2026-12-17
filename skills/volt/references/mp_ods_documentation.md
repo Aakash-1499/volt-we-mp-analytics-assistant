@@ -1706,13 +1706,14 @@ Columns
 
 | 2 | topic_id | Custom generated identifier for known/unknown set of issues | col_4 | col_5 | USE |
 | --- | --- | --- | --- | --- | --- |
-| 3 | user_type | Who raises this issue: CX, FO, or ALL. Similar to user role | 1 |  | USE |
+| 3 | user_type | Who raises this issue: CX, FO, or ALL. Similar to user role |  |  | USE |
 | 4 | l1_issue | The broad issue area from user qualitative data, e.g. "Payment problem", "OTP stuck". |  |  | USE |
 | 5 | l2_issue | The specific issue within the L1 |  |  | USE |
 | 6 | l3_issue | The most detailed reason within the L2 |  |  | USE |
-| 7 | valid_from | Date when L1/L2/L3 issue was created | 46357 |  | USE |
-| 8 | valid_to | Filled when the issue is retired; retired issues aren't tagged(Optional) |  |  | USE |
-| 9 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 |  | DNU |
+| 7 | issue_category | whether the issue is KNOWN/UNKNOWN |  |  | USE |
+| 8 | valid_from | Date when L1/L2/L3 issue was created | 46357 |  | USE |
+| 9 | valid_to | Filled when the issue is retired; retired issues aren't tagged(Optional) |  |  | USE |
+| 10 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 |  | DNU |
 
 ## 42_fact_interaction_topics
 
@@ -1733,9 +1734,13 @@ Columns
 | 3 | topic_id | Custom generated identifier for known/unknown set of issues | cx_otp_stuck |  | USE |
 | 4 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9556589 |  | USE |
 | 5 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | CX |  | USE |
-| 6 | captured_at | When was the interaction captured | 46346.2091087963 |  | USE |
-| 7 | topic_text | What the user said | paisa de diya, OTP nahi aaya |  | USE |
-| 8 | sentiment | negative, neutral or positive. | negative |  | USE |
+| 6 | l1_issue | The broad issue area from user qualitative data, e.g. "Payment problem", "OTP stuck". |  |  | USE |
+| 7 | l2_issue | The specific issue within the L1 |  |  | USE |
+| 8 | l3_issue | The most detailed reason within the L2 |  |  | USE |
+| 11 | topic_text | What the user said | paisa de diya, OTP nahi aaya |  | USE |
+| 9 | issue_category | whether the issue is KNOWN/UNKNOWN |  |  |  |
+| 10 | captured_at | When was the interaction captured | 46346.2091087963 |  | USE |
+| 12 | sentiment | negative, neutral or positive. | negative |  | USE |
 
 ## 43_fact_fo_segment
 
