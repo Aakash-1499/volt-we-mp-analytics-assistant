@@ -1685,17 +1685,6 @@ Columns
 | 2 | selection_type | single_select/ multi_select/free_text |  |  | USE |
 | 3 | question_text | Question description |  |  | USE |
 | 4 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
-| 10 | last_message_at | Time of the last message | 46346.11383101852 |  | USE |
-| 11 | demand_id | Unique identifier of a demand created by a consigner. | 5328450 |  | USE |
-| 12 | consignment_code | Unique code assigned to the consignment. | WE35392-2837691 |  | USE |
-| 13 | consigner_user_code | Unique identifier of a consigner (CX / customer). WheelsEye internal code, typically starts with 'WE'.<br>It depicts the Unique code assigned to the consigner | WE9562223 |  | USE |
-| 14 | issue_selected | Issue the user picked in the chat menu (operator chat). | NO_RESPONSE_GTL |  | USE |
-| 15 | trip_stage | Trip stage the issue belongs to: MP_GTL, MP_LOADING, MP_TRANSIT, MP_UNLOADING, MP_TRIP_END, MP_KYC ... | MP_GTL |  | USE |
-| 16 | chat_feedback | SATISFIED / NOT_SATISFIED | NOT_SATISFIED |  | USE |
-| 17 | chat_feedback_reasons | Reasons picked with the feedback | ["DELAY_IN_RESOLUTION"] |  | USE |
-| 18 | chat_feedback_comment | Free-text comment with the feedback. | loading party still not received my call |  | USE |
-| 19 | chat_feedback_at | Time feedback was given. | 46346.104108796295 |  | USE |
-| 20 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
 
 **:** 
 
@@ -1721,8 +1710,8 @@ Columns
 | 4 | l1_issue | The broad issue area from user qualitative data, e.g. "Payment problem", "OTP stuck". |  |  | USE |
 | 5 | l2_issue | The specific issue within the L1 |  |  |  |
 | 6 | l3_issue | The most detailed reason within the L2 |  |  |  |
-| 7 | valid_from | Date when issue was tagged | 46357 |  | USE |
-| 8 | valid_to | Filled when the issue is retired; retired issues aren't tagged |  |  | USE |
+| 7 | valid_from | Date when L1/L2/L3 issue was created | 46357 |  | USE |
+| 8 | valid_to | Filled when the issue is retired; retired issues aren't tagged(Optional) |  |  | USE |
 | 9 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 |  | DNU |
 
 
