@@ -1628,14 +1628,18 @@ Columns
 | 3 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
 | 4 | ticket_raised_by | Ticket raised by SELF/AGENT | SELF | — | USE |
 | 5 | subject | Subject/title of the ticket |  | — | USE |
-| 6 | description | Free-text complaint body, mostly Hinglish. | Unloading OTP nahi mil raha | Numbers masked | USE |
-| 7 | ticket_status | Ticket status: ACTIVE, RESOLVED | RESOLVED | — | USE |
-| 8 | assigned_to_user_code | Agent the ticket is assigned to. | WE8166664 | — | USE |
-| 9 | resolved_by_user_code | agent that resolved the ticket | WE9144303 | FO tickets | USE |
-| 10 | ticket_created_at | Ticket creation time. | 46346.56736111111 | UTC | USE |
-| 11 | resolved_at | Resolution time. | 46346.62986111111 | UTC | USE |
-| 12 | consignment_code | Unique code assigned to the consignment. | WE35392-2838751 | — | USE |
-| 13 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 | — | DNU |
+| 6 | sub_issue | Sub-category of the ticket issue. Also in ss_1_consignerservice_stats_table_pms. |  |  |  |
+| 7 | is_right_category | Yes/No for whether the category was right |  |  |  |
+| 8 | last_comment | latest 2 comments, skipping system messages (mostly agent notes), with numbers masked |  |  |  |
+| 9 | second_last_comment |  |  |  |  |
+| 10 | description | Free-text complaint body, mostly Hinglish. | Unloading OTP nahi mil raha | Numbers masked | USE |
+| 11 | ticket_status | Ticket status: ACTIVE, RESOLVED | RESOLVED | — | USE |
+| 12 | assigned_to_user_code | Agent the ticket is assigned to. | WE8166664 | — | USE |
+| 13 | resolved_by_user_code | agent that resolved the ticket | WE9144303 | FO tickets | USE |
+| 14 | ticket_created_at | Ticket creation time. | 46346.56736111111 | UTC | USE |
+| 15 | resolved_at | Resolution time. | 46346.62986111111 | UTC | USE |
+| 16 | consignment_code | Unique code assigned to the consignment. | WE35392-2838751 | — | USE |
+| 17 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 | — | DNU |
 
 ## 39_fact_user_feedback
 
@@ -1656,7 +1660,7 @@ Columns
 | 3 | question_version | v0,v1,v2 |  |  | USE |
 | 4 | question_id | Identifier for a survey/feedback/NPS question | NPS_REASON | — | USE |
 | 5 | answer_id | Chosen answer option | 2662148750c3af4b | — | USE |
-| 6 | answer_text | Free text (comments, remarks) that the user mentioned in feedback | सही भाड़ा नहीं मिलता है |  | USE |
+| 6 | answer_text | Free text (comments, remarks) that the user mentioned in feedback, option chosen, the score, the user's own words, or NOT_ANSWERED when a question was shown but not answered (e.g. NPS viewed but not submitted) | सही भाड़ा नहीं मिलता है |  | USE |
 | 7 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE1491473 | — | USE |
 | 8 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
 | 9 | asked_at | When the question was answered / shown. | 46346.07460648148 | UTC | USE |
