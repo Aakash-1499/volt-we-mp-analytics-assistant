@@ -1724,7 +1724,7 @@ mp_analytics_core.fact_interaction_topics
 
 **Owner:** Ekta
 
-**Grain:** interaction_id + topic_id
+**Grain:** interaction_id + l1_issue
 
 **Short description:** Issue labels (known and unknown) against each qualitative data point (calls/chats/surveys) derived by DE
 
