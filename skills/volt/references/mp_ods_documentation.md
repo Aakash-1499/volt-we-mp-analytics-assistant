@@ -1633,7 +1633,7 @@ Columns
 | 8 | last_comment | latest comment on a ticket |  |  | USE |
 | 9 | second_last_comment | second last comment on a ticket |  |  | USE |
 | 10 | description | Free-text complaint body, mostly Hinglish. | Unloading OTP nahi mil raha | Numbers masked | USE |
-| 11 | ticket_status | Ticket status: ACTIVE, RESOLVED | RESOLVED | — | USE |
+| 11 | ticket_status | Ticket status: ACTIVE, RESOLVED,CLOSED, HOLD, REOPEN | RESOLVED | — | USE |
 | 12 | assigned_to_user_code | Agent the ticket is assigned to. | WE8166664 | — | USE |
 | 13 | resolved_by_user_code | agent that resolved the ticket | WE9144303 | FO tickets | USE |
 | 14 | ticket_created_at | Ticket creation time. | 46346.56736111111 | UTC | USE |
