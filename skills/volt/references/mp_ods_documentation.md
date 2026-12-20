@@ -1630,7 +1630,7 @@ Columns
 | 5 | subject | Subject/title of the ticket |  | — | USE |
 | 6 | sub_issue | Sub-category of the ticket issue. Also in ss_1_consignerservice_stats_table_pms. |  |  |  |
 | 7 | is_right_category | Yes/No for whether the category was right |  |  |  |
-| 8 | last_comment | latest 2 comments, skipping system messages (mostly agent notes), with numbers masked |  |  |  |
+| 8 | last_comment | latest comment on a ticket |  |  |  |
 | 9 | second_last_comment |  |  |  |  |
 | 10 | description | Free-text complaint body, mostly Hinglish. | Unloading OTP nahi mil raha | Numbers masked | USE |
 | 11 | ticket_status | Ticket status: ACTIVE, RESOLVED | RESOLVED | — | USE |
