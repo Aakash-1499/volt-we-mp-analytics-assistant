@@ -1720,7 +1720,7 @@ mp_analytics_core.fact_interaction_topics
 
 **Owner:** Ekta
 
-**Grain:** interaction_type + interaction_id + topic_id
+**Grain:** interaction_id + l1_issue
 
 **Short description:** known issues that we have looked up in the qualitative data points (calls/chats/surveys) through an NLP algorithm and found successful hits.
 
