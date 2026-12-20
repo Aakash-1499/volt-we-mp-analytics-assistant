@@ -1720,9 +1720,9 @@ mp_analytics_core.fact_interaction_topics
 
 **Owner:** Ekta
 
-**Grain:** interaction_id + l1_issue
+**Grain:** interaction_id + topic_id
 
-**Short description:** known issues that we have looked up in the qualitative data points (calls/chats/surveys) through an NLP algorithm and found successful hits.
+**Short description:** Issue labels (known and unknown) against each qualitative data point (calls/chats/surveys) derived by DE
 
 Columns
 
@@ -1730,16 +1730,16 @@ Columns
 
 | 2 | interaction_id | ID in the source table, sources being calls/chats/surveys/calls | DR_CANCEL_REASON\|WE7996735\|2026-10-18 10:30:59 | col_5 | USE |
 | --- | --- | --- | --- | --- | --- |
-| 3 | topic_id | Custom generated identifier for known/unknown set of issues | cx_otp_stuck |  | USE |
+| 3 | topic_id | Custom generated identifier for known/unknown set of issues | K1,K2 |  | USE |
 | 4 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9556589 |  | USE |
 | 5 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | CX |  | USE |
 | 6 | l1_issue | The broad issue area from user qualitative data, e.g. "Payment problem", "OTP stuck". |  |  | USE |
 | 7 | l2_issue | The specific issue within the L1 |  |  | USE |
 | 8 | l3_issue | The most detailed reason within the L2 |  |  | USE |
-| 11 | topic_text | What the user said | paisa de diya, OTP nahi aaya |  | USE |
-| 9 | issue_category | whether the issue is KNOWN/UNKNOWN |  |  |  |
+| 9 | issue_category | whether the issue is KNOWN/UNKNOWN |  |  | DNU |
 | 10 | captured_at | When was the interaction captured | 46346.2091087963 |  | USE |
 | 12 | sentiment | negative, neutral or positive. | negative |  | USE |
+| 13 | table_refreshed_on | Date this table was last rebuilt by its DAG |  |  | DNU |
 
 ## 43_fact_fo_segment
 
