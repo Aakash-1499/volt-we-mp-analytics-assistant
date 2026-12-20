@@ -1651,7 +1651,7 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | survey_type | Type of survey : NPS, Rating, CSAT, Exit_reasons |  |  | USE |
+| 1 | survey_type | Type of survey : NPS, Rating, CSAT, Exit_reasons, App_review |  |  | USE |
 | 2 | survey_subtype | Specific type of survey : NPS, Trip_rating, Pickup_rating, Appstore rating, Ticket_csat, Placement_cancel_reason, DR_cancel_reason |  |  | USE |
 | 3 | question_version | v0,v1,v2 |  |  | USE |
 | 4 | question_id | Identifier for a survey/feedback/NPS question | NPS_REASON | — | USE |
@@ -1675,7 +1675,7 @@ Columns
 
 **question_id:** Short description
 
-The survey template:a question, its type and text, and available answer options. Note: An option never chosen is not listed.
+The survey template:a question, its type and text
 
 Columns
 
@@ -1684,7 +1684,7 @@ Columns
 | 1 | question_id | Identifier for a survey/feedback/NPS question | NPS_REASON | — | USE |
 | 2 | selection_type | single_select/ multi_select/free_text |  |  | USE |
 | 3 | question_text | Question description |  |  | USE |
-| 4 | survey_type | Type of survey : NPS, Rating, CSAT, Exit_reasons |  |  | USE |
+| 4 | survey_type | Type of survey : NPS, Rating, CSAT, Exit_reasons, App_review |  |  | USE |
 | 5 | survey_subtype | Specific type of survey : NPS, Trip_rating, Pickup_rating, Appstore rating, Ticket_csat, Placement_cancel_reason, DR_cancel_reason |  |  | USE |
 | 6 | question_version | v0,v1,v2 |  |  | USE |
 | 7 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
@@ -1708,7 +1708,7 @@ Columns
 | 3 | user_type | Who raises this issue: CX, FO, or ALL. Similar to user role |  |  | USE |
 | 4 | l1_issue | The broad issue area from user qualitative data, e.g. "Payment problem", "OTP stuck". |  |  | USE |
 | 5 | l2_issue | The specific issue within the L1 |  |  | USE |
-| 6 | l3_issue | The most detailed reason within the L2 |  |  | USE |
+| 6 | l3_issue | The most detailed reason within the L2 |  |  | DNU |
 | 7 | issue_category | whether the issue is KNOWN/UNKNOWN |  |  | USE |
 | 8 | valid_from | Date when L1/L2/L3 issue is created |  |  | USE |
 | 9 | valid_to | Date filled when L1/L2/L3 issue is retired (Optional) |  |  | USE |
