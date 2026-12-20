@@ -1577,7 +1577,7 @@ Columns
 | 3 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
 | 4 | started_at | Chat Session start time. | 46346.10087962963 | UTC | USE |
 | 5 | last_message_at | Time of the last message | 46346.11383101852 | UTC | USE |
-| 6 | chat_outcome | How the session ended: TICKET_RAISED, BOT_ENDED, ABANDONED, IN_PROGRESS, HANDED_TO_AGENT, UNKNOWN (operator chats before ~Jun-2026 have no status). | TICKET_RAISED | UNKNOWN = before 2025 | USE |
+| 6 | chat_outcome | Outcome of a chat session derived from status of FO chats, inferred for CX chat, TICKET_RAISED, BOT_ENDED, ABANDONED, IN_PROGRESS, HANDED_TO_AGENT, UNKNOWN (operator chats before ~Jun-2026 have no status). | TICKET_RAISED | UNKNOWN = before 2025 | USE |
 | 7 | ticket_code | Unique code for the support ticket | T2250156 | — | USE |
 | 8 | followup_call_log_id | First inbound call by the same user within 60 min after the chat | MCUBE-0a1b… | — | USE |
 | 9 | consignment_code | Unique code assigned to the consignment. | WE35392-2837691 | — | USE |
