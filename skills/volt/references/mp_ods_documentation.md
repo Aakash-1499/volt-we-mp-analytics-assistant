@@ -1693,6 +1693,16 @@ Columns
 | 6 | question_version | v0,v1,v2 |  |  | USE |
 | 7 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
 
+**:** 
+
+**:** 
+
+**:** 
+
+**:** 
+
+
+
 ## 41_dim_taxonomy
 
 **mp_analytics_core.dim_taxonomy:** Owner
