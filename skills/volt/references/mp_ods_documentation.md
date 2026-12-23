@@ -589,25 +589,25 @@ Columns (Description pulled from Glossary via VLOOKUP)
 
 | # | Column | Description (from Glossary) | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | id | Unique identifier of a demand (indent / freight request) created by a consigner.<br>Commonly refer as demand_id | 2943463 | — | USE |
-| 2 | origin_district | Browse Origin | NEW DELHI | — | DNU |
-| 3 | destination_district | Browse Destination | Ambala | — | DNU |
-| 4 | origin_key | Origin district key, STATE_weye_DISTRICT. | RAJASTHAN_weye_KHAIRTHAL-TIJARA | — | DNU |
-| 5 | destination_key | Destination district key. | HARYANA_weye_AMBALA | — | DNU |
-| 6 | via_points | <missing in Glossary> | {"viaPoint": [{"unloadingDistrict": {"name": "Bangalore Urban", "placeId": "ChIJ..."}}]} | — | DNU |
-| 7 | weight | Load weight in tonnes, entered by the consigner. | 4.5 | — | DNU |
-| 8 | date | <missing in Glossary> | 1787131793842000 | — | DNU |
-| 9 | consigner_code | Consigner user code | WE1002149 | — | USE |
-| 10 | origin_address_id | <missing in Glossary> | 117719 | — | DNU |
-| 11 | origin_place_id | <missing in Glossary> | ChIJ9fKGzFLwDDkRpIRCk-KlO84 | — | DNU |
-| 12 | demand_address_id | <missing in Glossary> | 1001 | — | DNU |
-| 13 | price_browsing_id | One price browsing session | df190fae1289493c805c883c3f0ca3b7 | — | USE |
-| 14 | deleted | Filter is_deleted = false for live rows. | false | — | DNU |
-| 15 | created | Epoch microseconds of source write. Basis of created_ts. | 1787131793844000 | — | USE |
-| 16 | updated | DO NOT USE | 1784814204057000 | — | DNU |
-| 17 | created_by | User who created the ticket. | abhishek.patel@wheelseye.com | — | USE |
-| 18 | updated_by | User who last updated the ticket. | NULL | — | USE |
-| 19 | destination_address_id | <missing in Glossary> | 163049 | — | DNU |
+| 1 | price_browsing_id | One price browsing session | 2943463 | — | USE |
+| 2 | consigner_code | Consigner user code | NEW DELHI | — | USE |
+| 3 | created_ts | Timestamp when price browsing happened | Ambala | — | USE |
+| 4 | origin_key | Origin district key, STATE_weye_DISTRICT. | RAJASTHAN_weye_KHAIRTHAL-TIJARA | — | USE |
+| 5 | destination_key | Destination district key. | HARYANA_weye_AMBALA | — | USE |
+| 6 | origin_district | Browse Origin | {"viaPoint": [{"unloadingDistrict": {"name": "Bangalore Urban", "placeId": "ChIJ..."}}]} | — | USE |
+| 7 | destination_district | Browse Destination | 4.5 | — | USE |
+| 8 | browse_region | Browse region | 1787131793842000 | — | USE |
+| 9 | browse_cluster | Browse cluster | WE1002149 | — | USE |
+| 10 | browse_state | Browse state | 117719 | — | USE |
+| 11 | browse_city | Browse city | ChIJ9fKGzFLwDDkRpIRCk-KlO84 | — | USE |
+| 12 | latlng_origin | Browse Origin coordinates. | 1001 | — | USE |
+| 13 | latlng_destination | Browse Destination coordinates. | df190fae1289493c805c883c3f0ca3b7 | — | USE |
+| 14 | distance | Lane distance in km | false | — | USE |
+| 15 | body_type | Body type of the vehicle (e.g., 'Open', 'Container', 'Trailer'). | 1787131793844000 | — | USE |
+| 16 | weight | Load weight in tonnes, entered by the consigner. | 1784814204057000 | — | USE |
+| 17 | price_source | DO NOT USE | abhishek.patel@wheelseye.com | — | DNU |
+| 18 | price_metadata | The prices the consigner was shown during price browsing | NULL | — | USE |
+| 19 | clicked_vehicle_ids | Which vehicle types they clicked during price browsing | 163049 | — | USE |
 | 20 | destination_place_id | <missing in Glossary> | ChIJEW8eQiq2DzkRFI0l9ymK0us | — | DNU |
 | 21 | ts_ms | DO NOT USE | 1787111993848 | — | DNU |
 | 22 | lsn | DO NOT USE | 48610904308088 | — | DNU |
