@@ -1658,9 +1658,9 @@ Columns
 | 1 | survey_type | Type of survey : NPS, Rating, CSAT, Exit_reasons, App_review |  |  | USE |
 | 2 | survey_subtype | Specific type of survey : NPS, Trip_rating, Pickup_rating, Play_store and App_store, Ticket_csat, Placement_cancel_reason, DR_cancel_reason, chat_csat |  |  | USE |
 | 3 | questionnaire_version | v0,v1,v2 |  |  | USE |
-| 4 | question_id | Identifier for a survey/feedback/NPS question | NPS_REASON | — | USE |
-| 5 | answer_id | Chosen answer option | 2662148750c3af4b | — | USE |
-| 6 | free_text | survey answers with free text | सही भाड़ा नहीं मिलता है |  | USE |
+| 4 | question_id | Identifier for a survey/feedback/NPS question like NPS-Q2 | NPS_REASON | — | USE |
+| 5 | answer_id | Identifier for answer option  like NPS-Q1-A4 | 2662148750c3af4b | — | USE |
+| 6 | free_text | free text entered by user in survey responses like any comment, remark, reviews. Blank for picked options and scores | सही भाड़ा नहीं मिलता है |  | USE |
 | 7 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE1491473 | — | USE |
 | 8 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
 | 9 | asked_at | When the question was answered / shown. | 46346.07460648148 | UTC | USE |
@@ -1677,7 +1677,7 @@ Columns
 
 **Ekta:** Grain
 
-**question_id:** Short description
+**question_id + answer_id:** Short description
 
 The survey template:a question, its type and description
 
@@ -1688,11 +1688,11 @@ Columns
 | 1 | survey_type | Type of survey : NPS, Rating, CSAT, Exit_reasons, App_review |  | — | USE |
 | 2 | survey_subtype | Specific type of survey : NPS, Trip_rating, Pickup_rating, Play_store and App_store, Ticket_csat, Placement_cancel_reason, DR_cancel_reason, chat_csat |  |  | USE |
 | 3 | questionnaire_version | v0,v1,v2 |  |  | USE |
-| 4 | question_id | Identifier for a survey/feedback/NPS question |  |  | USE |
-| 5 | answer_id | Chosen answer option |  |  | USE |
-| 6 | question_description | Question description |  |  | USE |
-| 7 | answer_description | Free text (comments, remarks) that the user mentioned in feedback, option chosen, the score, the user's own words, or NOT_ANSWERED when a question was shown but not answered (e.g. NPS viewed but not submitted) |  |  | USE |
-| 8 | selection_type | single_select/ multi_select/free_text |  |  | USE |
+| 4 | question_id | Identifier for a survey/feedback/NPS question like NPS-Q2 |  |  | USE |
+| 5 | answer_id | Identifier for answer option  like NPS-Q1-A4 |  |  | USE |
+| 6 | question_description | Survey question description like Reasons for the score |  |  | USE |
+| 7 | answer_description | Text of the answer like cancel reasons, score or rating provided by user. e.g. DELAY_IN_RESOLUTION, YES, 4 |  |  | USE |
+| 8 | selection_type | Type of survey questionnaire : single_select/ multi_select/free_text/rating |  |  | USE |
 | 9 | added_on | date when questionnare was added |  |  | USE |
 
 ## 41_dim_taxonomy
