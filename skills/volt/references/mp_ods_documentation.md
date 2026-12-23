@@ -612,7 +612,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 21 | ts_ms | DO NOT USE | 1787111993848 | — | DNU |
 | 22 | lsn | DO NOT USE | 48610904308088 | — | DNU |
 | 23 | _event_time | DO NOT USE | 2026-08-18 22:29:53 | — | DNU |
-| 24 | created_ts | <missing in Glossary> | 2026-07-23 08:12:59.643 | — | DNU |
+| 24 | created_ts | Timestamp when price browsing happened | 2026-07-23 08:12:59.643 | — | DNU |
 | 25 | dpyear | DO NOT USE(Use for Partition) | 2026 | — | DNU |
 | 26 | dpmonth | DO NOT USE(Use for Partition) | 7 | — | DNU |
 | 27 | dpday | DO NOT USE(Use for Partition) | 23 | — | DNU |
@@ -650,7 +650,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 9 | ts_ms | DO NOT USE | 1775736600873 | — | DNU |
 | 10 | lsn | DO NOT USE | 0 | — | DNU |
 | 11 | _event_time | DO NOT USE | 2026-04-09 06:40:00 | — | DNU |
-| 12 | created_ts | <missing in Glossary> | 2026-03-20 11:51:14.257 | — | DNU |
+| 12 | created_ts | Timestamp when price browsing happened | 2026-03-20 11:51:14.257 | — | DNU |
 | 13 | dpyear | DO NOT USE(Use for Partition) | 2026 | — | DNU |
 | 14 | dpmonth | DO NOT USE(Use for Partition) | 3 | — | DNU |
 | 15 | dpday | DO NOT USE(Use for Partition) | 13 | — | DNU |
@@ -1422,7 +1422,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 20 | ts_ms | DO NOT USE | 1793916755462 | — | DNU |
 | 21 | lsn | DO NOT USE | 169315083519912 | — | DNU |
 | 22 | _event_time | DO NOT USE | 46331.925405092596 | — | DNU |
-| 23 | created_ts | <missing in Glossary> | 46331.92193287037 | — | USE |
+| 23 | created_ts | Timestamp when price browsing happened | 46331.92193287037 | — | USE |
 | 24 | dpyear | DO NOT USE(Use for Partition) | 2026 | — | DNU |
 | 25 | dpmonth | DO NOT USE(Use for Partition) | 11 | — | DNU |
 | 26 | response_status | Final call outcome: completed (43%), busy (36%), no-answer (14%), failed, call-disconnected, in-progress states; NULL/blank ~6%. Use this for connect rate. | completed | — | USE |
