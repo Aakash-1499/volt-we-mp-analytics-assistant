@@ -1660,7 +1660,7 @@ Columns
 | 3 | questionnaire_version | v0,v1,v2 |  |  | USE |
 | 4 | question_id | Identifier for a survey/feedback/NPS question | NPS_REASON | — | USE |
 | 5 | answer_id | Chosen answer option | 2662148750c3af4b | — | USE |
-| 6 | answer_text | Free text (comments, remarks) that the user mentioned in feedback, option chosen, the score, the user's own words, or NOT_ANSWERED when a question was shown but not answered (e.g. NPS viewed but not submitted) | सही भाड़ा नहीं मिलता है |  | USE |
+| 6 | answer_text | <missing in Glossary> | सही भाड़ा नहीं मिलता है |  | USE |
 | 7 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE1491473 | — | USE |
 | 8 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
 | 9 | asked_at | When the question was answered / shown. | 46346.07460648148 | UTC | USE |
@@ -1679,29 +1679,21 @@ Columns
 
 **question_id:** Short description
 
-The survey template:a question, its type and text
+The survey template:a question, its type and description
 
 Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | question_id | Identifier for a survey/feedback/NPS question | NPS_REASON | — | USE |
-| 2 | selection_type | single_select/ multi_select/free_text |  |  | USE |
-| 3 | question_text | Question description |  |  | USE |
-| 4 | survey_type | Type of survey : NPS, Rating, CSAT, Exit_reasons, App_review |  |  | USE |
-| 5 | survey_subtype | Specific type of survey : NPS, Trip_rating, Pickup_rating, Play_store and App_store, Ticket_csat, Placement_cancel_reason, DR_cancel_reason, chat_csat |  |  | USE |
-| 6 | question_version | <missing in Glossary> |  |  | USE |
-| 7 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 |  | DNU |
-
-**:** 
-
-**:** 
-
-**:** 
-
-**:** 
-
-
+| 1 | survey_type | <missing in Glossary> |  | — | USE |
+| 2 | survey_subtype | <missing in Glossary> |  |  | USE |
+| 3 | questionnaire_version | <missing in Glossary> |  |  | USE |
+| 4 | question_id | <missing in Glossary> |  |  | USE |
+| 5 | answer_id | <missing in Glossary> |  |  | USE |
+| 6 | question_description | <missing in Glossary> |  |  | USE |
+| 7 | answer_description | <missing in Glossary> |  |  | USE |
+| 8 | selection_type | <missing in Glossary> |  |  | USE |
+| 9 | added_on | <missing in Glossary> |  |  | USE |
 
 ## 41_dim_taxonomy
 
