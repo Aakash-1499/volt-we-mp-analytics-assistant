@@ -590,40 +590,40 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | # | Column | Description (from Glossary) | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
 | 1 | id | Unique identifier of a demand (indent / freight request) created by a consigner.<br>Commonly refer as demand_id | 2943463 | — | USE |
-| 2 | origin_district | DO NOT USE | NEW DELHI | — | DNU |
-| 3 | destination_district | DO NOT USE | Ambala | — | DNU |
-| 4 | origin_key | DO NOT USE | RAJASTHAN_weye_KHAIRTHAL-TIJARA | — | DNU |
-| 5 | destination_key | DO NOT USE | HARYANA_weye_AMBALA | — | DNU |
-| 6 | via_points | DO NOT USE | {"viaPoint": [{"unloadingDistrict": {"name": "Bangalore Urban", "placeId": "ChIJ..."}}]} | — | DNU |
-| 7 | weight | DO NOT USE | 4.5 | — | DNU |
-| 8 | date | DO NOT USE | 1787131793842000 | — | DNU |
+| 2 | origin_district | Browse Origin | NEW DELHI | — | DNU |
+| 3 | destination_district | Browse Destination | Ambala | — | DNU |
+| 4 | origin_key | Origin district key, STATE_weye_DISTRICT. | RAJASTHAN_weye_KHAIRTHAL-TIJARA | — | DNU |
+| 5 | destination_key | Destination district key. | HARYANA_weye_AMBALA | — | DNU |
+| 6 | via_points | <missing in Glossary> | {"viaPoint": [{"unloadingDistrict": {"name": "Bangalore Urban", "placeId": "ChIJ..."}}]} | — | DNU |
+| 7 | weight | Load weight in tonnes, entered by the consigner. | 4.5 | — | DNU |
+| 8 | date | <missing in Glossary> | 1787131793842000 | — | DNU |
 | 9 | consigner_code | Consigner user code | WE1002149 | — | USE |
-| 10 | origin_address_id | DO NOT USE | 117719 | — | DNU |
-| 11 | origin_place_id | DO NOT USE | ChIJ9fKGzFLwDDkRpIRCk-KlO84 | — | DNU |
-| 12 | demand_address_id | DO NOT USE | 1001 | — | DNU |
-| 13 | price_browsing_id | 32-char hex UUID of the pricing-browse request. 2,943,311 distinct — the join key to downstream pricing/conversion. | df190fae1289493c805c883c3f0ca3b7 | — | USE |
+| 10 | origin_address_id | <missing in Glossary> | 117719 | — | DNU |
+| 11 | origin_place_id | <missing in Glossary> | ChIJ9fKGzFLwDDkRpIRCk-KlO84 | — | DNU |
+| 12 | demand_address_id | <missing in Glossary> | 1001 | — | DNU |
+| 13 | price_browsing_id | One price browsing session | df190fae1289493c805c883c3f0ca3b7 | — | USE |
 | 14 | deleted | Filter is_deleted = false for live rows. | false | — | DNU |
 | 15 | created | Epoch microseconds of source write. Basis of created_ts. | 1787131793844000 | — | USE |
 | 16 | updated | DO NOT USE | 1784814204057000 | — | DNU |
 | 17 | created_by | User who created the ticket. | abhishek.patel@wheelseye.com | — | USE |
 | 18 | updated_by | User who last updated the ticket. | NULL | — | USE |
-| 19 | destination_address_id | DO NOT USE | 163049 | — | DNU |
-| 20 | destination_place_id | DO NOT USE | ChIJEW8eQiq2DzkRFI0l9ymK0us | — | DNU |
+| 19 | destination_address_id | <missing in Glossary> | 163049 | — | DNU |
+| 20 | destination_place_id | <missing in Glossary> | ChIJEW8eQiq2DzkRFI0l9ymK0us | — | DNU |
 | 21 | ts_ms | DO NOT USE | 1787111993848 | — | DNU |
 | 22 | lsn | DO NOT USE | 48610904308088 | — | DNU |
 | 23 | _event_time | DO NOT USE | 2026-08-18 22:29:53 | — | DNU |
-| 24 | created_ts | DO NOT USE | 2026-07-23 08:12:59.643 | — | DNU |
+| 24 | created_ts | <missing in Glossary> | 2026-07-23 08:12:59.643 | — | DNU |
 | 25 | dpyear | DO NOT USE(Use for Partition) | 2026 | — | DNU |
 | 26 | dpmonth | DO NOT USE(Use for Partition) | 7 | — | DNU |
 | 27 | dpday | DO NOT USE(Use for Partition) | 23 | — | DNU |
 | 28 | dphour | DO NOT USE(Use for Partition) | 13 | — | DNU |
 | 29 | dpymd | DO NOT USE(Use for Partition) | 20260723 | — | DNU |
 | 30 | body_type | Body type of the vehicle (e.g., 'Open', 'Container', 'Trailer'). | CONTAINER | — | USE |
-| 31 | latlng_origin | DO NOT USE | {"lat": 28.7032552, "lng": 77.45342219999999} | — | DNU |
-| 32 | latlng_destination | DO NOT USE | {"lat": 30.900965, "lng": 75.8572758} | — | DNU |
+| 31 | latlng_origin | Browse Origin coordinates. | {"lat": 28.7032552, "lng": 77.45342219999999} | — | DNU |
+| 32 | latlng_destination | Browse Destination coordinates. | {"lat": 30.900965, "lng": 75.8572758} | — | DNU |
 | 33 | price_source | DO NOT USE | DS_PRICING_V2 | — | DNU |
-| 34 | price_metadata | DO NOT USE | [{"id": "218", "priceShown": 32500.0}] | — | DNU |
-| 35 | distance | DO NOT USE | 389045.6 | — | DNU |
+| 34 | price_metadata | The prices the consigner was shown during price browsing | [{"id": "218", "priceShown": 32500.0}] | — | DNU |
+| 35 | distance | Lane distance in km | 389045.6 | — | DNU |
 
 ## 17_fact_experiment_user_allocat
 
@@ -650,7 +650,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 9 | ts_ms | DO NOT USE | 1775736600873 | — | DNU |
 | 10 | lsn | DO NOT USE | 0 | — | DNU |
 | 11 | _event_time | DO NOT USE | 2026-04-09 06:40:00 | — | DNU |
-| 12 | created_ts | DO NOT USE | 2026-03-20 11:51:14.257 | — | DNU |
+| 12 | created_ts | <missing in Glossary> | 2026-03-20 11:51:14.257 | — | DNU |
 | 13 | dpyear | DO NOT USE(Use for Partition) | 2026 | — | DNU |
 | 14 | dpmonth | DO NOT USE(Use for Partition) | 3 | — | DNU |
 | 15 | dpday | DO NOT USE(Use for Partition) | 13 | — | DNU |
@@ -1039,7 +1039,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 2 | demand_time | Exact timestamp when the demand was created. |  | — | USE |
 | 3 | app_version | App version at the time of the event. |  | — | USE |
 | 4 | app_platform | Type of platform used to create a demand.<br>[Same data as 'platform' in fact_consigner_demands_lead_source — standardize naming] |  | — | USE |
-| 5 | price_browsing_id | 32-char hex UUID of the pricing-browse request. 2,943,311 distinct — the join key to downstream pricing/conversion. |  |  | USE |
+| 5 | price_browsing_id | One price browsing session |  |  | USE |
 | 6 | variant_ids | Variant details of the A/B experiment if live at demand level. It contains experiment ids in list format. These ids are joined at exp_id in mp_analytics_core.dim_pricing_experiments. |  | — | USE |
 | 7 | confirm_demand_flag | Indicates if a Required Details was given by consigner <br>(1 = Yes, 0 = No) |  | — | USE |
 | 8 | confirm_demand_time | Datetime when details were completed by consigner |  | — | USE |
@@ -1422,7 +1422,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 20 | ts_ms | DO NOT USE | 1793916755462 | — | DNU |
 | 21 | lsn | DO NOT USE | 169315083519912 | — | DNU |
 | 22 | _event_time | DO NOT USE | 46331.925405092596 | — | DNU |
-| 23 | created_ts | DO NOT USE | 46331.92193287037 | — | USE |
+| 23 | created_ts | <missing in Glossary> | 46331.92193287037 | — | USE |
 | 24 | dpyear | DO NOT USE(Use for Partition) | 2026 | — | DNU |
 | 25 | dpmonth | DO NOT USE(Use for Partition) | 11 | — | DNU |
 | 26 | response_status | Final call outcome: completed (43%), busy (36%), no-answer (14%), failed, call-disconnected, in-progress states; NULL/blank ~6%. Use this for connect rate. | completed | — | USE |
