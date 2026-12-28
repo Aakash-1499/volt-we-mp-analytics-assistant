@@ -1559,7 +1559,7 @@ Columns
 | 5 | receiver_role | Who received the call: consigner (CX), fleet owner (FO) or WheelsEye staff (WE). | WE | — | USE |
 | 6 | call_at | When the call started. | 46345.072222222225 | UTC - add 5:30 for IST: col + INTERVAL '330 minutes' | USE |
 | 7 | call_duration_sec | Length of call in secs | 39.08 | — | USE |
-| 8 | transcript_text | The full call conversation as text, turn by turn. Phone numbers are hidden. | speaker_0: Hello. \| speaker_1: हां जी, नमस्कार sir. \| ... | — | USE |
+| 8 | transcript_text | The full call conversation as text, turn by turn. | speaker_0: Hello. \| speaker_1: हां जी, नमस्कार sir. \| ... | — | USE |
 | 9 | transcript_length | Number of characters in the call text. | 816 | — | USE |
 | 10 | table_refreshed_on | Date the table was last refreshed. |  |  | DNU |
 
@@ -1587,15 +1587,14 @@ Columns
 | 8 | chat_last_message_at | When the last message in the chat was sent. | 46344.57638888889 |  | USE |
 | 9 | issue_selected | The help menu option the user picked in the chat. | DELAY_POD |  | USE |
 | 10 | has_free_text | Yes if the user typed their own words in the chat, not just tapped options. | 1 |  | USE |
-| 11 | chat_free_text | <missing in Glossary> | party is saying, no receiving required |  | USE |
-| 12 | chat_outcome | How the chat ended: ticket raised, ended by the bot, abandoned, or still going. | TICKET_RAISED |  | USE |
-| 13 | ticket_code | Unique code for the support ticket | T2245017 |  | USE |
-| 14 | had_call | Yes if the user called support within 60 minutes after the chat. | 1 |  | USE |
-| 15 | followup_call_log_id | The call the user made to support after the chat, if any. | SPARKTG-6b2a5152aded20ee3ea56f8f |  | USE |
-| 16 | chat_rating | The user's rating of the chat: satisfied or not satisfied. | NOT_SATISFIED |  | USE |
-| 17 | chat_rating_reasons | Reasons the user picked with their chat rating, such as delay in resolution or no updates. | DELAY_IN_RESOLUTION, NO_UPDATES |  | USE |
-| 18 | chat_rating_comment | Words the user typed with their chat rating. | no one called me back |  | USE |
-| 19 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
+| 11 | chat_outcome | How the chat ended: ticket raised, ended by the bot, abandoned, or still going. | TICKET_RAISED |  | USE |
+| 12 | ticket_code | Unique code for the support ticket | T2245017 |  | USE |
+| 13 | had_call | Yes if the user called support within 60 minutes after the chat. | 1 |  | USE |
+| 14 | followup_call_log_id | The call the user made to support after the chat, if any. | SPARKTG-6b2a5152aded20ee3ea56f8f |  | USE |
+| 15 | chat_rating | The user's rating of the chat: satisfied or not satisfied. | NOT_SATISFIED |  | USE |
+| 16 | chat_rating_reasons | Reasons the user picked with their chat rating, such as delay in resolution or no updates. | DELAY_IN_RESOLUTION, NO_UPDATES |  | USE |
+| 17 | chat_rating_comment | Words the user typed with their chat rating. | no one called me back |  | USE |
+| 18 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
 
 ## 37_fact_chat_details
 
@@ -1639,27 +1638,25 @@ Columns
 | 2 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE8037987 |  | USE |
 | 3 | user_role | Consigner (CX) or fleet owner (FO). | FO |  | USE |
 | 4 | business_type | FTL/PTL | FTL |  | USE |
-| 5 | consigner_type | Classification of the consigner at time of demand (New / Repeat). | SME |  | USE |
-| 6 | consignment_code | Unique code assigned to the consignment. | CN1234567 |  | USE |
-| 7 | ticket_raised_by | Who raised the ticket: the user themselves (SELF) or an agent on their behalf (AGENT). | SELF |  | USE |
-| 8 | chat_session_id | Unique ID of a help chat session. | de702711-3800-4184-81e8-ba35650ce54b |  | USE |
-| 9 | source_call_log_id | <missing in Glossary> | MCUBE-e675caed-f217-11f1-97d1-06c00c075c11 |  | USE |
-| 10 | ticket_created_at | When the ticket was raised. | 46344.57638888889 |  | USE |
-| 11 | ticket_subject | Broad group of the ticket's issue. | MP_UNLOADING |  | USE |
-| 12 | ticket_sub_issue | The specific issue on the ticket. | Delay in POD |  | USE |
-| 13 | is_right_category | Consigner tickets: Yes if the agent agreed the category the user picked was right. | Yes |  | USE |
-| 14 | ticket_description | The ticket's issue in words: what the user typed, or the agent's summary if an agent raised it. Phone numbers are hidden. | party is saying, no receiving required |  | USE |
-| 15 | has_user_text | Yes if the ticket description is the user's own words, not blank, form fields or standard text. | 1 |  | USE |
-| 16 | ticket_status | Current state of the ticket, such as open or resolved. | RESOLVED |  | USE |
-| 17 | assigned_to_user_code | Code of the agent the ticket is assigned to. | WE1234567 |  | USE |
-| 18 | resolved_by_user_code | Code of the agent who resolved the ticket. | WE1234567 |  | USE |
-| 19 | ticket_resolved_at | When the ticket was resolved. | 46345.583333333336 |  | USE |
-| 20 | ticket_resolution_minutes | Minutes from the ticket being raised to it being resolved. | 540 |  | USE |
-| 21 | ticket_last_comment | The latest note an agent added on the ticket. | advance done |  | USE |
-| 22 | ticket_second_last_comment | The note an agent added before the latest one on the ticket. | infrm payment team |  | USE |
-| 23 | ticket_feedback | Feedback provided by consigner on ticket resolution. | SATISFIED |  | USE |
-| 24 | ticket_feedback_reason | Reason for the rating. | Issue resolved |  | USE |
-| 25 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
+| 5 | consignment_code | Unique code assigned to the consignment. | CN1234567 |  | USE |
+| 6 | ticket_raised_by | Who raised the ticket: the user themselves (SELF) or an agent on their behalf (AGENT). | SELF |  | USE |
+| 7 | chat_session_id | Unique ID of a help chat session. | de702711-3800-4184-81e8-ba35650ce54b |  | USE |
+| 8 | ticket_created_at | When the ticket was raised. | 46344.57638888889 |  | USE |
+| 9 | ticket_subject | Broad group of the ticket's issue. | MP_UNLOADING |  | USE |
+| 10 | ticket_sub_issue | The specific issue on the ticket. | Delay in POD |  | USE |
+| 11 | is_right_category | Consigner tickets: Yes if the agent agreed the category the user picked was right. | Yes |  | USE |
+| 12 | ticket_description | The ticket's issue in words: what the user typed, or the agent's summary if an agent raised it. | party is saying, no receiving required |  | USE |
+| 13 | has_user_text | Yes if the ticket description is the user's own words, not blank, form fields or standard text. | 1 |  | USE |
+| 14 | ticket_status | Current state of the ticket, such as open or resolved. | RESOLVED |  | USE |
+| 15 | assigned_to_user_code | Code of the agent the ticket is assigned to. | WE1234567 |  | USE |
+| 16 | resolved_by_user_code | Code of the agent who resolved the ticket. | WE1234567 |  | USE |
+| 17 | ticket_resolved_at | When the ticket was resolved. | 46345.583333333336 |  | USE |
+| 18 | ticket_resolution_minutes | Minutes from the ticket being raised to it being resolved. | 540 |  | USE |
+| 19 | ticket_last_comment | The latest note an agent added on the ticket. | advance done |  | USE |
+| 20 | ticket_second_last_comment | The note an agent added before the latest one on the ticket. | infrm payment team |  | USE |
+| 21 | ticket_feedback | Feedback provided by consigner on ticket resolution. | SATISFIED |  | USE |
+| 22 | ticket_feedback_reason | Reason for the rating. | Issue resolved |  | USE |
+| 23 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
 
 ## 39_fact_user_feedback
 
@@ -1713,7 +1710,7 @@ Columns
 | 6 | question_selection_type | How the user answers the question: a score, one option, several options or typed words. | single_select |  | USE |
 | 7 | answer_id | ID of the option or score the user chose. | NPS-Q1-A4 |  | USE |
 | 8 | answer_description | Answer options | DELAY_IN_RESOLUTION |  | USE |
-| 9 | answer_added_on | <missing in Glossary> | 46329 |  | USE |
+| 9 | questionnaire_added_on | Date the questionnaire was added | 46329 |  | USE |
 | 10 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
 
 ## 41_dim_taxonomy
