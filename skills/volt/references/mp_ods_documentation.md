@@ -1693,7 +1693,7 @@ Columns
 | 4 | question_id | Identifier for a survey/feedback/NPS question like NPS-Q2 |  |  | USE |
 | 5 | answer_id | Identifier for answer option  like NPS-Q1-A4 |  |  | USE |
 | 6 | question_description | Survey question description like Reasons for the score |  |  | USE |
-| 7 | answer_description | Text of the answer like cancel reasons, score or rating provided by user. e.g. DELAY_IN_RESOLUTION, YES, 4 |  |  | USE |
+| 7 | answer_description | Answer options |  |  | USE |
 | 8 | selection_type | Type of survey questionnaire : single_select/ multi_select/free_text/rating |  |  | USE |
 | 9 | added_on | date when questionnare was added |  |  | USE |
 
