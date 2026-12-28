@@ -450,7 +450,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 14 | right_subject | Correct/validated subject of the ticket issue (post-ops review). | LOADING DELAY | — | USE |
 | 15 | sub_issue | Sub-category of the ticket issue | DELAY_AT_LOADING | — | USE |
 | 16 | status | it shows the status of ticket (like - ACTIVE,HOLD,RESOLVED) | Resolved | — | USE |
-| 17 | ticket_feedback | Feedback provided by consigner on ticket resolution. Also in ss_1_consignerservice_stats_table_pms. | SATISFIED | — | USE |
+| 17 | ticket_feedback | Feedback provided by consigner on ticket resolution. | SATISFIED | — | USE |
 | 18 | tat | Turnaround time for ticket resolution (hours/days). | 2.5 | — | USE |
 | 19 | duration | Total duration of ticket lifecycle from creation to resolution (seconds). | 9000 | — | USE |
 | 20 | resolve_dif | Difference between target SLA and actual resolution time (positive = breached). | -0.5 | — | USE |
@@ -458,7 +458,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 22 | demand_id | Unique identifier of a demand created by a consigner. | 4605454 | — | USE |
 | 23 | resolve_time | Timestamp when the ticket was resolved. Also in ss_1_mp_system_tickets. | 2025-11-19 12:30:00 | — | USE |
 | 24 | workflow | MP_CONSIGNER_TICKET (114,125), PTL_CONSIGNER_USER_TICKET (7,167), PTL_CONSIGNER_TICKET (276). | MP_CONSIGNER_TICKET | — | USE |
-| 25 | business_type | FTL (114,125) vs PTL (7,443); perfectly aligned with workflow. | FTL | — | USE |
+| 25 | business_type | FTL/PTL | FTL | — | USE |
 
 ## 12_fact_ptl_bookings
 
@@ -819,8 +819,8 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 25 | rank_tkt | Dedupe rank. Filter rank_tkt = 1 to guarantee one row per ticket. | 1 | — | DNU |
 | 26 | cmnt_diff | First-response time in minutes (a_created → cmnt_first). Mean ~401. | 7 | — | USE |
 | 27 | cmnt_res_diff | Gap from first comment to resolution — unreliable: inconsistent units and negative values. Derive from timestamps instead. | 21 | — | USE |
-| 28 | ticket_feedback | Feedback provided by consigner on ticket resolution. Also in ss_1_consignerservice_stats_table_pms. | SATISFIED | — | USE |
-| 29 | ticket_feedback_reason | Reason for the rating. Can be comma-separated multi-value — split before grouping. | NO_UPDATES | — | USE |
+| 28 | ticket_feedback | Feedback provided by consigner on ticket resolution. | SATISFIED | — | USE |
+| 29 | ticket_feedback_reason | Reason for the rating. | NO_UPDATES | — | USE |
 | 30 | resolved_by | Agent who actually resolved. Use this, not assigned_to, for productivity metrics. | mohd.arsh@wheelseye.com | — | USE |
 | 31 | ticket_id | <missing in Glossary> | 1676122 | — | USE |
 
@@ -1587,7 +1587,7 @@ Columns
 | 8 | chat_last_message_at | When the last message in the chat was sent. | 46344.57638888889 |  | USE |
 | 9 | issue_selected | The help menu option the user picked in the chat. | DELAY_POD |  | USE |
 | 10 | has_free_text | Yes if the user typed their own words in the chat, not just tapped options. | 1 |  | USE |
-| 11 | chat_free_text | Everything the user typed in the chat, in order. Empty if they only tapped options. | party is saying, no receiving required |  | USE |
+| 11 | chat_free_text | <missing in Glossary> | party is saying, no receiving required |  | USE |
 | 12 | chat_outcome | How the chat ended: ticket raised, ended by the bot, abandoned, or still going. | TICKET_RAISED |  | USE |
 | 13 | ticket_code | Unique code for the support ticket | T2245017 |  | USE |
 | 14 | had_call | Yes if the user called support within 60 minutes after the chat. | 1 |  | USE |
@@ -1617,7 +1617,7 @@ Columns
 | 4 | message_sent_at | When the chat message was sent. | 46344.575694444444 |  | USE |
 | 5 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE8037987 |  | USE |
 | 6 | message_sender_type | Who sent the chat message: the user, the bot or an agent. | USER |  | USE |
-| 7 | message_text | What the chat message said: a tapped option, typed words or the bot's reply. Phone numbers are hidden. | Delay in POD |  | USE |
+| 7 | message_text | What the chat message said: a tapped option, typed words or the bot's reply. | Delay in POD |  | USE |
 | 8 | is_free_text | Yes if the chat message is words the user typed, not a tapped option. | 1 |  | USE |
 | 9 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
 
@@ -1638,15 +1638,15 @@ Columns
 | 1 | ticket_code | Unique code for the support ticket | T2245017 |  | USE |
 | 2 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE8037987 |  | USE |
 | 3 | user_role | Consigner (CX) or fleet owner (FO). | FO |  | USE |
-| 4 | business_type | FTL (114,125) vs PTL (7,443); perfectly aligned with workflow. | FTL |  | USE |
+| 4 | business_type | FTL/PTL | FTL |  | USE |
 | 5 | consigner_type | Classification of the consigner at time of demand (New / Repeat). | SME |  | USE |
 | 6 | consignment_code | Unique code assigned to the consignment. | CN1234567 |  | USE |
 | 7 | ticket_raised_by | Who raised the ticket: the user themselves (SELF) or an agent on their behalf (AGENT). | SELF |  | USE |
 | 8 | chat_session_id | Unique ID of a help chat session. | de702711-3800-4184-81e8-ba35650ce54b |  | USE |
-| 9 | source_call_log_id | For tickets raised by an agent: the call with the user in the 60 minutes before, if any. | MCUBE-e675caed-f217-11f1-97d1-06c00c075c11 |  | USE |
+| 9 | source_call_log_id | <missing in Glossary> | MCUBE-e675caed-f217-11f1-97d1-06c00c075c11 |  | USE |
 | 10 | ticket_created_at | When the ticket was raised. | 46344.57638888889 |  | USE |
-| 11 | ticket_subject | Broad group of the ticket's issue. Consigners: issue type. Fleet owners: trip stage. | MP_UNLOADING |  | USE |
-| 12 | ticket_sub_issue | The specific issue on the ticket. For consigners, the agent's corrected issue where they fixed it. | Delay in POD |  | USE |
+| 11 | ticket_subject | Broad group of the ticket's issue. | MP_UNLOADING |  | USE |
+| 12 | ticket_sub_issue | The specific issue on the ticket. | Delay in POD |  | USE |
 | 13 | is_right_category | Consigner tickets: Yes if the agent agreed the category the user picked was right. | Yes |  | USE |
 | 14 | ticket_description | The ticket's issue in words: what the user typed, or the agent's summary if an agent raised it. Phone numbers are hidden. | party is saying, no receiving required |  | USE |
 | 15 | has_user_text | Yes if the ticket description is the user's own words, not blank, form fields or standard text. | 1 |  | USE |
@@ -1657,8 +1657,8 @@ Columns
 | 20 | ticket_resolution_minutes | Minutes from the ticket being raised to it being resolved. | 540 |  | USE |
 | 21 | ticket_last_comment | The latest note an agent added on the ticket. | advance done |  | USE |
 | 22 | ticket_second_last_comment | The note an agent added before the latest one on the ticket. | infrm payment team |  | USE |
-| 23 | ticket_feedback | Feedback provided by consigner on ticket resolution. Also in ss_1_consignerservice_stats_table_pms. | SATISFIED |  | USE |
-| 24 | ticket_feedback_reason | Reason for the rating. Can be comma-separated multi-value — split before grouping. | Issue resolved |  | USE |
+| 23 | ticket_feedback | Feedback provided by consigner on ticket resolution. | SATISFIED |  | USE |
+| 24 | ticket_feedback_reason | Reason for the rating. | Issue resolved |  | USE |
 | 25 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
 
 ## 39_fact_user_feedback
@@ -1679,7 +1679,7 @@ Columns
 | 2 | survey_subtype | The specific survey, such as trip rating or chat CSAT. | Trip_rating |  | USE |
 | 3 | questionnaire_version | Version of the questionnaire. | v1 |  | USE |
 | 4 | question_id | ID of the survey question. | NPS-Q1 |  | USE |
-| 5 | answer_id | ID of the option or score the user chose. Empty when the question was shown but not answered. | NPS-Q1-A4 |  | USE |
+| 5 | answer_id | ID of the option or score the user chose. | NPS-Q1-A4 |  | USE |
 | 6 | survey_free_text | Words the user typed as their survey answer, if any. | no one called me back |  | USE |
 | 7 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE8037987 |  | USE |
 | 8 | user_role | Consigner (CX) or fleet owner (FO). | FO |  | USE |
@@ -1688,7 +1688,7 @@ Columns
 | 11 | consignment_code | Unique code assigned to the consignment. | CN1234567 |  | USE |
 | 12 | ticket_code | Unique code for the support ticket | T2245017 |  | USE |
 | 13 | chat_session_id | Unique ID of a help chat session. | de702711-3800-4184-81e8-ba35650ce54b |  | USE |
-| 14 | cancel_induced_party | For cancellations: who caused the cancellation, when recorded. | CONSIGNER |  | USE |
+| 14 | cancel_induced_party | For cancellations: who caused the cancellation. | CONSIGNER |  | USE |
 | 15 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
 
 ## 40_dim_survey
@@ -1711,9 +1711,9 @@ Columns
 | 4 | question_id | ID of the survey question. | NPS-Q1 |  | USE |
 | 5 | question_description | The survey question as asked. | Rate your trip (1-5) |  | USE |
 | 6 | question_selection_type | How the user answers the question: a score, one option, several options or typed words. | single_select |  | USE |
-| 7 | answer_id | ID of the option or score the user chose. Empty when the question was shown but not answered. | NPS-Q1-A4 |  | USE |
+| 7 | answer_id | ID of the option or score the user chose. | NPS-Q1-A4 |  | USE |
 | 8 | answer_description | Answer options | DELAY_IN_RESOLUTION |  | USE |
-| 9 | answer_added_on | Date the answer option was first seen. | 46329 |  | USE |
+| 9 | answer_added_on | <missing in Glossary> | 46329 |  | USE |
 | 10 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
 
 ## 41_dim_taxonomy
@@ -1737,8 +1737,8 @@ Columns
 | 5 | l1_issue | The broad issue, such as payment delayed. | fo_payment_delayed |  | USE |
 | 6 | l2_issue | The specific issue, such as advance not received. | advance_not_received |  | USE |
 | 7 | l3_issue | Extra details about the issue, such as the reason for a delay. | {"detail":"truck waiting 48 hours for unloading"} |  | USE |
-| 8 | issue_valid_from | Date the issue was added to the issue list. | 46360 |  | USE |
-| 9 | issue_valid_to | Date the issue was retired from the issue list. Empty if still in use. |  |  | USE |
+| 8 | issue_valid_from | Date the issue was added to the issue list. Optional. | 46360 |  | USE |
+| 9 | issue_valid_to | Date the issue was retired from the issue list. Empty if still in use. Optional. |  |  | USE |
 | 10 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
 
 ## 42_fact_interaction_topics
@@ -1749,13 +1749,13 @@ mp_analytics_core.fact_interaction_topics
 
 **Grain:** interaction_id + l1_issue
 
-**Short description:** Issue labels (known and unknown) against each qualitative data point (calls/chats/surveys) derived by DE
+**Short description:** Issue labels (known and unknown) against each qualitative data point (calls/surveys) derived by DE
 
 Columns
 
 **#:** 1
 
-| 2 | interaction_id | ID of the conversation the issue was found in (a call today; chats and tickets later). | SPARKTG-6b192e0eacdc7f834f09cfc3 | col_5 | USE |
+| 2 | interaction_id | ID of the conversation the issue was found in. | SPARKTG-6b192e0eacdc7f834f09cfc3 | col_5 | USE |
 | --- | --- | --- | --- | --- | --- |
 | 3 | topic_id | ID of the issue in the issue list. | K41 |  | USE |
 | 4 | issue_category | Known if the issue is in the known issue list, Unknown if not. | Known |  | USE |
