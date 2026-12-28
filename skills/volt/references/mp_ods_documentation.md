@@ -1628,17 +1628,17 @@ Columns
 | 1 | ticket_code | Unique code for the support ticket | T2264299 | — | USE |
 | 2 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9068921 | — | USE |
 | 3 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
-| 14 | ticket_created_at | Ticket creation time. | 46346.56736111111 | UTC | USE |
-| 4 | ticket_raised_by | Ticket raised by SELF/AGENT | SELF | — | USE |
-| 5 | subject | Subject/title of the ticket |  | — | USE |
-| 6 | sub_issue | Sub-category of the ticket issue |  |  | USE |
-| 10 | description | Free-text complaint body, mostly Hinglish. | Unloading OTP nahi mil raha | Numbers masked | USE |
-| 7 | is_right_category | Yes/No for whether the category was right |  |  | USE |
-| 8 | last_comment | latest comment on a ticket |  |  | USE |
-| 9 | second_last_comment | second last comment on a ticket |  |  | USE |
-| 11 | ticket_status | Ticket status: ACTIVE, RESOLVED,CLOSED, HOLD, REOPEN | RESOLVED | — | USE |
-| 12 | assigned_to_user_code | Agent the ticket is assigned to. | WE8166664 | — | USE |
-| 13 | resolved_by_user_code | agent that resolved the ticket | WE9144303 | FO tickets | USE |
+| 4 | ticket_created_at | Ticket creation time. | 46346.56736111111 | UTC | USE |
+| 5 | ticket_raised_by | Ticket raised by SELF/AGENT | SELF | — | USE |
+| 6 | subject | Subject/title of the ticket |  | — | USE |
+| 7 | sub_issue | Sub-category of the ticket issue |  |  | USE |
+| 8 | description | Free-text complaint body, mostly Hinglish. | Unloading OTP nahi mil raha | Numbers masked | USE |
+| 10 | last_comment | latest comment on a ticket |  |  | USE |
+| 9 | is_right_category | Yes/No for whether the category was right |  |  | USE |
+| 11 | second_last_comment | second last comment on a ticket |  |  | USE |
+| 12 | ticket_status | Ticket status: ACTIVE, RESOLVED,CLOSED, HOLD, REOPEN | RESOLVED | — | USE |
+| 13 | assigned_to_user_code | Agent the ticket is assigned to. | WE8166664 | — | USE |
+| 14 | resolved_by_user_code | agent that resolved the ticket | WE9144303 | FO tickets | USE |
 | 15 | resolved_at | Resolution time. | 46346.62986111111 | UTC | USE |
 | 16 | consignment_code | Unique code assigned to the consignment. | WE35392-2838751 | — | USE |
 | 17 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 | — | DNU |
