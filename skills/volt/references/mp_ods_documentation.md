@@ -1523,15 +1523,15 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | call_log_id | Unique call id = dialer + '-' + the dialer's recording id | MCUBE-2be2f174-c210-11f1-9913-06c00c075c11 | — | USE |
-| 2 | caller_user_code | User code of the party who placed the call | WE2827925 | — | USE |
-| 3 | caller_role | Type of user who called: CX/FO/WE/OTHER/UNKNOWN | CX/FO/WE | — | USE |
-| 4 | receiver_user_code | User code of the party who received the call. | WE2827925 | — | USE |
-| 5 | receiver_role | Type of user who received the call: CX/FO/WE/OTHER/UNKNOWN | CX/FO/WE | — | USE |
-| 6 | direction | inbound / outbound from WheelsEye's point of view | inbound/outbound | — | USE |
-| 7 | call_at | Time of the call. |  | — | USE |
-| 8 | call_duration_sec | Call duration in seconds | 120 | Stored in UTC - add 5:30 for IST: col + INTERVAL '330 minutes' | USE |
-| 9 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46302 | UTC date - calls 00:00-05:30 IST fall on the previous day | DNU |
+| 1 | call_log_id | Unique call id = dialer + '-' + the dialer's recording id | MCUBE-2be2f174-c210-11f1-9913-06c00c075c11 |  | USE |
+| 3 | caller_role | Type of user who called: CX/FO/WE/OTHER/UNKNOWN | CX/FO/WE |  | USE |
+| 2 | caller_user_code | User code of the party who placed the call | WE2827925 |  | USE |
+| 5 | receiver_role | Type of user who received the call: CX/FO/WE/OTHER/UNKNOWN | CX/FO/WE |  | USE |
+| 4 | receiver_user_code | User code of the party who received the call. | WE2827925 |  | USE |
+| 6 | direction | inbound / outbound from WheelsEye's point of view | inbound/outbound |  | USE |
+| 7 | call_at | Time of the call. |  |  | USE |
+| 8 | call_duration_sec | Call duration in seconds | 120 |  | USE |
+| 9 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46302 |  | DNU |
 
 ## 29_fact_call_transcripts
 
@@ -1576,15 +1576,15 @@ Columns
 | 2 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE7832909 | — | USE |
 | 3 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
 | 4 | started_at | Chat Session start time. | 46346.10087962963 | UTC | USE |
-| 5 | last_message_at | Time of the last message | 46346.11383101852 | UTC | USE |
-| 6 | chat_outcome | Outcome of a chat session derived from status of FO chats, inferred for CX chat, TICKET_RAISED, BOT_ENDED, ABANDONED, IN_PROGRESS, HANDED_TO_AGENT, UNKNOWN (operator chats before ~Jun-2026 have no status). | TICKET_RAISED | UNKNOWN = before 2025 | USE |
-| 7 | ticket_code | Unique code for the support ticket | T2250156 | — | USE |
-| 8 | has_free_text |  |  |  | USE |
-| 9 | followup_call_log_id | First inbound call by the same user within 60 min after the chat | MCUBE-0a1b… | — | USE |
-| 10 | consignment_code | Unique code assigned to the consignment. | WE35392-2837691 | — | USE |
-| 11 | related_trip_consigner_user_code | consigner mapped to the trip in question | WE9562223 | Operator chats only | USE |
-| 12 | issue_selected | Issue the user picked in the chat menu | NO_RESPONSE_GTL | Moves to fact_interaction_topics | USE |
-| 13 | trip_stage | Trip stage the issue belongs to: MP_GTL, MP_LOADING, MP_TRANSIT, MP_UNLOADING | MP_GTL | — | USE |
+| 5 | issue_selected | Issue the user picked in the chat menu | NO_RESPONSE_GTL | Moves to fact_interaction_topics | USE |
+| 6 | trip_stage | Trip stage the issue belongs to: MP_GTL, MP_LOADING, MP_TRANSIT, MP_UNLOADING | MP_GTL | — | USE |
+| 7 | has_free_text |  |  |  | USE |
+| 8 | last_message_at | Time of the last message | 46346.11383101852 | UTC | USE |
+| 9 | chat_outcome | Outcome of a chat session derived from status of FO chats, inferred for CX chat, TICKET_RAISED, BOT_ENDED, ABANDONED, IN_PROGRESS, HANDED_TO_AGENT, UNKNOWN (operator chats before ~Jun-2026 have no status). | TICKET_RAISED | UNKNOWN = before 2025 | USE |
+| 10 | ticket_code | Unique code for the support ticket | T2250156 | — | USE |
+| 11 | followup_call_log_id | First inbound call by the same user within 60 min after the chat | MCUBE-0a1b… | — | USE |
+| 12 | consignment_code | Unique code assigned to the consignment. | WE35392-2837691 | — | USE |
+| 13 | related_trip_consigner_user_code | consigner mapped to the trip in question | WE9562223 | Operator chats only | USE |
 | 14 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 | — | DNU |
 
 ## 37_fact_chat_details
@@ -1603,7 +1603,7 @@ Columns
 | --- | --- | --- | --- | --- | --- |
 | 1 | chat_message_id | Unique message id per chat | 6affd413b673ff32e816f668 | — | USE |
 | 2 | chat_session_id | Unique identifier for a chat session | CX_CHATBOT-6dd418698186 | — | USE |
-| 3 | message_order | Position of the message in the session (1 = first). Use to read a conversation in order - bot messages often share a timestamp. | 3 | — | USE |
+| 3 | message_order | Position of the message in the chat session (1 = first). Use to read a conversation in order | 3 | — | USE |
 | 4 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9556589 | — | USE |
 | 5 | sender_type | USER (customer) or BOT (bot / system message). | USER | — | USE |
 | 6 | message_text | Message description | Vehicle has stopped / running late | — | USE |
