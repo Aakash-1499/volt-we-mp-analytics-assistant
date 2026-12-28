@@ -1523,15 +1523,22 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | call_log_id | Unique ID of a call: the calling system's name followed by its own call ID. | MCUBE-2be2f174-c210-11f1-9913-06c00c075c11 |  | USE |
-| 3 | caller_role | Who made the call: consigner (CX), fleet owner (FO) or WheelsEye staff (WE). | CX/FO/WE |  | USE |
+| 1 | call_log_id | Unique ID of a call: the calling system's name followed by its own call ID. | MCUBE-2be2f174-c210-11f1-97d1-06c00c075c11 |  | USE |
 | 2 | caller_user_code | Code of the person who made the call. | WE2827925 |  | USE |
-| 5 | receiver_role | Who received the call: consigner (CX), fleet owner (FO) or WheelsEye staff (WE). | CX/FO/WE |  | USE |
+| 3 | caller_role | Who made the call: consigner (CX), fleet owner (FO) or WheelsEye staff (WE). | CX |  | USE |
 | 4 | receiver_user_code | Code of the person who received the call. | WE2827925 |  | USE |
-| 6 | direction | <missing in Glossary> | inbound/outbound |  | USE |
+| 5 | receiver_role | Who received the call: consigner (CX), fleet owner (FO) or WheelsEye staff (WE). | WE |  | USE |
+| 6 | call_direction | Whether the call was inbound or outbound from Wheelseye point of view | inbound |  | USE |
 | 7 | call_at | When the call started. |  |  | USE |
-| 8 | call_duration_sec | How long the call lasted, in seconds. | 120 |  | USE |
-| 9 | table_refreshed_on | Date the table was last refreshed. | 46302 |  | DNU |
+| 8 | is_call_answered | Yes if the call was picked up. | 1 |  | USE |
+| 9 | call_duration_sec | How long the call lasted, in seconds. | 120 |  | USE |
+| 10 | call_has_recording | Yes if the call was recorded. | 1 |  | USE |
+| 11 | demand_id | Unique identifier of a demand created by a consigner. | 5446606 |  | USE |
+| 12 | consignment_code | Unique code assigned to the consignment. | CN1234567 |  | USE |
+| 13 | chat_session_id | ID of a help chat. On a call or a ticket it points to the related chat: the chat the user had just before the call, or the chat the ticket was raised from. | de702711-3800-4184-81e8-ba35650ce54b |  | USE |
+| 14 | ticket_code | Unique code for the support ticket | T2245017 |  | USE |
+| 15 | is_repeat_call | Yes if the same user had another call in the 24 hours before this one. | 0 |  | USE |
+| 16 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
 
 ## 29_fact_call_transcripts
 
