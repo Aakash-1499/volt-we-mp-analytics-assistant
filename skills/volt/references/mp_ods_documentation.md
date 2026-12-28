@@ -1635,31 +1635,31 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | ticket_code | Unique code for the support ticket | T2245017 | — | USE |
-| 2 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE8037987 | — | USE |
-| 3 | user_role | Consigner (CX) or fleet owner (FO). | FO | — | USE |
-| 4 | business_type | FTL (114,125) vs PTL (7,443); perfectly aligned with workflow. | FTL | UTC | USE |
-| 5 | consigner_type | Classification of the consigner at time of demand (New / Repeat). | SME | — | USE |
-| 6 | consignment_code | Unique code assigned to the consignment. | CN1234567 | — | USE |
+| 1 | ticket_code | Unique code for the support ticket | T2245017 |  | USE |
+| 2 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE8037987 |  | USE |
+| 3 | user_role | Consigner (CX) or fleet owner (FO). | FO |  | USE |
+| 4 | business_type | FTL (114,125) vs PTL (7,443); perfectly aligned with workflow. | FTL |  | USE |
+| 5 | consigner_type | Classification of the consigner at time of demand (New / Repeat). | SME |  | USE |
+| 6 | consignment_code | Unique code assigned to the consignment. | CN1234567 |  | USE |
 | 7 | ticket_raised_by | Who raised the ticket: the user themselves (SELF) or an agent on their behalf (AGENT). | SELF |  | USE |
-| 8 | chat_session_id | Unique ID of a help chat session. | de702711-3800-4184-81e8-ba35650ce54b | Numbers masked | USE |
+| 8 | chat_session_id | Unique ID of a help chat session. | de702711-3800-4184-81e8-ba35650ce54b |  | USE |
 | 9 | source_call_log_id | For tickets raised by an agent: the call with the user in the 60 minutes before, if any. | MCUBE-e675caed-f217-11f1-97d1-06c00c075c11 |  | USE |
 | 10 | ticket_created_at | When the ticket was raised. | 46344.57638888889 |  | USE |
 | 11 | ticket_subject | Broad group of the ticket's issue. Consigners: issue type. Fleet owners: trip stage. | MP_UNLOADING |  | USE |
-| 12 | ticket_sub_issue | The specific issue on the ticket. For consigners, the agent's corrected issue where they fixed it. | Delay in POD | — | USE |
-| 13 | is_right_category | Consigner tickets: Yes if the agent agreed the category the user picked was right. | Yes | — | USE |
-| 14 | ticket_description | The ticket's issue in words: what the user typed, or the agent's summary if an agent raised it. Phone numbers are hidden. | party is saying, no receiving required | FO tickets | USE |
-| 15 | has_user_text | Yes if the ticket description is the user's own words, not blank, form fields or standard text. | 1 | UTC | USE |
-| 16 | ticket_status | Current state of the ticket, such as open or resolved. | RESOLVED | — | USE |
-| 17 | assigned_to_user_code | Code of the agent the ticket is assigned to. | WE1234567 | — | USE |
-| 18 | resolved_by_user_code | Code of the agent who resolved the ticket. | WE1234567 | — | USE |
-| 19 | ticket_resolved_at | When the ticket was resolved. | 46345.583333333336 | — | USE |
-| 20 | ticket_resolution_minutes | Minutes from the ticket being raised to it being resolved. | 540 | — | USE |
-| 21 | ticket_last_comment | The latest note an agent added on the ticket. | advance done | — | USE |
-| 22 | ticket_second_last_comment | The note an agent added before the latest one on the ticket. | infrm payment team | — | USE |
-| 23 | ticket_feedback | Feedback provided by consigner on ticket resolution. Also in ss_1_consignerservice_stats_table_pms. | SATISFIED | — | USE |
-| 24 | ticket_feedback_reason | Reason for the rating. Can be comma-separated multi-value — split before grouping. | Issue resolved | — | USE |
-| 25 | table_refreshed_on | Date the table was last refreshed. | 46383 | — | DNU |
+| 12 | ticket_sub_issue | The specific issue on the ticket. For consigners, the agent's corrected issue where they fixed it. | Delay in POD |  | USE |
+| 13 | is_right_category | Consigner tickets: Yes if the agent agreed the category the user picked was right. | Yes |  | USE |
+| 14 | ticket_description | The ticket's issue in words: what the user typed, or the agent's summary if an agent raised it. Phone numbers are hidden. | party is saying, no receiving required |  | USE |
+| 15 | has_user_text | Yes if the ticket description is the user's own words, not blank, form fields or standard text. | 1 |  | USE |
+| 16 | ticket_status | Current state of the ticket, such as open or resolved. | RESOLVED |  | USE |
+| 17 | assigned_to_user_code | Code of the agent the ticket is assigned to. | WE1234567 |  | USE |
+| 18 | resolved_by_user_code | Code of the agent who resolved the ticket. | WE1234567 |  | USE |
+| 19 | ticket_resolved_at | When the ticket was resolved. | 46345.583333333336 |  | USE |
+| 20 | ticket_resolution_minutes | Minutes from the ticket being raised to it being resolved. | 540 |  | USE |
+| 21 | ticket_last_comment | The latest note an agent added on the ticket. | advance done |  | USE |
+| 22 | ticket_second_last_comment | The note an agent added before the latest one on the ticket. | infrm payment team |  | USE |
+| 23 | ticket_feedback | Feedback provided by consigner on ticket resolution. Also in ss_1_consignerservice_stats_table_pms. | SATISFIED |  | USE |
+| 24 | ticket_feedback_reason | Reason for the rating. Can be comma-separated multi-value — split before grouping. | Issue resolved |  | USE |
+| 25 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
 
 ## 39_fact_user_feedback
 
@@ -1675,21 +1675,21 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | survey_type | Family of survey: NPS, rating, CSAT, exit reasons or app review. |  |  | USE |
-| 2 | survey_subtype | The specific survey, such as trip rating or chat CSAT. |  |  | USE |
-| 3 | questionnaire_version | Version of the questionnaire. |  |  | USE |
-| 4 | asked_at | <missing in Glossary> | 46346.07460648148 | UTC | USE |
-| 5 | question_id | ID of the survey question. | NPS_REASON | — | USE |
-| 6 | answer_id | ID of the option or score the user chose. Empty when the question was shown but not answered. | 2662148750c3af4b | — | USE |
-| 7 | free_text | free text entered by user in survey responses like any comment, remark, reviews. Blank for picked options and scores | सही भाड़ा नहीं मिलता है |  | USE |
-| 8 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE1491473 | — | USE |
-| 9 | user_role | Consigner (CX) or fleet owner (FO). | FO | — | USE |
-| 10 | demand_id | Unique identifier of a demand created by a consigner. | 5303844 | DR cancel | USE |
-| 11 | consignment_code | Unique code assigned to the consignment. | WE35392-1 | Trip, pickup, cancel | USE |
-| 12 | ticket_code | Unique code for the support ticket | T2251213 | Ticket CSAT | USE |
-| 13 | chat_session_id | Unique ID of a help chat session. | e30f9dbf-5335-… | Chat CSAT | USE |
-| 14 | induced_party | Party whose action caused a placement cancellation: Consigner, Operator, etc. |  |  | USE |
-| 15 | table_refreshed_on | Date the table was last refreshed. | 46351 | — | DNU |
+| 1 | survey_type | Family of survey: NPS, rating, CSAT, exit reasons or app review. | Rating |  | USE |
+| 2 | survey_subtype | The specific survey, such as trip rating or chat CSAT. | Trip_rating |  | USE |
+| 3 | questionnaire_version | Version of the questionnaire. | v1 |  | USE |
+| 4 | question_id | ID of the survey question. | NPS-Q1 |  | USE |
+| 5 | answer_id | ID of the option or score the user chose. Empty when the question was shown but not answered. | NPS-Q1-A4 |  | USE |
+| 6 | survey_free_text | Words the user typed as their survey answer, if any. | no one called me back |  | USE |
+| 7 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE8037987 |  | USE |
+| 8 | user_role | Consigner (CX) or fleet owner (FO). | FO |  | USE |
+| 9 | survey_asked_at | When the survey question was answered or shown. | 46357.427083333336 |  | USE |
+| 10 | demand_id | Unique identifier of a demand created by a consigner. | 5446606 |  | USE |
+| 11 | consignment_code | Unique code assigned to the consignment. | CN1234567 |  | USE |
+| 12 | ticket_code | Unique code for the support ticket | T2245017 |  | USE |
+| 13 | chat_session_id | Unique ID of a help chat session. | de702711-3800-4184-81e8-ba35650ce54b |  | USE |
+| 14 | cancel_induced_party | For cancellations: who caused the cancellation, when recorded. | CONSIGNER |  | USE |
+| 15 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
 
 ## 40_dim_survey
 
@@ -1705,15 +1705,16 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | survey_type | Family of survey: NPS, rating, CSAT, exit reasons or app review. |  | — | USE |
-| 2 | survey_subtype | The specific survey, such as trip rating or chat CSAT. |  |  | USE |
-| 3 | questionnaire_version | Version of the questionnaire. |  |  | USE |
-| 4 | question_id | ID of the survey question. |  |  | USE |
-| 5 | question_description | The survey question as asked. |  |  | USE |
-| 6 | answer_id | ID of the option or score the user chose. Empty when the question was shown but not answered. |  |  | USE |
-| 7 | answer_description | Answer options |  |  | USE |
-| 8 | selection_type | <missing in Glossary> |  |  | USE |
-| 9 | added_on | date when questionnare was added |  |  | USE |
+| 1 | survey_type | Family of survey: NPS, rating, CSAT, exit reasons or app review. | Rating | — | USE |
+| 2 | survey_subtype | The specific survey, such as trip rating or chat CSAT. | Trip_rating |  | USE |
+| 3 | questionnaire_version | Version of the questionnaire. | v1 |  | USE |
+| 4 | question_id | ID of the survey question. | NPS-Q1 |  | USE |
+| 5 | question_description | The survey question as asked. | Rate your trip (1-5) |  | USE |
+| 6 | question_selection_type | How the user answers the question: a score, one option, several options or typed words. | single_select |  | USE |
+| 7 | answer_id | ID of the option or score the user chose. Empty when the question was shown but not answered. | NPS-Q1-A4 |  | USE |
+| 8 | answer_description | The answer option as shown to the user, or 'Typed answer' for questions answered in words. | DELAY_IN_RESOLUTION |  | USE |
+| 9 | answer_added_on | Date the answer option was first seen. | 46329 |  | USE |
+| 10 | table_refreshed_on | Date the table was last refreshed. | 46383 |  |  |
 
 ## 41_dim_taxonomy
 
