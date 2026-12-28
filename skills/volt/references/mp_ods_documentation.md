@@ -1712,9 +1712,9 @@ Columns
 | 5 | question_description | The survey question as asked. | Rate your trip (1-5) |  | USE |
 | 6 | question_selection_type | How the user answers the question: a score, one option, several options or typed words. | single_select |  | USE |
 | 7 | answer_id | ID of the option or score the user chose. Empty when the question was shown but not answered. | NPS-Q1-A4 |  | USE |
-| 8 | answer_description | The answer option as shown to the user, or 'Typed answer' for questions answered in words. | DELAY_IN_RESOLUTION |  | USE |
+| 8 | answer_description | Answer options | DELAY_IN_RESOLUTION |  | USE |
 | 9 | answer_added_on | Date the answer option was first seen. | 46329 |  | USE |
-| 10 | table_refreshed_on | Date the table was last refreshed. | 46383 |  |  |
+| 10 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
 
 ## 41_dim_taxonomy
 
@@ -1730,16 +1730,16 @@ Columns
 
 **#:** 1
 
-| 2 | topic_id | ID of the issue in the issue list. | K1,U1,K2 | col_5 | USE |
+| 2 | issue_category | Known if the issue is in the known issue list, Unknown if not. | Known | col_5 | USE |
 | --- | --- | --- | --- | --- | --- |
-| 3 | user_type | <missing in Glossary> |  |  | USE |
-| 4 | l1_issue | The broad issue, such as payment delayed. |  |  | USE |
-| 5 | l2_issue | The specific issue, such as advance not received. |  |  | USE |
-| 6 | l3_issue | Extra details about the issue, such as the reason for a delay. |  |  | DNU |
-| 7 | issue_category | Known if the issue is in the known issue list, Unknown if not. |  |  | USE |
-| 8 | valid_from | <missing in Glossary> |  |  | USE |
-| 9 | valid_to | <missing in Glossary> |  |  | USE |
-| 10 | table_refreshed_on | Date the table was last refreshed. |  |  | DNU |
+| 3 | pod | Product team that owns the issue. | Supply |  | USE |
+| 4 | issue_user_type | Whose issue it is: consigner (CX) or fleet owner (FO). | FO |  | USE |
+| 5 | l1_issue | The broad issue, such as payment delayed. | fo_payment_delayed |  | USE |
+| 6 | l2_issue | The specific issue, such as advance not received. | advance_not_received |  | USE |
+| 7 | l3_issue | Extra details about the issue, such as the reason for a delay. | {"detail":"truck waiting 48 hours for unloading"} |  | USE |
+| 8 | issue_valid_from | Date the issue was added to the issue list. | 46360 |  | USE |
+| 9 | issue_valid_to | Date the issue was retired from the issue list. Empty if still in use. |  |  | USE |
+| 10 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
 
 ## 42_fact_interaction_topics
 
@@ -1755,17 +1755,17 @@ Columns
 
 **#:** 1
 
-| 2 | interaction_id | ID of the conversation the issue was found in (a call today; chats and tickets later). | DR_CANCEL_REASON\|WE7996735\|2026-10-18 10:30:59 | col_5 | USE |
+| 2 | interaction_id | ID of the conversation the issue was found in (a call today; chats and tickets later). | SPARKTG-6b192e0eacdc7f834f09cfc3 | col_5 | USE |
 | --- | --- | --- | --- | --- | --- |
-| 3 | topic_id | ID of the issue in the issue list. | K1,K2 |  | USE |
-| 4 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9556589 |  | USE |
-| 5 | user_role | Consigner (CX) or fleet owner (FO). | CX |  | USE |
-| 6 | l1_issue | The broad issue, such as payment delayed. |  |  | USE |
-| 7 | l2_issue | The specific issue, such as advance not received. |  |  | USE |
-| 8 | l3_issue | Extra details about the issue, such as the reason for a delay. |  |  | USE |
-| 9 | issue_category | Known if the issue is in the known issue list, Unknown if not. |  |  | DNU |
-| 10 | captured_at | <missing in Glossary> | 46346.2091087963 |  | USE |
-| 11 | table_refreshed_on | Date the table was last refreshed. |  |  | DNU |
+| 3 | topic_id | ID of the issue in the issue list. | K41 |  | USE |
+| 4 | issue_category | Known if the issue is in the known issue list, Unknown if not. | Known |  | USE |
+| 5 | l1_issue | The broad issue, such as payment delayed. | fo_payment_delayed |  | USE |
+| 6 | l2_issue | The specific issue, such as advance not received. | advance_not_received |  | USE |
+| 7 | l3_issue | Extra details about the issue, such as the reason for a delay. | {"detail":"truck waiting 48 hours for unloading"} |  | USE |
+| 8 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE8037987 |  | USE |
+| 9 | user_role | Consigner (CX) or fleet owner (FO). | FO |  | USE |
+| 10 | interaction_at | When the conversation in which the issue was found took place. | 46365.31527777778 |  | USE |
+| 11 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
 
 ## 43_fact_fo_segment
 
