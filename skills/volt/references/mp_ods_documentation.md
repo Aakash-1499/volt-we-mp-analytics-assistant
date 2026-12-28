@@ -440,7 +440,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 4 | kam | Key Account Manager assigned to handle this ticket. | rahul.sharma@wheelseye.com | — | USE |
 | 5 | assigned_to | Agent or team to whom the ticket is assigned. | cx_ops_team | — | USE |
 | 6 | source | Channel through which the ticket was raised (e.g., App, Call, Email). Also in ss_1_mp_system_tickets. | App | — | USE |
-| 7 | subject | Subject/title of the ticket | PAYMENTS & CHARGES ISSUES | — | USE |
+| 7 | subject | <missing in Glossary> | PAYMENTS & CHARGES ISSUES | — | USE |
 | 8 | description | Free-text complaint body, mostly Hinglish. | "As per driver dusra vehicle jaayega but gaadi maalik number update nahi kar raha hai..." | — | USE |
 | 9 | context | Contextual metadata or notes associated with the ticket. | "Payment. Map" | — | USE |
 | 10 | created_by | User who created the ticket. | neeraj.kumar@wheelseye.com / WE4687764 | — | USE |
@@ -609,7 +609,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 18 | price_metadata | The prices the consigner was shown during price browsing | NULL | — | USE |
 | 19 | clicked_vehicle_ids | Which vehicle types they clicked during price browsing | 163049 | — | USE |
 | 20 | destination_place_id | <missing in Glossary> | ChIJEW8eQiq2DzkRFI0l9ymK0us | — | DNU |
-| 21 | ts_ms | DO NOT USE | 1787111993848 | — | DNU |
+| 21 | ts_ms | <missing in Glossary> | 1787111993848 | — | DNU |
 | 22 | lsn | DO NOT USE | 48610904308088 | — | DNU |
 | 23 | _event_time | DO NOT USE | 2026-08-18 22:29:53 | — | DNU |
 | 24 | created_ts | Timestamp when price browsing happened | 2026-07-23 08:12:59.643 | — | DNU |
@@ -641,13 +641,13 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | --- | --- | --- | --- | --- | --- |
 | 1 | id | Unique identifier of a demand (indent / freight request) created by a consigner.<br>Commonly refer as demand_id | 311681 | — | USE |
 | 2 | created | Epoch microseconds of source write. Basis of created_ts. | 1774027274257000 | — | USE |
-| 3 | updated | DO NOT USE | 1774088180961936 | — | DNU |
+| 3 | updated | <missing in Glossary> | 1774088180961936 | — | DNU |
 | 4 | deleted | Filter is_deleted = false for live rows. | false | — | DNU |
 | 5 | created_by | User who created the ticket. | bhim.singh@wheelseye.com | — | DNU |
 | 6 | updated_by | User who last updated the ticket. | ptl@wheelseye.com | — | DNU |
 | 7 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE8414272 | — | USE |
 | 8 | variant_id | Variant identifier per experiment. Used to tag Test and Control consigners in each experiment | 18 | — | USE |
-| 9 | ts_ms | DO NOT USE | 1775736600873 | — | DNU |
+| 9 | ts_ms | <missing in Glossary> | 1775736600873 | — | DNU |
 | 10 | lsn | DO NOT USE | 0 | — | DNU |
 | 11 | _event_time | DO NOT USE | 2026-04-09 06:40:00 | — | DNU |
 | 12 | created_ts | Timestamp when price browsing happened | 2026-03-20 11:51:14.257 | — | DNU |
@@ -796,7 +796,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 2 | trip_id | Unique identifier of the trip associated with the demand. | WE35392-2410953 | — | USE |
 | 3 | description | Free-text complaint body, mostly Hinglish. | "Message : Do p o d Mili hai" | — | USE |
 | 4 | issue_identified | Agent-assigned root cause — the analytically useful classification. Top: No Response from Customer, Balance Payment, Refund Amount in bank Account, Unloading Detention, Delay in Unloading, Extra Distance. | Balance Payment | — | USE |
-| 5 | subject | Subject/title of the ticket | MP_TRIP_END | — | USE |
+| 5 | subject | <missing in Glossary> | MP_TRIP_END | — | USE |
 | 6 | status | it shows the status of ticket (like - ACTIVE,HOLD,RESOLVED) | RESOLVED | — | USE |
 | 7 | a_created | Creation timestamp stored as a string — must be cast. | 2026-01-08 09:49:57.713 | — | USE |
 | 8 | hold_time | String timestamp of hold/pending-third-party. Usually NULL. | 2026-05-23 00:44:09.667 | — | USE |
@@ -840,12 +840,12 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | --- | --- | --- | --- | --- | --- |
 | 1 | ticket_id | <missing in Glossary> | 1962141 | — | USE |
 | 2 | ticket_code | Unique code for the support ticket | T1922445 | — | USE |
-| 3 | subject | Subject/title of the ticket | POD_DAMAGE | — | USE |
+| 3 | subject | <missing in Glossary> | POD_DAMAGE | — | USE |
 | 4 | context | Contextual metadata or notes associated with the ticket. | "The operator has a outstanding recovery of Rs.-50.01" | — | USE |
 | 5 | description | Free-text complaint body, mostly Hinglish. | "The operator has a outstanding recovery of Rs.-890.51" | — | USE |
 | 6 | status | it shows the status of ticket (like - ACTIVE,HOLD,RESOLVED) | ACTIVE | — | USE |
 | 7 | created | Epoch microseconds of source write. Basis of created_ts. | 2026-07-05 15:34:35.618 | — | USE |
-| 8 | updated | DO NOT USE | 2026-08-12 12:33:47.310 | — | DNU |
+| 8 | updated | <missing in Glossary> | 2026-08-12 12:33:47.310 | — | DNU |
 | 9 | created_by | User who created the ticket. | SYSTEM | — | USE |
 | 10 | updated_by | User who last updated the ticket. | ashish.kr@wheelseye.com | — | USE |
 | 11 | source | Channel through which the ticket was raised (e.g., App, Call, Email). Also in ss_1_mp_system_tickets. | SYSTEM | — | USE |
@@ -1337,7 +1337,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 13 | metadata_json | JSON extras for the offering, e.g. the tier (SILVER / GOLD). Tier labels do not always match the name. | {"tier": "SILVER"} | Renamed from metadata; JSON-in-string uses _json | USE |
 | 14 | is_deleted | Soft-delete flag (1 = Yes, 0 = No). Filter is_deleted = false for live rows. | False | Renamed from deleted; booleans use is_ prefix | USE |
 | 15 | created_at | Datetime when row of the table is created | 46265.24851851852 | Renamed from created; timestamps use _at | USE |
-| 16 | updated_at | Last modification — seconds later for auto-approved, over an hour for manual/fraud review. | 46265.24851851852 | Renamed from updated; timestamps use _at | USE |
+| 16 | updated_at | <missing in Glossary> | 46265.24851851852 | Renamed from updated; timestamps use _at | USE |
 | 17 | created_by | User who created the ticket. | (NULL) | — | USE |
 | 18 | updated_by | User who last updated the ticket. | (NULL) | — | USE |
 | 19 | cdc_ts_ms | CDC event timestamp in epoch milliseconds. Pipeline lineage only. | 1788175672989 | Renamed from ts_ms; pipeline columns use cdc_ prefix | DNU |
@@ -1417,9 +1417,9 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 15 | error_message | Error text when the call request failed (status = FAILED); NULL otherwise. | (NULL) | — | USE |
 | 16 | raw_response | Full JSON response returned by the IVR vendor API (status, message, execution_id, run_id). No PII. | {"status":"queued","message":"done","execution_id":"24bdbdb2-…","run_id":"24bdbdb2-…"} | — | USE |
 | 17 | created_at | Datetime when row of the table is created | 1793916455372758 | — | DNU |
-| 18 | updated_at | Last modification — seconds later for auto-approved, over an hour for manual/fraud review. | 1793916755461852 | — | DNU |
+| 18 | updated_at | <missing in Glossary> | 1793916755461852 | — | DNU |
 | 19 | agent_id | ID of the IVR voice agent / flow used for the call (3 distinct agents). | 07354461-46bd-4c41-9411-3f058068553e | — | USE |
-| 20 | ts_ms | DO NOT USE | 1793916755462 | — | DNU |
+| 20 | ts_ms | <missing in Glossary> | 1793916755462 | — | DNU |
 | 21 | lsn | DO NOT USE | 169315083519912 | — | DNU |
 | 22 | _event_time | DO NOT USE | 46331.925405092596 | — | DNU |
 | 23 | created_ts | Timestamp when price browsing happened | 46331.92193287037 | — | USE |
@@ -1523,15 +1523,15 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | call_log_id | Unique call id = dialer + '-' + the dialer's recording id | MCUBE-2be2f174-c210-11f1-9913-06c00c075c11 |  | USE |
-| 3 | caller_role | Type of user who called: CX/FO/WE/OTHER/UNKNOWN | CX/FO/WE |  | USE |
-| 2 | caller_user_code | User code of the party who placed the call | WE2827925 |  | USE |
-| 5 | receiver_role | Type of user who received the call: CX/FO/WE/OTHER/UNKNOWN | CX/FO/WE |  | USE |
-| 4 | receiver_user_code | User code of the party who received the call. | WE2827925 |  | USE |
-| 6 | direction | inbound / outbound from WheelsEye's point of view | inbound/outbound |  | USE |
-| 7 | call_at | Time of the call. |  |  | USE |
-| 8 | call_duration_sec | Call duration in seconds | 120 |  | USE |
-| 9 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46302 |  | DNU |
+| 1 | call_log_id | Unique ID of a call: the calling system's name followed by its own call ID. | MCUBE-2be2f174-c210-11f1-9913-06c00c075c11 |  | USE |
+| 3 | caller_role | Who made the call: consigner (CX), fleet owner (FO) or WheelsEye staff (WE). | CX/FO/WE |  | USE |
+| 2 | caller_user_code | Code of the person who made the call. | WE2827925 |  | USE |
+| 5 | receiver_role | Who received the call: consigner (CX), fleet owner (FO) or WheelsEye staff (WE). | CX/FO/WE |  | USE |
+| 4 | receiver_user_code | Code of the person who received the call. | WE2827925 |  | USE |
+| 6 | direction | <missing in Glossary> | inbound/outbound |  | USE |
+| 7 | call_at | When the call started. |  |  | USE |
+| 8 | call_duration_sec | How long the call lasted, in seconds. | 120 |  | USE |
+| 9 | table_refreshed_on | Date the table was last refreshed. | 46302 |  | DNU |
 
 ## 29_fact_call_transcripts
 
@@ -1547,16 +1547,16 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | call_log_id | Unique call id = dialer + '-' + the dialer's recording id | MCUBE-fc00818f-e3e8-11f1-97d1-06c00c075c11 | — | USE |
-| 2 | caller_user_code | User code of the party who placed the call | WE2827925 | — | USE |
-| 3 | caller_role | Type of user who called: CX/FO/WE/OTHER/UNKNOWN | CX | — | USE |
-| 4 | receiver_user_code | User code of the party who received the call. | WE9278617 | — | USE |
-| 5 | receiver_role | Type of user who received the call: CX/FO/WE/OTHER/UNKNOWN | WE | — | USE |
-| 6 | call_at | Time of the call. | 46345.072222222225 | UTC - add 5:30 for IST: col + INTERVAL '330 minutes' | USE |
-| 7 | call_duration_sec | Call duration in seconds | 39.08 | — | USE |
-| 8 | transcript_text | Call to text | speaker_0: Hello. \| speaker_1: हां जी, नमस्कार sir. \| ... | — | USE |
-| 9 | transcript_length | Character length of transcript_text. | 816 | — | USE |
-| 10 | table_refreshed_on | Date this table was last rebuilt by its DAG |  |  | DNU |
+| 1 | call_log_id | Unique ID of a call: the calling system's name followed by its own call ID. | MCUBE-fc00818f-e3e8-11f1-97d1-06c00c075c11 | — | USE |
+| 2 | caller_user_code | Code of the person who made the call. | WE2827925 | — | USE |
+| 3 | caller_role | Who made the call: consigner (CX), fleet owner (FO) or WheelsEye staff (WE). | CX | — | USE |
+| 4 | receiver_user_code | Code of the person who received the call. | WE9278617 | — | USE |
+| 5 | receiver_role | Who received the call: consigner (CX), fleet owner (FO) or WheelsEye staff (WE). | WE | — | USE |
+| 6 | call_at | When the call started. | 46345.072222222225 | UTC - add 5:30 for IST: col + INTERVAL '330 minutes' | USE |
+| 7 | call_duration_sec | How long the call lasted, in seconds. | 39.08 | — | USE |
+| 8 | transcript_text | The full call conversation as text, turn by turn. Phone numbers are hidden. | speaker_0: Hello. \| speaker_1: हां जी, नमस्कार sir. \| ... | — | USE |
+| 9 | transcript_length | Number of characters in the call text. | 816 | — | USE |
+| 10 | table_refreshed_on | Date the table was last refreshed. |  |  | DNU |
 
 ## 36_fact_chat_logs
 
@@ -1572,20 +1572,20 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | chat_session_id | Unique identifier for a chat session | e30f9dbf-5335-… | — | USE |
+| 1 | chat_session_id | ID of a help chat. On a call or a ticket it points to the related chat: the chat the user had just before the call, or the chat the ticket was raised from. | e30f9dbf-5335-… | — | USE |
 | 2 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE7832909 | — | USE |
-| 3 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
-| 4 | started_at | Chat Session start time. | 46346.10087962963 | UTC | USE |
-| 5 | issue_selected | Issue the user picked in the chat menu | NO_RESPONSE_GTL | Moves to fact_interaction_topics | USE |
-| 6 | trip_stage | Trip stage the issue belongs to: MP_GTL, MP_LOADING, MP_TRANSIT, MP_UNLOADING | MP_GTL | — | USE |
+| 3 | user_role | <missing in Glossary> | FO | — | USE |
+| 4 | started_at | <missing in Glossary> | 46346.10087962963 | UTC | USE |
+| 5 | issue_selected | The help menu option the user picked in the chat. | NO_RESPONSE_GTL | Moves to fact_interaction_topics | USE |
+| 6 | trip_stage | Stage of the trip when the chat started, such as loading or in transit. | MP_GTL | — | USE |
 | 7 | has_free_text |  |  |  | USE |
-| 8 | last_message_at | Time of the last message | 46346.11383101852 | UTC | USE |
-| 9 | chat_outcome | Outcome of a chat session derived from status of FO chats, inferred for CX chat, TICKET_RAISED, BOT_ENDED, ABANDONED, IN_PROGRESS, HANDED_TO_AGENT, UNKNOWN (operator chats before ~Jun-2026 have no status). | TICKET_RAISED | UNKNOWN = before 2025 | USE |
+| 8 | last_message_at | <missing in Glossary> | 46346.11383101852 | UTC | USE |
+| 9 | chat_outcome | How the chat ended: ticket raised, ended by the bot, abandoned, or still going. | TICKET_RAISED | UNKNOWN = before 2025 | USE |
 | 10 | ticket_code | Unique code for the support ticket | T2250156 | — | USE |
-| 11 | followup_call_log_id | First inbound call by the same user within 60 min after the chat | MCUBE-0a1b… | — | USE |
+| 11 | followup_call_log_id | The call the user made to support after the chat, if any. | MCUBE-0a1b… | — | USE |
 | 12 | consignment_code | Unique code assigned to the consignment. | WE35392-2837691 | — | USE |
-| 13 | related_trip_consigner_user_code | consigner mapped to the trip in question | WE9562223 | Operator chats only | USE |
-| 14 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 | — | DNU |
+| 13 | related_trip_consigner_user_code | Code of the consigner whose trip the chat is about, when known. | WE9562223 | Operator chats only | USE |
+| 14 | table_refreshed_on | Date the table was last refreshed. | 46351 | — | DNU |
 
 ## 37_fact_chat_details
 
@@ -1601,15 +1601,15 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | chat_message_id | Unique message id per chat | 6affd413b673ff32e816f668 | — | USE |
-| 2 | chat_session_id | Unique identifier for a chat session | CX_CHATBOT-6dd418698186 | — | USE |
-| 3 | message_order | Position of the message in the chat session (1 = first). Use to read a conversation in order | 3 | — | USE |
+| 1 | chat_message_id | Unique ID of a chat message. | 6affd413b673ff32e816f668 | — | USE |
+| 2 | chat_session_id | ID of a help chat. On a call or a ticket it points to the related chat: the chat the user had just before the call, or the chat the ticket was raised from. | CX_CHATBOT-6dd418698186 | — | USE |
+| 3 | message_order | Position of the message in the chat: 1 is the first. | 3 | — | USE |
 | 4 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9556589 | — | USE |
-| 5 | sender_type | USER (customer) or BOT (bot / system message). | USER | — | USE |
-| 6 | message_text | Message description | Vehicle has stopped / running late | — | USE |
+| 5 | sender_type | <missing in Glossary> | USER | — | USE |
+| 6 | message_text | What the chat message said: a tapped option, typed words or the bot's reply. Phone numbers are hidden. | Vehicle has stopped / running late | — | USE |
 | 7 | has_free_text |  |  |  | USE |
-| 8 | sent_at | Time the message was sent. | 46346.2091087963 | UTC - add 5:30 for IST: col + INTERVAL '330 minutes' | USE |
-| 9 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 | — | DNU |
+| 8 | sent_at | <missing in Glossary> | 46346.2091087963 | UTC - add 5:30 for IST: col + INTERVAL '330 minutes' | USE |
+| 9 | table_refreshed_on | Date the table was last refreshed. | 46349 | — | DNU |
 
 ## 38_fact_tickets
 
@@ -1627,21 +1627,21 @@ Columns
 | --- | --- | --- | --- | --- | --- |
 | 1 | ticket_code | Unique code for the support ticket | T2264299 | — | USE |
 | 2 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9068921 | — | USE |
-| 3 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
-| 4 | ticket_created_at | Ticket creation time. | 46346.56736111111 | UTC | USE |
-| 5 | ticket_raised_by | Ticket raised by SELF/AGENT | SELF | — | USE |
-| 6 | subject | Subject/title of the ticket |  | — | USE |
+| 3 | user_role | <missing in Glossary> | FO | — | USE |
+| 4 | ticket_created_at | When the ticket was raised. | 46346.56736111111 | UTC | USE |
+| 5 | ticket_raised_by | Who raised the ticket: the user themselves (SELF) or an agent on their behalf (AGENT). | SELF | — | USE |
+| 6 | subject | <missing in Glossary> |  | — | USE |
 | 7 | sub_issue | Sub-category of the ticket issue |  |  | USE |
 | 8 | description | Free-text complaint body, mostly Hinglish. | Unloading OTP nahi mil raha | Numbers masked | USE |
-| 9 | is_right_category | Yes/No for whether the category was right |  |  | USE |
-| 10 | last_comment | latest comment on a ticket |  |  | USE |
-| 11 | second_last_comment | second last comment on a ticket |  |  | USE |
-| 12 | ticket_status | Ticket status: ACTIVE, RESOLVED,CLOSED, HOLD, REOPEN | RESOLVED | — | USE |
-| 13 | assigned_to_user_code | Agent the ticket is assigned to. | WE8166664 | — | USE |
-| 14 | resolved_by_user_code | agent that resolved the ticket | WE9144303 | FO tickets | USE |
-| 15 | resolved_at | Resolution time. | 46346.62986111111 | UTC | USE |
+| 9 | is_right_category | Consigner tickets: Yes if the agent agreed the category the user picked was right. |  |  | USE |
+| 10 | last_comment | <missing in Glossary> |  |  | USE |
+| 11 | second_last_comment | <missing in Glossary> |  |  | USE |
+| 12 | ticket_status | Current state of the ticket, such as open or resolved. | RESOLVED | — | USE |
+| 13 | assigned_to_user_code | Code of the agent the ticket is assigned to. | WE8166664 | — | USE |
+| 14 | resolved_by_user_code | Code of the agent who resolved the ticket. | WE9144303 | FO tickets | USE |
+| 15 | resolved_at | <missing in Glossary> | 46346.62986111111 | UTC | USE |
 | 16 | consignment_code | Unique code assigned to the consignment. | WE35392-2838751 | — | USE |
-| 17 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 | — | DNU |
+| 17 | table_refreshed_on | Date the table was last refreshed. | 46351 | — | DNU |
 
 ## 39_fact_user_feedback
 
@@ -1657,21 +1657,21 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | survey_type | Type of survey : NPS, Rating, CSAT, Exit_reasons, App_review |  |  | USE |
-| 2 | survey_subtype | Specific type of survey : NPS, Trip_rating, Pickup_rating, Play_store and App_store, Ticket_csat, Placement_cancel_reason, DR_cancel_reason, chat_csat |  |  | USE |
-| 3 | questionnaire_version | v0,v1,v2 |  |  | USE |
-| 4 | asked_at | When the question was answered / shown. | 46346.07460648148 | UTC | USE |
-| 5 | question_id | Identifier for a survey/feedback/NPS question like NPS-Q2 | NPS_REASON | — | USE |
-| 6 | answer_id | Identifier for answer option  like NPS-Q1-A4 | 2662148750c3af4b | — | USE |
+| 1 | survey_type | Family of survey: NPS, rating, CSAT, exit reasons or app review. |  |  | USE |
+| 2 | survey_subtype | The specific survey, such as trip rating or chat CSAT. |  |  | USE |
+| 3 | questionnaire_version | Version of the questionnaire. |  |  | USE |
+| 4 | asked_at | <missing in Glossary> | 46346.07460648148 | UTC | USE |
+| 5 | question_id | ID of the survey question. | NPS_REASON | — | USE |
+| 6 | answer_id | ID of the option or score the user chose. Empty when the question was shown but not answered. | 2662148750c3af4b | — | USE |
 | 7 | free_text | free text entered by user in survey responses like any comment, remark, reviews. Blank for picked options and scores | सही भाड़ा नहीं मिलता है |  | USE |
 | 8 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE1491473 | — | USE |
-| 9 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
+| 9 | user_role | <missing in Glossary> | FO | — | USE |
 | 10 | demand_id | Unique identifier of a demand created by a consigner. | 5303844 | DR cancel | USE |
 | 11 | consignment_code | Unique code assigned to the consignment. | WE35392-1 | Trip, pickup, cancel | USE |
 | 12 | ticket_code | Unique code for the support ticket | T2251213 | Ticket CSAT | USE |
-| 13 | chat_session_id | Unique identifier for a chat session | e30f9dbf-5335-… | Chat CSAT | USE |
+| 13 | chat_session_id | ID of a help chat. On a call or a ticket it points to the related chat: the chat the user had just before the call, or the chat the ticket was raised from. | e30f9dbf-5335-… | Chat CSAT | USE |
 | 14 | induced_party | Party whose action caused a placement cancellation: Consigner, Operator, etc. |  |  | USE |
-| 15 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 | — | DNU |
+| 15 | table_refreshed_on | Date the table was last refreshed. | 46351 | — | DNU |
 
 ## 40_dim_survey
 
@@ -1687,14 +1687,14 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | survey_type | Type of survey : NPS, Rating, CSAT, Exit_reasons, App_review |  | — | USE |
-| 2 | survey_subtype | Specific type of survey : NPS, Trip_rating, Pickup_rating, Play_store and App_store, Ticket_csat, Placement_cancel_reason, DR_cancel_reason, chat_csat |  |  | USE |
-| 3 | questionnaire_version | v0,v1,v2 |  |  | USE |
-| 4 | question_id | Identifier for a survey/feedback/NPS question like NPS-Q2 |  |  | USE |
-| 5 | question_description | Survey question description like Reasons for the score |  |  | USE |
-| 6 | answer_id | Identifier for answer option  like NPS-Q1-A4 |  |  | USE |
+| 1 | survey_type | Family of survey: NPS, rating, CSAT, exit reasons or app review. |  | — | USE |
+| 2 | survey_subtype | The specific survey, such as trip rating or chat CSAT. |  |  | USE |
+| 3 | questionnaire_version | Version of the questionnaire. |  |  | USE |
+| 4 | question_id | ID of the survey question. |  |  | USE |
+| 5 | question_description | The survey question as asked. |  |  | USE |
+| 6 | answer_id | ID of the option or score the user chose. Empty when the question was shown but not answered. |  |  | USE |
 | 7 | answer_description | Answer options |  |  | USE |
-| 8 | selection_type | Type of survey questionnaire : single_select/ multi_select/free_text/rating |  |  | USE |
+| 8 | selection_type | <missing in Glossary> |  |  | USE |
 | 9 | added_on | date when questionnare was added |  |  | USE |
 
 ## 41_dim_taxonomy
@@ -1711,16 +1711,16 @@ Columns
 
 **#:** 1
 
-| 2 | topic_id | Custom generated identifier for known/unknown set of issues | K1,U1,K2 | col_5 | USE |
+| 2 | topic_id | ID of the issue in the issue list. | K1,U1,K2 | col_5 | USE |
 | --- | --- | --- | --- | --- | --- |
-| 3 | user_type | Who raises this issue: CX, FO, or ALL. Similar to user role |  |  | USE |
-| 4 | l1_issue | The broad issue area from user qualitative data, e.g. "Payment problem", "OTP stuck". |  |  | USE |
-| 5 | l2_issue | The specific issue within the L1 |  |  | USE |
-| 6 | l3_issue | The most detailed reason within the L2 |  |  | DNU |
-| 7 | issue_category | whether the issue is KNOWN/UNKNOWN |  |  | USE |
-| 8 | valid_from | Date when L1/L2/L3 issue is created |  |  | USE |
-| 9 | valid_to | Date filled when L1/L2/L3 issue is retired (Optional) |  |  | USE |
-| 10 | table_refreshed_on | Date this table was last rebuilt by its DAG |  |  | DNU |
+| 3 | user_type | <missing in Glossary> |  |  | USE |
+| 4 | l1_issue | The broad issue, such as payment delayed. |  |  | USE |
+| 5 | l2_issue | The specific issue, such as advance not received. |  |  | USE |
+| 6 | l3_issue | Extra details about the issue, such as the reason for a delay. |  |  | DNU |
+| 7 | issue_category | Known if the issue is in the known issue list, Unknown if not. |  |  | USE |
+| 8 | valid_from | <missing in Glossary> |  |  | USE |
+| 9 | valid_to | <missing in Glossary> |  |  | USE |
+| 10 | table_refreshed_on | Date the table was last refreshed. |  |  | DNU |
 
 ## 42_fact_interaction_topics
 
@@ -1736,17 +1736,17 @@ Columns
 
 **#:** 1
 
-| 2 | interaction_id | ID in the source table, sources being calls/chats/surveys/tickets | DR_CANCEL_REASON\|WE7996735\|2026-10-18 10:30:59 | col_5 | USE |
+| 2 | interaction_id | ID of the conversation the issue was found in (a call today; chats and tickets later). | DR_CANCEL_REASON\|WE7996735\|2026-10-18 10:30:59 | col_5 | USE |
 | --- | --- | --- | --- | --- | --- |
-| 3 | topic_id | Custom generated identifier for known/unknown set of issues | K1,K2 |  | USE |
+| 3 | topic_id | ID of the issue in the issue list. | K1,K2 |  | USE |
 | 4 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9556589 |  | USE |
-| 5 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | CX |  | USE |
-| 6 | l1_issue | The broad issue area from user qualitative data, e.g. "Payment problem", "OTP stuck". |  |  | USE |
-| 7 | l2_issue | The specific issue within the L1 |  |  | USE |
-| 8 | l3_issue | The most detailed reason within the L2 |  |  | USE |
-| 9 | issue_category | whether the issue is KNOWN/UNKNOWN |  |  | DNU |
-| 10 | captured_at | When was the interaction captured | 46346.2091087963 |  | USE |
-| 11 | table_refreshed_on | Date this table was last rebuilt by its DAG |  |  | DNU |
+| 5 | user_role | <missing in Glossary> | CX |  | USE |
+| 6 | l1_issue | The broad issue, such as payment delayed. |  |  | USE |
+| 7 | l2_issue | The specific issue, such as advance not received. |  |  | USE |
+| 8 | l3_issue | Extra details about the issue, such as the reason for a delay. |  |  | USE |
+| 9 | issue_category | Known if the issue is in the known issue list, Unknown if not. |  |  | DNU |
+| 10 | captured_at | <missing in Glossary> | 46346.2091087963 |  | USE |
+| 11 | table_refreshed_on | Date the table was last refreshed. |  |  | DNU |
 
 ## 43_fact_fo_segment
 
@@ -1800,7 +1800,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 14 | is_tds_opted | Consigner opted to deduct TDS on the order (1 = Yes, 0 = No). | False | Renamed from tds_opted; booleans use is_ prefix | USE |
 | 15 | is_deleted | Soft-delete flag (1 = Yes, 0 = No). Filter is_deleted = false for live rows. | False | Renamed from deleted; booleans use is_ prefix | USE |
 | 16 | created_at | Datetime when row of the table is created | 46371.584027777775 | Renamed from created; timestamps use _at | USE |
-| 17 | updated_at | Last modification — seconds later for auto-approved, over an hour for manual/fraud review. | 46371.59444444445 | Renamed from updated; timestamps use _at | USE |
+| 17 | updated_at | <missing in Glossary> | 46371.59444444445 | Renamed from updated; timestamps use _at | USE |
 | 18 | order_expires_at | Timestamp after which the order lapses if not executed (UTC, truncated to the minute). | 46378.584027777775 | Renamed from expires_at | USE |
 | 19 | order_executed_at | Timestamp when the order was executed and the subscription created. NULL until EXECUTED (UTC, truncated to the minute). | 46371.59444444445 | Renamed from executed_at | USE |
 | 20 | created_by | User who created the ticket. | WE7672177 | — | USE |
