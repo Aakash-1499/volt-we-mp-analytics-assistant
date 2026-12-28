@@ -1633,8 +1633,8 @@ Columns
 | 6 | subject | Subject/title of the ticket |  | — | USE |
 | 7 | sub_issue | Sub-category of the ticket issue |  |  | USE |
 | 8 | description | Free-text complaint body, mostly Hinglish. | Unloading OTP nahi mil raha | Numbers masked | USE |
-| 10 | last_comment | latest comment on a ticket |  |  | USE |
 | 9 | is_right_category | Yes/No for whether the category was right |  |  | USE |
+| 10 | last_comment | latest comment on a ticket |  |  | USE |
 | 11 | second_last_comment | second last comment on a ticket |  |  | USE |
 | 12 | ticket_status | Ticket status: ACTIVE, RESOLVED,CLOSED, HOLD, REOPEN | RESOLVED | — | USE |
 | 13 | assigned_to_user_code | Agent the ticket is assigned to. | WE8166664 | — | USE |
@@ -1660,12 +1660,12 @@ Columns
 | 1 | survey_type | Type of survey : NPS, Rating, CSAT, Exit_reasons, App_review |  |  | USE |
 | 2 | survey_subtype | Specific type of survey : NPS, Trip_rating, Pickup_rating, Play_store and App_store, Ticket_csat, Placement_cancel_reason, DR_cancel_reason, chat_csat |  |  | USE |
 | 3 | questionnaire_version | v0,v1,v2 |  |  | USE |
-| 4 | question_id | Identifier for a survey/feedback/NPS question like NPS-Q2 | NPS_REASON | — | USE |
-| 5 | answer_id | Identifier for answer option  like NPS-Q1-A4 | 2662148750c3af4b | — | USE |
-| 6 | free_text | free text entered by user in survey responses like any comment, remark, reviews. Blank for picked options and scores | सही भाड़ा नहीं मिलता है |  | USE |
-| 7 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE1491473 | — | USE |
-| 8 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
-| 9 | asked_at | When the question was answered / shown. | 46346.07460648148 | UTC | USE |
+| 4 | asked_at | When the question was answered / shown. | 46346.07460648148 | UTC | USE |
+| 5 | question_id | Identifier for a survey/feedback/NPS question like NPS-Q2 | NPS_REASON | — | USE |
+| 6 | answer_id | Identifier for answer option  like NPS-Q1-A4 | 2662148750c3af4b | — | USE |
+| 7 | free_text | free text entered by user in survey responses like any comment, remark, reviews. Blank for picked options and scores | सही भाड़ा नहीं मिलता है |  | USE |
+| 8 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE1491473 | — | USE |
+| 9 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
 | 10 | demand_id | Unique identifier of a demand created by a consigner. | 5303844 | DR cancel | USE |
 | 11 | consignment_code | Unique code assigned to the consignment. | WE35392-1 | Trip, pickup, cancel | USE |
 | 12 | ticket_code | Unique code for the support ticket | T2251213 | Ticket CSAT | USE |
@@ -1691,8 +1691,8 @@ Columns
 | 2 | survey_subtype | Specific type of survey : NPS, Trip_rating, Pickup_rating, Play_store and App_store, Ticket_csat, Placement_cancel_reason, DR_cancel_reason, chat_csat |  |  | USE |
 | 3 | questionnaire_version | v0,v1,v2 |  |  | USE |
 | 4 | question_id | Identifier for a survey/feedback/NPS question like NPS-Q2 |  |  | USE |
-| 5 | answer_id | Identifier for answer option  like NPS-Q1-A4 |  |  | USE |
-| 6 | question_description | Survey question description like Reasons for the score |  |  | USE |
+| 5 | question_description | Survey question description like Reasons for the score |  |  | USE |
+| 6 | answer_id | Identifier for answer option  like NPS-Q1-A4 |  |  | USE |
 | 7 | answer_description | Answer options |  |  | USE |
 | 8 | selection_type | Type of survey questionnaire : single_select/ multi_select/free_text/rating |  |  | USE |
 | 9 | added_on | date when questionnare was added |  |  | USE |
@@ -1746,8 +1746,7 @@ Columns
 | 8 | l3_issue | The most detailed reason within the L2 |  |  | USE |
 | 9 | issue_category | whether the issue is KNOWN/UNKNOWN |  |  | DNU |
 | 10 | captured_at | When was the interaction captured | 46346.2091087963 |  | USE |
-| 12 | sentiment | negative, neutral or positive. | negative |  | USE |
-| 13 | table_refreshed_on | Date this table was last rebuilt by its DAG |  |  | DNU |
+| 11 | table_refreshed_on | Date this table was last rebuilt by its DAG |  |  | DNU |
 
 ## 43_fact_fo_segment
 
