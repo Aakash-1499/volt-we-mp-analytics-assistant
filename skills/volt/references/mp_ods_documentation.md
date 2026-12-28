@@ -444,11 +444,11 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 8 | description | Free-text complaint body, mostly Hinglish. | "As per driver dusra vehicle jaayega but gaadi maalik number update nahi kar raha hai..." | — | USE |
 | 9 | context | Contextual metadata or notes associated with the ticket. | "Payment. Map" | — | USE |
 | 10 | created_by | User who created the ticket. | neeraj.kumar@wheelseye.com / WE4687764 | — | USE |
-| 11 | right_issue | Corrected sub-issue after QA audit; NULL 77%. | VEHICLE NUMBER DIFFERENT | — | USE |
+| 11 | right_issue | Corrected sub-issue after QA audit | VEHICLE NUMBER DIFFERENT | — | USE |
 | 12 | consignment_code | Unique code assigned to the consignment. | WE35392-2560793 | — | USE |
 | 13 | right_cat | Correct/validated category of the ticket issue (post-ops review). | DELAY | — | USE |
 | 14 | right_subject | Correct/validated subject of the ticket issue (post-ops review). | LOADING DELAY | — | USE |
-| 15 | sub_issue | Sub-category of the ticket issue. Also in ss_1_consignerservice_stats_table_pms. | DELAY_AT_LOADING | — | USE |
+| 15 | sub_issue | Sub-category of the ticket issue | DELAY_AT_LOADING | — | USE |
 | 16 | status | it shows the status of ticket (like - ACTIVE,HOLD,RESOLVED) | Resolved | — | USE |
 | 17 | ticket_feedback | Feedback provided by consigner on ticket resolution. Also in ss_1_consignerservice_stats_table_pms. | SATISFIED | — | USE |
 | 18 | tat | Turnaround time for ticket resolution (hours/days). | 2.5 | — | USE |
@@ -1579,12 +1579,13 @@ Columns
 | 5 | last_message_at | Time of the last message | 46346.11383101852 | UTC | USE |
 | 6 | chat_outcome | Outcome of a chat session derived from status of FO chats, inferred for CX chat, TICKET_RAISED, BOT_ENDED, ABANDONED, IN_PROGRESS, HANDED_TO_AGENT, UNKNOWN (operator chats before ~Jun-2026 have no status). | TICKET_RAISED | UNKNOWN = before 2025 | USE |
 | 7 | ticket_code | Unique code for the support ticket | T2250156 | — | USE |
-| 8 | followup_call_log_id | First inbound call by the same user within 60 min after the chat | MCUBE-0a1b… | — | USE |
-| 9 | consignment_code | Unique code assigned to the consignment. | WE35392-2837691 | — | USE |
-| 10 | related_trip_consigner_user_code | consigner mapped to the trip in question | WE9562223 | Operator chats only | USE |
-| 11 | issue_selected | Issue the user picked in the chat menu (operator chat). | NO_RESPONSE_GTL | Moves to fact_interaction_topics | USE |
-| 12 | trip_stage | Trip stage the issue belongs to: MP_GTL, MP_LOADING, MP_TRANSIT, MP_UNLOADING, MP_TRIP_END, MP_KYC ... | MP_GTL | — | USE |
-| 13 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 | — | DNU |
+| 8 | has_free_text |  |  |  |  |
+| 9 | followup_call_log_id | First inbound call by the same user within 60 min after the chat | MCUBE-0a1b… | — | USE |
+| 10 | consignment_code | Unique code assigned to the consignment. | WE35392-2837691 | — | USE |
+| 11 | related_trip_consigner_user_code | consigner mapped to the trip in question | WE9562223 | Operator chats only | USE |
+| 12 | issue_selected | Issue the user picked in the chat menu (operator chat). | NO_RESPONSE_GTL | Moves to fact_interaction_topics | USE |
+| 13 | trip_stage | Trip stage the issue belongs to: MP_GTL, MP_LOADING, MP_TRANSIT, MP_UNLOADING, MP_TRIP_END, MP_KYC ... | MP_GTL | — | USE |
+|  | table_refreshed_on | Date this table was last rebuilt by its DAG | 46351 | — | DNU |
 
 ## 37_fact_chat_details
 
@@ -1606,8 +1607,9 @@ Columns
 | 4 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9556589 | — | USE |
 | 5 | sender_type | USER (customer) or BOT (bot / system message). | USER | — | USE |
 | 6 | message_text | Message description | Vehicle has stopped / running late | — | USE |
-| 7 | sent_at | Time the message was sent. | 46346.2091087963 | UTC - add 5:30 for IST: col + INTERVAL '330 minutes' | USE |
-| 8 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 | — | DNU |
+| 7 | has_free_text |  |  |  |  |
+| 8 | sent_at | Time the message was sent. | 46346.2091087963 | UTC - add 5:30 for IST: col + INTERVAL '330 minutes' | USE |
+| 9 | table_refreshed_on | Date this table was last rebuilt by its DAG | 46349 | — | DNU |
 
 ## 38_fact_tickets
 
@@ -1628,7 +1630,7 @@ Columns
 | 3 | user_role | Type of user: CX/FO/WE/OTHER/UNKNOWN | FO | — | USE |
 | 4 | ticket_raised_by | Ticket raised by SELF/AGENT | SELF | — | USE |
 | 5 | subject | Subject/title of the ticket |  | — | USE |
-| 6 | sub_issue | Sub-category of the ticket issue. Also in ss_1_consignerservice_stats_table_pms. |  |  | USE |
+| 6 | sub_issue | Sub-category of the ticket issue |  |  | USE |
 | 7 | is_right_category | Yes/No for whether the category was right |  |  | USE |
 | 8 | last_comment | latest comment on a ticket |  |  | USE |
 | 9 | second_last_comment | second last comment on a ticket |  |  | USE |
