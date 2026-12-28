@@ -1579,11 +1579,11 @@ Columns
 | --- | --- | --- | --- | --- | --- |
 | 1 | chat_session_id | Unique ID of a help chat session. | de702711-3800-4184-81e8-ba35650ce54b |  | USE |
 | 2 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE8037987 |  | USE |
-| 3 | user_role | <missing in Glossary> | FO |  | USE |
+| 3 | user_role | Consigner (CX) or fleet owner (FO). | FO |  | USE |
 | 4 | related_trip_consigner_user_code | Code of the consigner whose trip the chat is about, when known. | WE1234567 |  | USE |
 | 5 | consignment_code | Unique code assigned to the consignment. | CN1234567 |  | USE |
 | 6 | trip_stage | Stage of the trip when the chat started, such as loading or in transit. | MP_UNLOADING |  | USE |
-| 7 | chat_started_at |  | 46344.575694444444 |  | USE |
+| 7 | chat_started_at | When the chat started. | 46344.575694444444 |  | USE |
 | 8 | chat_last_message_at | When the last message in the chat was sent. | 46344.57638888889 |  | USE |
 | 9 | issue_selected | The help menu option the user picked in the chat. | DELAY_POD |  | USE |
 | 10 | has_free_text | Yes if the user typed their own words in the chat, not just tapped options. | 1 |  | USE |
@@ -1637,7 +1637,7 @@ Columns
 | --- | --- | --- | --- | --- | --- |
 | 1 | ticket_code | Unique code for the support ticket | T2264299 | — | USE |
 | 2 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9068921 | — | USE |
-| 3 | user_role | <missing in Glossary> | FO | — | USE |
+| 3 | user_role | Consigner (CX) or fleet owner (FO). | FO | — | USE |
 | 4 | ticket_created_at | When the ticket was raised. | 46346.56736111111 | UTC | USE |
 | 5 | ticket_raised_by | Who raised the ticket: the user themselves (SELF) or an agent on their behalf (AGENT). | SELF | — | USE |
 | 6 | subject | <missing in Glossary> |  | — | USE |
@@ -1675,7 +1675,7 @@ Columns
 | 6 | answer_id | ID of the option or score the user chose. Empty when the question was shown but not answered. | 2662148750c3af4b | — | USE |
 | 7 | free_text | free text entered by user in survey responses like any comment, remark, reviews. Blank for picked options and scores | सही भाड़ा नहीं मिलता है |  | USE |
 | 8 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE1491473 | — | USE |
-| 9 | user_role | <missing in Glossary> | FO | — | USE |
+| 9 | user_role | Consigner (CX) or fleet owner (FO). | FO | — | USE |
 | 10 | demand_id | Unique identifier of a demand created by a consigner. | 5303844 | DR cancel | USE |
 | 11 | consignment_code | Unique code assigned to the consignment. | WE35392-1 | Trip, pickup, cancel | USE |
 | 12 | ticket_code | Unique code for the support ticket | T2251213 | Ticket CSAT | USE |
@@ -1750,7 +1750,7 @@ Columns
 | --- | --- | --- | --- | --- | --- |
 | 3 | topic_id | ID of the issue in the issue list. | K1,K2 |  | USE |
 | 4 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9556589 |  | USE |
-| 5 | user_role | <missing in Glossary> | CX |  | USE |
+| 5 | user_role | Consigner (CX) or fleet owner (FO). | CX |  | USE |
 | 6 | l1_issue | The broad issue, such as payment delayed. |  |  | USE |
 | 7 | l2_issue | The specific issue, such as advance not received. |  |  | USE |
 | 8 | l3_issue | Extra details about the issue, such as the reason for a delay. |  |  | USE |
