@@ -1611,15 +1611,15 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | chat_message_id | Unique ID of a chat message. | 6affd413b673ff32e816f668 | — | USE |
-| 2 | chat_session_id | Unique ID of a help chat session. | CX_CHATBOT-6dd418698186 | — | USE |
-| 3 | message_order | Position of the message in the chat: 1 is the first. | 3 | — | USE |
-| 4 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9556589 | — | USE |
-| 5 | sender_type | <missing in Glossary> | USER | — | USE |
-| 6 | message_text | What the chat message said: a tapped option, typed words or the bot's reply. Phone numbers are hidden. | Vehicle has stopped / running late | — | USE |
-| 7 | has_free_text |  |  |  | USE |
-| 8 | sent_at | <missing in Glossary> | 46346.2091087963 | UTC - add 5:30 for IST: col + INTERVAL '330 minutes' | USE |
-| 9 | table_refreshed_on | Date the table was last refreshed. | 46349 | — | DNU |
+| 1 | chat_message_id | Unique ID of a chat message. | 65f1c2a9e4b0a1b2c3d4e5f6 |  | USE |
+| 2 | chat_session_id | Unique ID of a help chat session. | de702711-3800-4184-81e8-ba35650ce54b |  | USE |
+| 3 | message_order | Position of the message in the chat: 1 is the first. | 1 |  | USE |
+| 4 | message_sent_at | When the chat message was sent. | 46344.575694444444 |  | USE |
+| 5 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE8037987 |  | USE |
+| 6 | message_sender_type | Who sent the chat message: the user, the bot or an agent. | USER |  | USE |
+| 7 | message_text | What the chat message said: a tapped option, typed words or the bot's reply. Phone numbers are hidden. | Delay in POD |  | USE |
+| 8 | is_free_text | Yes if the chat message is words the user typed, not a tapped option. | 1 |  | USE |
+| 9 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
 
 ## 38_fact_tickets
 
