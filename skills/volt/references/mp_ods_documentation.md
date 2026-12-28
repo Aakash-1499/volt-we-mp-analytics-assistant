@@ -1710,7 +1710,7 @@ Columns
 | 6 | question_selection_type | How the user answers the question: a score, one option, several options or typed words. | single_select |  | USE |
 | 7 | answer_id | ID of the option or score the user chose. | NPS-Q1-A4 |  | USE |
 | 8 | answer_description | Answer options | DELAY_IN_RESOLUTION |  | USE |
-| 9 | questionnaire_added_on | Date the questionnaire was added | 46329 |  | USE |
+| 9 | questionnaire_added_on | Date the answer option was added | 46329 |  | USE |
 | 10 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
 
 ## 41_dim_taxonomy
