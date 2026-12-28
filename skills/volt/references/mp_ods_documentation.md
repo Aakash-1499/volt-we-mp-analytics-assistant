@@ -1530,15 +1530,13 @@ Columns
 | 5 | receiver_role | Who received the call: consigner (CX), fleet owner (FO) or WheelsEye staff (WE). | WE |  | USE |
 | 6 | call_direction | Whether the call was inbound or outbound from Wheelseye point of view | inbound |  | USE |
 | 7 | call_at | When the call started. |  |  | USE |
-| 8 | is_call_answered | Yes if the call was picked up. | 1 |  | USE |
-| 9 | call_duration_sec | How long the call lasted, in seconds. | 120 |  | USE |
-| 10 | call_has_recording | Yes if the call was recorded. | 1 |  | USE |
-| 11 | demand_id | Unique identifier of a demand created by a consigner. | 5446606 |  | USE |
-| 12 | consignment_code | Unique code assigned to the consignment. | CN1234567 |  | USE |
-| 13 | chat_session_id | ID of a help chat. On a call or a ticket it points to the related chat: the chat the user had just before the call, or the chat the ticket was raised from. | de702711-3800-4184-81e8-ba35650ce54b |  | USE |
-| 14 | ticket_code | Unique code for the support ticket | T2245017 |  | USE |
-| 15 | is_repeat_call | Yes if the same user had another call in the 24 hours before this one. | 0 |  | USE |
-| 16 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
+| 8 | is_call_answered | Flag (1/0) if call was answered | 1 |  | USE |
+| 9 | call_duration_sec | Length of call in secs | 120 |  | USE |
+| 10 | demand_id | Unique identifier of a demand created by a consigner. | 5446606 |  | USE |
+| 11 | consignment_code | Unique code assigned to the consignment. | CN1234567 |  | USE |
+| 12 | chat_session_id | Unique ID of a help chat session. | de702711-3800-4184-81e8-ba35650ce54b |  | USE |
+| 13 | ticket_code | Unique code for the support ticket | T2245017 |  | USE |
+| 14 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
 
 ## 29_fact_call_transcripts
 
@@ -1560,7 +1558,7 @@ Columns
 | 4 | receiver_user_code | Code of the person who received the call. | WE9278617 | — | USE |
 | 5 | receiver_role | Who received the call: consigner (CX), fleet owner (FO) or WheelsEye staff (WE). | WE | — | USE |
 | 6 | call_at | When the call started. | 46345.072222222225 | UTC - add 5:30 for IST: col + INTERVAL '330 minutes' | USE |
-| 7 | call_duration_sec | How long the call lasted, in seconds. | 39.08 | — | USE |
+| 7 | call_duration_sec | Length of call in secs | 39.08 | — | USE |
 | 8 | transcript_text | The full call conversation as text, turn by turn. Phone numbers are hidden. | speaker_0: Hello. \| speaker_1: हां जी, नमस्कार sir. \| ... | — | USE |
 | 9 | transcript_length | Number of characters in the call text. | 816 | — | USE |
 | 10 | table_refreshed_on | Date the table was last refreshed. |  |  | DNU |
@@ -1579,20 +1577,25 @@ Columns
 
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | chat_session_id | ID of a help chat. On a call or a ticket it points to the related chat: the chat the user had just before the call, or the chat the ticket was raised from. | e30f9dbf-5335-… | — | USE |
-| 2 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE7832909 | — | USE |
-| 3 | user_role | <missing in Glossary> | FO | — | USE |
-| 4 | started_at | <missing in Glossary> | 46346.10087962963 | UTC | USE |
-| 5 | issue_selected | The help menu option the user picked in the chat. | NO_RESPONSE_GTL | Moves to fact_interaction_topics | USE |
-| 6 | trip_stage | Stage of the trip when the chat started, such as loading or in transit. | MP_GTL | — | USE |
-| 7 | has_free_text |  |  |  | USE |
-| 8 | last_message_at | <missing in Glossary> | 46346.11383101852 | UTC | USE |
-| 9 | chat_outcome | How the chat ended: ticket raised, ended by the bot, abandoned, or still going. | TICKET_RAISED | UNKNOWN = before 2025 | USE |
-| 10 | ticket_code | Unique code for the support ticket | T2250156 | — | USE |
-| 11 | followup_call_log_id | The call the user made to support after the chat, if any. | MCUBE-0a1b… | — | USE |
-| 12 | consignment_code | Unique code assigned to the consignment. | WE35392-2837691 | — | USE |
-| 13 | related_trip_consigner_user_code | Code of the consigner whose trip the chat is about, when known. | WE9562223 | Operator chats only | USE |
-| 14 | table_refreshed_on | Date the table was last refreshed. | 46351 | — | DNU |
+| 1 | chat_session_id | Unique ID of a help chat session. | de702711-3800-4184-81e8-ba35650ce54b |  | USE |
+| 2 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE8037987 |  | USE |
+| 3 | user_role | <missing in Glossary> | FO |  | USE |
+| 4 | related_trip_consigner_user_code | Code of the consigner whose trip the chat is about, when known. | WE1234567 |  | USE |
+| 5 | consignment_code | Unique code assigned to the consignment. | CN1234567 |  | USE |
+| 6 | trip_stage | Stage of the trip when the chat started, such as loading or in transit. | MP_UNLOADING |  | USE |
+| 7 | chat_started_at |  | 46344.575694444444 |  | USE |
+| 8 | chat_last_message_at | When the last message in the chat was sent. | 46344.57638888889 |  | USE |
+| 9 | issue_selected | The help menu option the user picked in the chat. | DELAY_POD |  | USE |
+| 10 | has_free_text | Yes if the user typed their own words in the chat, not just tapped options. | 1 |  | USE |
+| 11 | chat_free_text | Everything the user typed in the chat, in order. Empty if they only tapped options. | party is saying, no receiving required |  | USE |
+| 12 | chat_outcome | How the chat ended: ticket raised, ended by the bot, abandoned, or still going. | TICKET_RAISED |  | USE |
+| 13 | ticket_code | Unique code for the support ticket | T2245017 |  | USE |
+| 14 | had_call | Yes if the user called support within 60 minutes after the chat. | 1 |  | USE |
+| 15 | followup_call_log_id | The call the user made to support after the chat, if any. | SPARKTG-6b2a5152aded20ee3ea56f8f |  | USE |
+| 16 | chat_rating | The user's rating of the chat: satisfied or not satisfied. | NOT_SATISFIED |  | USE |
+| 17 | chat_rating_reasons | Reasons the user picked with their chat rating, such as delay in resolution or no updates. | DELAY_IN_RESOLUTION, NO_UPDATES |  | USE |
+| 18 | chat_rating_comment | Words the user typed with their chat rating. | no one called me back |  | USE |
+| 19 | table_refreshed_on | Date the table was last refreshed. | 46383 |  | DNU |
 
 ## 37_fact_chat_details
 
@@ -1609,7 +1612,7 @@ Columns
 | # | Column | Description | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
 | 1 | chat_message_id | Unique ID of a chat message. | 6affd413b673ff32e816f668 | — | USE |
-| 2 | chat_session_id | ID of a help chat. On a call or a ticket it points to the related chat: the chat the user had just before the call, or the chat the ticket was raised from. | CX_CHATBOT-6dd418698186 | — | USE |
+| 2 | chat_session_id | Unique ID of a help chat session. | CX_CHATBOT-6dd418698186 | — | USE |
 | 3 | message_order | Position of the message in the chat: 1 is the first. | 3 | — | USE |
 | 4 | user_code | Identifier for any MP user : CX/FO/WE(internal WE user) | WE9556589 | — | USE |
 | 5 | sender_type | <missing in Glossary> | USER | — | USE |
@@ -1676,7 +1679,7 @@ Columns
 | 10 | demand_id | Unique identifier of a demand created by a consigner. | 5303844 | DR cancel | USE |
 | 11 | consignment_code | Unique code assigned to the consignment. | WE35392-1 | Trip, pickup, cancel | USE |
 | 12 | ticket_code | Unique code for the support ticket | T2251213 | Ticket CSAT | USE |
-| 13 | chat_session_id | ID of a help chat. On a call or a ticket it points to the related chat: the chat the user had just before the call, or the chat the ticket was raised from. | e30f9dbf-5335-… | Chat CSAT | USE |
+| 13 | chat_session_id | Unique ID of a help chat session. | e30f9dbf-5335-… | Chat CSAT | USE |
 | 14 | induced_party | Party whose action caused a placement cancellation: Consigner, Operator, etc. |  |  | USE |
 | 15 | table_refreshed_on | Date the table was last refreshed. | 46351 | — | DNU |
 
