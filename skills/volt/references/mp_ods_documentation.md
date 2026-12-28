@@ -1605,7 +1605,7 @@ Columns
 
 **chat_message_id:** Short description
 
-This table contains all the unique chat messages that happened on the consigner and operator apps and whether it resulted in a ticket creation or a call
+This table contains all the unique chat messages that happened on the consigner and operator apps
 
 Columns
 
