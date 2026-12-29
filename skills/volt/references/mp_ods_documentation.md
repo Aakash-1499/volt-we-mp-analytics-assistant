@@ -1394,7 +1394,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 
 **id (one row per IVR call request):** Short description
 
-A call-level table of automated IVR (Sanchar AI) calls made to consigners about a specific demand / consignment. It carries who was called, OD city, whether the request reached the IVR vendor (status, http_status, api_status), the final call outcome and talk time. Use it for IVR reach and connect-rate analysis, and to link IVR calls to demand / trip outcomes. Source: data_platform.sanchar_ai_call_history (S3), loaded incrementally daily; phone_number is SHA-256 hashed and transcript is dropped (PII). Data from 21 May 2026.
+A call-level table of automated IVR (Sanchar AI) calls made to consigners about a specific demand / consignment. It carries who was called, OD city, whether the request reached the IVR vendor (status, http_status, api_status), the final call outcome and talk time.
 
 Columns (Description pulled from Glossary via VLOOKUP)
 
