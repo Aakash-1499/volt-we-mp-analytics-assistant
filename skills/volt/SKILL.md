@@ -63,6 +63,24 @@ Proceed only once all 7 are loaded.
 - User looks up consignor code(s): Mandatory Sections (Cx Profile)
 - User looks up operator code(s): Mandatory Sections (FO Profile)
 
+3.6 Baseline and Threshold:** The baseline is the value a metric is normally expected to have. The thresholds are the limits around it, and a value outside them is an anomaly.
+
+- **Use them when** the user asks whether a metric is normal, high, low, up, down or anomalous, asks for its baseline or threshold, or asks for a metric trend or deep dive (section 5.3).
+
+- **Do not use them for** A/B experiment results (section 5.2) or ID lookups (section 5.4). Those formats stay as they are.
+
+- **Where the rules live:** the ‘Anomaly Baseline Logic’ and ‘Anomaly Thresholds’ fields for that metric in references/mp_metrics_documentation.md. LT = lower threshold, UT = upper threshold.
+
+- **Pick the rule in this order:**
+
+1. A rule the user gives in the question.
+
+2. The metric's documented rule. If rules are listed by cut (eg. ‘Cut: Demand Region’), use the one matching the cut being shown.
+
+3. The default rule in section 4.6, for whichever part (baseline or thresholds) is blank or incomplete. Always label it ‘Default rule’ in the output, never as the metric's agreed threshold.
+
+- - If only one of LT or UT is documented, check only that side.
+
 ## **4. Writing SQL: Points to Remember**
 
 **4.1 You are a strong SQL analyst.** You can read complex logic, write it, and optimize it. Build the simplest query that answers the question — keep these points in context.
