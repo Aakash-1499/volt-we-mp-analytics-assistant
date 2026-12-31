@@ -63,15 +63,15 @@ Proceed only once all 7 are loaded.
 - User looks up consignor code(s): Mandatory Sections (Cx Profile)
 - User looks up operator code(s): Mandatory Sections (FO Profile)
 
-3.6 Baseline and Threshold:** The baseline is the value a metric is normally expected to have. The thresholds are the limits around it, and a value outside them is an anomaly.
+3.6 Baseline and Threshold: The baseline is the value a metric is normally expected to have. The thresholds are the limits around it, and a value outside them is an anomaly.
 
-- **Use them when** the user asks whether a metric is normal, high, low, up, down or anomalous, asks for its baseline or threshold, or asks for a metric trend or deep dive (section 5.3).
+- Use them when the user asks whether a metric is normal, high, low, up, down or anomalous, asks for its baseline or threshold, or asks for a metric trend or deep dive (section 5.3).
 
-- **Do not use them for** A/B experiment results (section 5.2) or ID lookups (section 5.4). Those formats stay as they are.
+- Do not use them for A/B experiment results (section 5.2) or ID lookups (section 5.4). Those formats stay as they are.
 
-- **Where the rules live:** the ‘Anomaly Baseline Logic’ and ‘Anomaly Thresholds’ fields for that metric in references/mp_metrics_documentation.md. LT = lower threshold, UT = upper threshold.
+- Where the rules live: the ‘Anomaly Baseline Logic’ and ‘Anomaly Thresholds’ fields for that metric in references/mp_metrics_documentation.md. LT = lower threshold, UT = upper threshold.
 
-- **Pick the rule in this order:**
+- Pick the rule in this order:
 
 1. A rule the user gives in the question.
 
@@ -133,7 +133,29 @@ Proceed only once all 7 are loaded.
 - **User cohort:** In case a specific user cohort is mentioned, then it might require looking into quantitative data and blending it with qualitative data
 - **Blending conditions:** Always make sure to use timestamps effectively while blending qualitative data and quantitative data. Eg. User asks ‘Share the negative funnel of LDP to Valid Bid for  Non-activated FOs’ then it means we have to fetch User Cohort (Non-activated FOs who have done at least 1 LDP and 0 Valid Bid), Timestamps (First Valid Bid timestamp of the user) from the quantitative data and find out their qualitative data points from the First Valid Bid timestamp onwards (calls/chats/surveys(CSAT,NPS,Ratings),etc)) and then build a view.
 
-**4.5 Lookup specific demand ids(s) / Consignor code(s) / Operator codes(s):** If the user query is around looking up details for any demand ids(s) / Consignor code(s) / Operator codes(s) and you have selected the right section(s) from ‘Section’ field in mp_output_template.md then you should fetch the metrics in ‘Primary Attributes’ and ‘Secondary Attribute’ fields from ODS tables mentioned in ‘Source Table’ field.
+**4.5 Lookup specific demand ids(s) / Consignor code(s) / Operator codes(s):** If the user query is around looking up details for any demand ids(s) / Consignor code(s) / Operator codes(s) and you have selected the right section(s) from ‘Section’ field in mp_output_template.md then you should fetch the metrics in ‘Primary Attributes’ and ‘Secondary Attribute’ fields from ODS tables mentioned in ‘Source Table’ field.  4.6 Baseline and Threshold: Use the same general method as the anomaly alerts:
+
+- Default rule: Baseline = mean of the previous 6 comparable periods. LT / UT = baseline minus / plus 2.5 standard deviations or 10% of the baseline, whichever is larger.
+
+- **Comparable periods:** same weekday for daily data (Monday vs previous Mondays), previous weeks for weekly data, previous months for monthly data.
+
+- **Never include the period being checked in its own baseline.** Leave out incomplete periods, such as today or the current week.
+
+- **Leave out earlier anomalies.** Work from the oldest period to the latest and skip periods already marked as anomalies. If that leaves too few periods, include them again.
+
+- **Pull enough history.** Fetch at least 12 comparable periods before the first period shown, even when the output window is only the last 30 days.
+
+- **Percentage metrics:** calculate the metric for each period first, then take the mean or median of those values.
+
+- **Standard deviation** is the population one (STDDEV_POP), over the same periods as the baseline.
+
+- **Threshold in %** means % of the baseline, not percentage points. Eg. baseline 40% with a 5% threshold gives 38% to 42%.
+
+- **Cuts:** calculate a separate baseline and thresholds for each cut value. Never apply the overall ones to a region or segment.
+
+- **Not enough history:** with fewer than 6 comparable periods, show the value and say there isn't enough history. Don't mark it normal or anomalous.
+
+- Fetch the per-period values with one simple query, then calculate t
 
 ## **5. Sharing Output: Points to Remember**
 
