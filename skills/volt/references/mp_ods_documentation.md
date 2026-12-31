@@ -1211,10 +1211,6 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 22 | trip_flag | Indicates if the demand resulted in a trip (1 = Yes, 0 = No) | 11131 |  | USE |
 | 23 | data_upto | Data is complete up to this time. Use it only to check freshness. | 46322.415972222225 |  | DNU |
 
-## 29_fact_dialer_transcripts
-
-#REF! (Cannot find range or sheet for imported range.)
-
 ## 30_dim_consigners
 
 **mp_analytics_core.dim_consigners:** Owner
@@ -1785,13 +1781,16 @@ Columns (Description pulled from Glossary via VLOOKUP)
 
 | # | Column | Description (from Glossary) | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | operator_code | Unique identifier of a fleet operator (FO). WheelsEye internal code, typically starts with 'WE'. |  |  |  |
-| 2 | operator_segment | FO's journey stage by days since last trip (d) and trip group |  |  |  |
-| 3 | trip_count | Lifetime count of completed (TRIP_END) trips up to the score date. |  |  |  |
-| 4 | trip_group | <= 3 trips or > 3 trips: completed trips in the 60 days up to and including the last trip date. |  |  |  |
-| 5 | update_time | When operator_segment was last set or changed. |  |  |  |
-| 6 | last_trip_time | Timestamp of the consigner's most recent completed trip prior to (or as of) this demand |  |  |  |
-| 7 | combined_risk_score | Operator risk score calculated on 45 days revenue and valid bid potential |  |  |  |
+| 1 | operator_code | Unique identifier of a fleet operator (FO). WheelsEye internal code, typically starts with 'WE'. |  |  | USE |
+| 2 | operator_segment | FO's journey stage by days since last trip (d) and trip group |  |  | USE |
+| 3 | trip_count | Lifetime count of completed (TRIP_END) trips up to the score date. |  |  | USE |
+| 4 | combined_risk_score | Operator risk score calculated on 45 days revenue and valid bid potential |  |  | USE |
+| 5 | trip_group | <= 3 trips or > 3 trips: completed trips in the 60 days up to and including the last trip date. |  |  | USE |
+| 6 | update_time | When operator_segment was last set or changed. |  |  | USE |
+| 7 | last_trip_time | Timestamp of the consigner's most recent completed trip prior to (or as of) this demand |  |  | USE |
+| 8 | return_rate |  |  |  | USE |
+| 9 | last_consignment_time |  |  |  | USE |
+| 10 | reactivation_eligible |  |  |  | USE |
 
 ## 44_fact_cx_product_subscription_orders
 
