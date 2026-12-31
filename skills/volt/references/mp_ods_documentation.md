@@ -1159,10 +1159,10 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 39 | token_forfeit | Penalty amount charged to the operator in case of backout. |  | — | USE |
 | 40 | gross_take_rate | Expected (pre-cost) P&L on the demand (₹) wrt final freight fare. |  | — | USE |
 | 41 | net_take_rate | Realised net P&L on the demand (₹) wrt final freight fare. |  | — | USE |
-| 42 | consigner_gtr |  |  | — | USE |
-| 43 | consigner_ntr |  |  | — | USE |
-| 44 | operator_ntr |  |  | — | USE |
-| 45 | replacement_cost |  |  | — | USE |
+| 42 | consigner_gtr | Consigner share in Gross Take Rate |  | — | USE |
+| 43 | consigner_ntr | Consigner share in Net Take Rate (Consigner share in Gross Take Rate - Discounts) |  | — | USE |
+| 44 | operator_ntr | Operator share in Gross Take Rate / Net Take Rate |  | — | USE |
+| 45 | replacement_cost | This is difference in operator fares of first and latest consignments. This is relevant for demands with multiple conignments. |  | — | USE |
 | 46 | predicted_rate_flag | Indicates if predicted price exists (1 = Yes, 0 = No). |  | — | USE |
 | 47 | supply_l1 | Lower end of the supply fare range. |  | — | USE |
 | 48 | supply_l2 | Predicted supply fare for the given ODVT. |  | — | USE |
@@ -1788,7 +1788,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 5 | trip_group | <= 3 trips or > 3 trips: completed trips in the 60 days up to and including the last trip date. |  |  | USE |
 | 6 | update_time | When operator_segment was last set or changed. |  |  | USE |
 | 7 | last_trip_time | Timestamp of the consigner's most recent completed trip prior to (or as of) this demand |  |  | USE |
-| 8 | return_rate |  |  |  | USE |
+| 8 | return_rate | % Trip FO |  |  | USE |
 | 9 | last_consignment_time |  |  |  | USE |
 | 10 | reactivation_eligible |  |  |  | USE |
 
