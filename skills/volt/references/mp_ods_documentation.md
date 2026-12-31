@@ -1788,9 +1788,9 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 5 | trip_group | <= 3 trips or > 3 trips: completed trips in the 60 days up to and including the last trip date. |  |  | USE |
 | 6 | update_time | When operator_segment was last set or changed. |  |  | USE |
 | 7 | last_trip_time | Timestamp of the consigner's most recent completed trip prior to (or as of) this demand |  |  | USE |
-| 8 | return_rate | % Trip FO |  |  | USE |
-| 9 | last_consignment_time |  |  |  | USE |
-| 10 | reactivation_eligible |  |  |  | USE |
+| 8 | return_rate | % Trip FO tends to trip again within 45 days |  |  | USE |
+| 9 | last_consignment_time | datetime when last consignment was created |  |  | USE |
+| 10 | reactivation_eligible | Flag (1/0/0.5) if FO is eligible for reactivation |  |  | USE |
 
 ## 44_fact_cx_product_subscription_orders
 
