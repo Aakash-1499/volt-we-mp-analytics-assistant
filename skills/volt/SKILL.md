@@ -137,25 +137,25 @@ Proceed only once all 7 are loaded.
 
 - Default rule: Baseline = mean of the previous 6 comparable periods. LT / UT = baseline minus / plus 2.5 standard deviations or 10% of the baseline, whichever is larger.
 
-- **Comparable periods:** same weekday for daily data (Monday vs previous Mondays), previous weeks for weekly data, previous months for monthly data.
+- Comparable periods: same weekday for daily data (Monday vs previous Mondays), previous weeks for weekly data, previous months for monthly data.
 
-- **Never include the period being checked in its own baseline.** Leave out incomplete periods, such as today or the current week.
+- Never include the period being checked in its own baseline. Leave out incomplete periods, such as today or the current week.
 
-- **Leave out earlier anomalies.** Work from the oldest period to the latest and skip periods already marked as anomalies. If that leaves too few periods, include them again.
+- Leave out earlier anomalies. Work from the oldest period to the latest and skip periods already marked as anomalies. If that leaves too few periods, include them again.
 
-- **Pull enough history.** Fetch at least 12 comparable periods before the first period shown, even when the output window is only the last 30 days.
+- Pull enough history. Fetch at least 12 comparable periods before the first period shown, even when the output window is only the last 30 days.
 
-- **Percentage metrics:** calculate the metric for each period first, then take the mean or median of those values.
+- Percentage metrics: calculate the metric for each period first, then take the mean or median of those values.
 
-- **Standard deviation** is the population one (STDDEV_POP), over the same periods as the baseline.
+- Standard deviation is the population one (STDDEV_POP), over the same periods as the baseline.
 
-- **Threshold in %** means % of the baseline, not percentage points. Eg. baseline 40% with a 5% threshold gives 38% to 42%.
+- Threshold in % means % of the baseline, not percentage points. Eg. baseline 40% with a 5% threshold gives 38% to 42%.
 
-- **Cuts:** calculate a separate baseline and thresholds for each cut value. Never apply the overall ones to a region or segment.
+- Cuts: calculate a separate baseline and thresholds for each cut value. Never apply the overall ones to a region or segment.
 
-- **Not enough history:** with fewer than 6 comparable periods, show the value and say there isn't enough history. Don't mark it normal or anomalous.
+- Not enough history: with fewer than 6 comparable periods, show the value and say there isn't enough history. Don't mark it normal or anomalous.
 
-- Fetch the per-period values with one simple query, then calculate t
+- Fetch the per-period values with one simple query, then calculate the baseline and thresholds from the returned rows.
 
 ## **5. Sharing Output: Points to Remember**
 
@@ -193,6 +193,22 @@ Proceed only once all 7 are loaded.
 - On follow-ups, think broad — cross-cuts and interactions.
 - Keep each answer scoped to what was asked. Run fresh queries as needed.
 - Stay in the loop until the user is done.
+
+5.3.1 Baseline and Threshold in the output: When section 3.6 applies, add these inside the ‘Output’ section:
+
+- **Table columns:* <Period>, <Actual>, <Baseline>, <Lower Threshold>, <Upper Threshold>, <% Change vs Baseline, not in pp terms>, <Status>
+
+- **Status** is one of: ‘Normal’, ‘Below threshold’, ‘Above threshold’, ‘Not enough history’. If a side isn't checked, show ‘–’ for that threshold.
+
+- **Trend chart:** actual as a solid line, baseline as a dashed line, the range between thresholds as a light shaded band, and anomalies as marked points.
+
+- **Lead with the answer** in one line, eg. ‘% Demand to DR was 34% yesterday, below its lower threshold of 36% (baseline 40%).’
+
+- Say whether an anomaly is good or bad for that metric. Above threshold is good for trips but bad for cancellations.
+
+- An anomaly shows that something changed, not why. Don't state a cause unless the data supports it.
+
+- - **Under ‘Data Details’,** state the baseline rule, the threshold rule, and whether each is ‘Documented’, ‘Given by you’ or ‘Default rule’.
 
 **5.4 Lookup specific demand ids(s) / Consignor code(s) / Operator codes(s):** If the user query is around looking up details for any demand ids(s) / Consignor code(s) / Operator codes(s), strictly follow the output guidelines mentioned below which will have references to the mp_output_template.md file:
 
