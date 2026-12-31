@@ -254,7 +254,7 @@ Columns (Description pulled from Glossary via VLOOKUP)
 
 | # | Column | Description (from Glossary) | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | demandid | Unique identifier of a demand (indent / freight request) created by a consigner.<br>Commonly refer as demand_id | 4039447 | — | USE |
+| 1 | demand_id | Unique identifier of a demand created by a consigner. | 4039447 | — | USE |
 | 2 | demand_date | Date the demand was created (day-truncated from demand_time). | 2026-01-05 | — | USE |
 | 3 | total_operators | Total FOs returned by opsearch within 120km of demand origin. | 1230 | — | USE |
 | 4 | more_than_10l | Count of FOs with opsearch score > 10 lakh. | 111 | — | USE |
@@ -296,9 +296,9 @@ Columns (Description pulled from Glossary via VLOOKUP)
 
 | # | Column | Description (from Glossary) | Sample value | ⚠ Standardization | use_flag |
 | --- | --- | --- | --- | --- | --- |
-| 1 | demandid | Unique identifier of a demand (indent / freight request) created by a consigner.<br>Commonly refer as demand_id | 4508793 | — | USE |
+| 1 | demand_id | Unique identifier of a demand created by a consigner. | 4508793 | — | USE |
 | 2 | demand_date | Date the demand was created (day-truncated from demand_time). | 2026-05-25 11:31:00 | — | USE |
-| 3 | opcode | Unique identifier of a fleet operator (FO). WheelsEye internal code, typically starts with 'WE'.<br>Commonly refer as operator_code | WE3506795 | operator_code | USE |
+| 3 | operator_code | Unique identifier of a fleet operator (FO). WheelsEye internal code, typically starts with 'WE'. | WE3506795 | operator_code | USE |
 | 4 | totalscore | This is model score and refered as probability of operator to place vehicle. | 3394.1 | — | USE |
 | 5 | distance | Distance between operator and demand origin. | 23.81 | — | USE |
 | 6 | latest_opsearch_date | Datetime at which latest opsearch executed wrt demand_id.<br>Opsearchruns again in case of backout. | 2026-05-25 11:31:00 | — | USE |
@@ -1163,15 +1163,15 @@ Columns (Description pulled from Glossary via VLOOKUP)
 | 43 | consigner_ntr |  |  | — | USE |
 | 44 | operator_ntr |  |  | — | USE |
 | 45 | replacement_cost |  |  | — | USE |
-| 46 |  | <missing in Glossary> |  | — | USE |
+| 46 | predicted_rate_flag | Indicates if predicted price exists (1 = Yes, 0 = No). |  | — | USE |
 | 47 | supply_l1 | Lower end of the supply fare range. |  | — | USE |
-| 48 | supply_l2 |  |  | — | USE |
-| 49 | supply_l3 |  |  | — | USE |
-| 50 | l1 |  |  | — | USE |
-| 51 | l2 |  |  | — | USE |
-| 52 | l3 |  |  | — | USE |
-| 53 | delay_anxiety_response |  |  | — | DNU |
-| 54 | next_elt |  |  | — | DNU |
+| 48 | supply_l2 | Predicted supply fare for the given ODVT. |  | — | USE |
+| 49 | supply_l3 | Upper end of the supply fare range. |  | — | USE |
+| 50 | l1 | Lower end of the price range shown to the consigner before vehicle search starts. Derived by multiplying l2 by a factor that may vary across ODVTs. |  | — | USE |
+| 51 | l2 | Predicted consigner freight fare for the given ODVT. Derived by multiplying supply_l2 (predicted supply_fare from the pricing model) by a factor that may vary across ODVTs. |  | — | USE |
+| 52 | l3 | Upper end of the price range shown to the consigner before vehicle search starts. Derived by multiplying l2 by a factor that may vary across ODVTs. |  | — | USE |
+| 53 | delay_anxiety_response | DNU |  | — | DNU |
+| 54 | next_elt | DNU |  | — | DNU |
 
 ## 28_fact_ptl_requirements
 
